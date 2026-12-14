@@ -1,0 +1,1349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 3118.62 2003.13">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24 {
+        isolation: isolate;
+      }
+
+      .cls-2, .cls-25, .cls-11, .cls-12, .cls-13, .cls-26, .cls-23, .cls-27 {
+        font-family: SegoeUI, 'Segoe UI';
+      }
+
+      .cls-2, .cls-11 {
+        font-size: 17px;
+      }
+
+      .cls-28 {
+        stroke: #000;
+      }
+
+      .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40 {
+        fill: none;
+      }
+
+      .cls-28, .cls-41 {
+        stroke-width: 2.35px;
+      }
+
+      .cls-3, .cls-7, .cls-42, .cls-8, .cls-9, .cls-43, .cls-10, .cls-16, .cls-44, .cls-20, .cls-21, .cls-45, .cls-46, .cls-24 {
+        font-family: Calibri, Calibri;
+      }
+
+      .cls-3, .cls-14, .cls-47, .cls-44, .cls-18 {
+        font-size: 20px;
+      }
+
+      .cls-48 {
+        letter-spacing: .01em;
+      }
+
+      .cls-49 {
+        fill: #858986;
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-50, .cls-51, .cls-14, .cls-15, .cls-47, .cls-17, .cls-18, .cls-19, .cls-52, .cls-22, .cls-53, .cls-54 {
+        font-family: Calibri-Bold, Calibri;
+        font-weight: 700;
+      }
+
+      .cls-4, .cls-50, .cls-19, .cls-53 {
+        font-size: 22px;
+      }
+
+      .cls-5, .cls-6, .cls-7, .cls-42, .cls-43, .cls-10, .cls-15, .cls-16, .cls-17, .cls-46 {
+        font-size: 18px;
+      }
+
+      .cls-5, .cls-55 {
+        fill: red;
+      }
+
+      .cls-6 {
+        fill: #c77700;
+      }
+
+      .cls-56 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_31-5);
+      }
+
+      .cls-57 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_31-6);
+      }
+
+      .cls-58 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-59 {
+        letter-spacing: -.1em;
+      }
+
+      .cls-60 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_31-7);
+      }
+
+      .cls-61 {
+        letter-spacing: -.09em;
+      }
+
+      .cls-7, .cls-21, .cls-46, .cls-23 {
+        fill: #26352d;
+      }
+
+      .cls-62 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_25-2);
+      }
+
+      .cls-62, .cls-63, .cls-31, .cls-64, .cls-65, .cls-66, .cls-67, .cls-37, .cls-39, .cls-68, .cls-40, .cls-69 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-62, .cls-65, .cls-67, .cls-69 {
+        stroke: #adb5bd;
+        stroke-width: .29px;
+      }
+
+      .cls-8, .cls-12 {
+        font-size: 16px;
+      }
+
+      .cls-70 {
+        letter-spacing: .05em;
+      }
+
+      .cls-9 {
+        font-size: 15.5px;
+      }
+
+      .cls-29 {
+        stroke-width: 2.79px;
+      }
+
+      .cls-29, .cls-71, .cls-38, .cls-41 {
+        stroke-linecap: round;
+      }
+
+      .cls-29, .cls-38 {
+        stroke: #fff;
+        stroke-linejoin: round;
+      }
+
+      .cls-72 {
+        letter-spacing: 0em;
+      }
+
+      .cls-50, .cls-73 {
+        letter-spacing: .06em;
+      }
+
+      .cls-74 {
+        letter-spacing: 0em;
+      }
+
+      .cls-51 {
+        font-size: 39px;
+      }
+
+      .cls-75 {
+        letter-spacing: 0em;
+      }
+
+      .cls-76 {
+        letter-spacing: 0em;
+      }
+
+      .cls-77 {
+        letter-spacing: -.09em;
+      }
+
+      .cls-78 {
+        fill: #c1c1c1;
+        stroke: #24aa4d;
+      }
+
+      .cls-78, .cls-30, .cls-37 {
+        stroke-width: 2px;
+      }
+
+      .cls-78, .cls-79 {
+        stroke-dasharray: 4.4 2.93;
+      }
+
+      .cls-80 {
+        fill: #fcfcfc;
+        opacity: .95;
+      }
+
+      .cls-43, .cls-10, .cls-13 {
+        fill: #9aa5a0;
+      }
+
+      .cls-81 {
+        fill: #515151;
+        font-size: 17.59px;
+      }
+
+      .cls-81, .cls-82 {
+        font-family: CenturyGothic, 'Century Gothic';
+      }
+
+      .cls-83, .cls-14, .cls-45, .cls-82, .cls-24, .cls-54 {
+        fill: #fff;
+      }
+
+      .cls-30, .cls-34, .cls-36 {
+        stroke: #ccc;
+      }
+
+      .cls-84 {
+        opacity: .1;
+      }
+
+      .cls-84, .cls-85, .cls-47, .cls-86, .cls-87 {
+        fill: #5a0096;
+      }
+
+      .cls-63 {
+        stroke-width: .65px;
+      }
+
+      .cls-63, .cls-68 {
+        fill: #ddd;
+        stroke: #caccca;
+      }
+
+      .cls-25 {
+        font-size: 17.5px;
+      }
+
+      .cls-25, .cls-27 {
+        fill: #111b2b;
+      }
+
+      .cls-88 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-89 {
+        letter-spacing: 0em;
+      }
+
+      .cls-90 {
+        letter-spacing: 0em;
+      }
+
+      .cls-31 {
+        stroke-width: .5px;
+      }
+
+      .cls-31, .cls-66, .cls-37, .cls-39 {
+        stroke: #5a0096;
+      }
+
+      .cls-91 {
+        letter-spacing: 0em;
+      }
+
+      .cls-11 {
+        fill: #604982;
+      }
+
+      .cls-92 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-93 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-32, .cls-35 {
+        stroke: #e3e7e4;
+      }
+
+      .cls-32, .cls-79, .cls-94, .cls-95 {
+        stroke-width: 1.47px;
+      }
+
+      .cls-96 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-97 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-98 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_31-2);
+      }
+
+      .cls-99 {
+        letter-spacing: .05em;
+      }
+
+      .cls-13 {
+        font-size: 18.34px;
+      }
+
+      .cls-100 {
+        fill: #24aa4d;
+      }
+
+      .cls-101 {
+        letter-spacing: .05em;
+      }
+
+      .cls-102 {
+        letter-spacing: 0em;
+      }
+
+      .cls-33 {
+        stroke: #dfe4e1;
+      }
+
+      .cls-33, .cls-35 {
+        stroke-width: 1.45px;
+      }
+
+      .cls-103 {
+        fill: #f3faf5;
+        stroke-width: 2.2px;
+      }
+
+      .cls-103, .cls-41 {
+        stroke: #3fae62;
+      }
+
+      .cls-15 {
+        fill: #565656;
+      }
+
+      .cls-34 {
+        stroke-width: .75px;
+      }
+
+      .cls-104 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-105 {
+        letter-spacing: 0em;
+      }
+
+      .cls-106 {
+        letter-spacing: .05em;
+      }
+
+      .cls-107 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-108 {
+        letter-spacing: -.08em;
+      }
+
+      .cls-109 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_31-8);
+      }
+
+      .cls-26 {
+        fill: #474747;
+        font-size: 12px;
+      }
+
+      .cls-110 {
+        letter-spacing: .05em;
+      }
+
+      .cls-64 {
+        fill: #ffdcdc;
+        stroke: red;
+      }
+
+      .cls-111 {
+        letter-spacing: .05em;
+      }
+
+      .cls-112 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-113 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-16 {
+        fill: #6b7a72;
+      }
+
+      .cls-114 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-115 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-116 {
+        letter-spacing: .05em;
+      }
+
+      .cls-117 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-65 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_25);
+      }
+
+      .cls-118 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-119 {
+        fill: #bfbfbf;
+      }
+
+      .cls-119, .cls-120, .cls-87 {
+        opacity: .2;
+      }
+
+      .cls-121 {
+        fill: #f29c11;
+      }
+
+      .cls-17 {
+        fill: #1a8a40;
+      }
+
+      .cls-36 {
+        stroke-width: 1.94px;
+      }
+
+      .cls-79 {
+        fill: #f2f9f4;
+        stroke: #a8d9b5;
+      }
+
+      .cls-122 {
+        letter-spacing: .04em;
+      }
+
+      .cls-123 {
+        letter-spacing: 0em;
+      }
+
+      .cls-124 {
+        fill: #6c757d;
+      }
+
+      .cls-19 {
+        fill: #1b2a22;
+      }
+
+      .cls-125 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-126 {
+        letter-spacing: .01em;
+      }
+
+      .cls-127 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-94 {
+        fill: #e9f6ec;
+        stroke: #b6dfc1;
+      }
+
+      .cls-95 {
+        fill: #fdf3df;
+        stroke: #f0c46f;
+      }
+
+      .cls-128 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-86 {
+        opacity: .66;
+      }
+
+      .cls-20 {
+        font-size: 15px;
+      }
+
+      .cls-129 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-130 {
+        letter-spacing: 0em;
+      }
+
+      .cls-131 {
+        letter-spacing: 0em;
+      }
+
+      .cls-132 {
+        letter-spacing: 0em;
+      }
+
+      .cls-133 {
+        fill: #f59e0b;
+      }
+
+      .cls-134 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-135 {
+        letter-spacing: .05em;
+      }
+
+      .cls-136 {
+        letter-spacing: 0em;
+      }
+
+      .cls-52 {
+        font-size: 30px;
+      }
+
+      .cls-137 {
+        letter-spacing: 0em;
+      }
+
+      .cls-138 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-71 {
+        stroke: #555;
+        stroke-width: 1.11px;
+      }
+
+      .cls-139 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-140 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_31-4);
+      }
+
+      .cls-141 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-142 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-21, .cls-23 {
+        font-size: 17.02px;
+      }
+
+      .cls-143 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-66 {
+        fill: #f1dcff;
+        stroke-width: .72px;
+      }
+
+      .cls-144 {
+        fill: #7540a8;
+      }
+
+      .cls-67 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_25-4);
+      }
+
+      .cls-145 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-146 {
+        letter-spacing: .06em;
+      }
+
+      .cls-147 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-148 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-45, .cls-24 {
+        font-size: 25px;
+      }
+
+      .cls-149 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_31-3);
+      }
+
+      .cls-150 {
+        letter-spacing: -.05em;
+      }
+
+      .cls-82 {
+        font-size: 20.5px;
+      }
+
+      .cls-151 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-152 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-153 {
+        letter-spacing: 0em;
+      }
+
+      .cls-154 {
+        letter-spacing: .06em;
+      }
+
+      .cls-155 {
+        fill: #22a54a;
+      }
+
+      .cls-22 {
+        fill: #0f1a2b;
+        font-size: 40px;
+      }
+
+      .cls-156 {
+        letter-spacing: .04em;
+      }
+
+      .cls-157 {
+        letter-spacing: .04em;
+      }
+
+      .cls-158 {
+        letter-spacing: 0em;
+      }
+
+      .cls-159 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_31);
+      }
+
+      .cls-38 {
+        stroke-width: 1.58px;
+      }
+
+      .cls-160 {
+        letter-spacing: 0em;
+      }
+
+      .cls-161 {
+        letter-spacing: .05em;
+      }
+
+      .cls-162 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-163 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-27 {
+        font-size: 8px;
+      }
+
+      .cls-68 {
+        stroke-width: .86px;
+      }
+
+      .cls-40 {
+        stroke: #806599;
+      }
+
+      .cls-54 {
+        font-size: 13.03px;
+      }
+
+      .cls-164 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-165 {
+        letter-spacing: 0em;
+      }
+
+      .cls-166 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-167 {
+        letter-spacing: 0em;
+      }
+
+      .cls-69 {
+        fill: url(#_åçûìßííûé_ãðàäèåíò_25-3);
+      }
+    </style>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_31" data-name="åçûìßííûé ãðàäèåíò 31" x1="434.21" y1="695.53" x2="434.21" y2="700.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#adb5bd"/>
+      <stop offset="0" stop-color="#adb5bd"/>
+      <stop offset=".3" stop-color="#ced4da"/>
+      <stop offset=".63" stop-color="#ced4da"/>
+      <stop offset="1" stop-color="#adb5bd"/>
+    </linearGradient>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_25" data-name="åçûìßííûé ãðàäèåíò 25" x1="309.19" y1="681.61" x2="309.19" y2="714.68" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#adb5bd"/>
+      <stop offset="0" stop-color="#b2bac1"/>
+      <stop offset=".3" stop-color="#dee2e6"/>
+      <stop offset=".63" stop-color="#dee2e6"/>
+      <stop offset="1" stop-color="#b3bbc2"/>
+    </linearGradient>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_25-2" data-name="åçûìßííûé ãðàäèåíò 25" x1="346.16" x2="346.16" xlink:href="#_åçûìßííûé_ãðàäèåíò_25"/>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_25-3" data-name="åçûìßííûé ãðàäèåíò 25" x1="383.35" x2="383.35" xlink:href="#_åçûìßííûé_ãðàäèåíò_25"/>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_25-4" data-name="åçûìßííûé ãðàäèåíò 25" x1="420.52" x2="420.52" xlink:href="#_åçûìßííûé_ãðàäèåíò_25"/>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_31-2" data-name="åçûìßííûé ãðàäèåíò 31" x1="295.45" y1="695.36" x2="295.45" y2="700.22" xlink:href="#_åçûìßííûé_ãðàäèåíò_31"/>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_31-3" data-name="åçûìßííûé ãðàäèåíò 31" x1="322.89" y1="695.36" x2="322.89" y2="700.22" xlink:href="#_åçûìßííûé_ãðàäèåíò_31"/>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_31-4" data-name="åçûìßííûé ãðàäèåíò 31" x1="332.41" y1="695.35" x2="332.41" y2="700.21" xlink:href="#_åçûìßííûé_ãðàäèåíò_31"/>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_31-5" data-name="åçûìßííûé ãðàäèåíò 31" x1="359.85" y1="695.35" x2="359.85" y2="700.21" xlink:href="#_åçûìßííûé_ãðàäèåíò_31"/>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_31-6" data-name="åçûìßííûé ãðàäèåíò 31" x1="369.6" y1="695.35" x2="369.6" y2="700.21" xlink:href="#_åçûìßííûé_ãðàäèåíò_31"/>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_31-7" data-name="åçûìßííûé ãðàäèåíò 31" x1="397.04" y1="695.35" x2="397.04" y2="700.21" xlink:href="#_åçûìßííûé_ãðàäèåíò_31"/>
+    <linearGradient id="_åçûìßííûé_ãðàäèåíò_31-8" data-name="åçûìßííûé ãðàäèåíò 31" x1="406.77" x2="406.77" xlink:href="#_åçûìßííûé_ãðàäèåíò_31"/>
+  </defs>
+  <rect class="cls-83" x="-30.38" y="-72.49" width="3225.6" height="2139.96"/>
+  <g>
+    <rect class="cls-80" y="64.08" width="477.96" height="1954.36"/>
+    <rect class="cls-87" y="64.08" width="477.96" height="1954.36"/>
+  </g>
+  <g>
+    <text class="cls-52" transform="translate(34.46 171.44)"><tspan class="cls-132" x="0" y="0">Z</tspan><tspan x="14.19" y="0">ari</tspan><tspan class="cls-90" x="47.04" y="0">t</tspan><tspan x="57.14" y="0">o D</tspan><tspan class="cls-105" x="98.96" y="0">a</tspan><tspan class="cls-90" x="113.5" y="0">t</tspan><tspan x="123.6" y="0">a Solutions</tspan><tspan x="0" y="36">Pri</tspan><tspan class="cls-148" x="34" y="36">v</tspan><tspan class="cls-105" x="47.75" y="36">a</tspan><tspan class="cls-152" x="62.29" y="36">t</tspan><tspan x="72.32" y="36">e Limi</tspan><tspan class="cls-152" x="146.03" y="36">t</tspan><tspan x="156.06" y="36">ed</tspan></text>
+    <text class="cls-42" transform="translate(34.46 136.75)"><tspan class="cls-72" x="0" y="0">C</tspan><tspan x="9.44" y="0">OM</tspan><tspan class="cls-166" x="36.75" y="0">P</tspan><tspan x="44.72" y="0">ANY NAME</tspan></text>
+  </g>
+  <text class="cls-20" transform="translate(34.46 247.57)"><tspan x="0" y="0">CASE NUMBER</tspan></text>
+  <text class="cls-9" transform="translate(34.46 313.57)"><tspan x="0" y="0">ENTITY TYPE</tspan></text>
+  <text class="cls-9" transform="translate(34.46 381.57)"><tspan x="0" y="0">CIN</tspan></text>
+  <text class="cls-18" transform="translate(34.46 275.57)"><tspan x="0" y="0">U</tspan><tspan class="cls-132" x="13.06" y="0">T</tspan><tspan x="22.86" y="0">SFB-C</tspan><tspan class="cls-152" x="69.41" y="0">A</tspan><tspan x="81.29" y="0">-2025-1047</tspan></text>
+  <text class="cls-18" transform="translate(34.46 342.57)"><tspan x="0" y="0">Pri</tspan><tspan class="cls-148" x="22.67" y="0">v</tspan><tspan class="cls-105" x="31.84" y="0">a</tspan><tspan class="cls-152" x="41.52" y="0">t</tspan><tspan x="48.21" y="0">e Limi</tspan><tspan class="cls-152" x="97.35" y="0">t</tspan><tspan x="104.04" y="0">ed Compa</tspan><tspan class="cls-117" x="187.58" y="0">n</tspan><tspan x="197.95" y="0">y</tspan></text>
+  <text class="cls-18" transform="translate(34.46 407.57)"><tspan x="0" y="0">U72900MH2021</tspan><tspan class="cls-153" x="134.38" y="0">P</tspan><tspan class="cls-139" x="144.97" y="0">T</tspan><tspan x="154.43" y="0">C123456</tspan></text>
+  <text class="cls-22" transform="translate(519.22 267.36)"><tspan x="0" y="0">Consi</tspan><tspan class="cls-93" x="89.92" y="0">s</tspan><tspan class="cls-152" x="105.43" y="0">t</tspan><tspan x="118.81" y="0">ency Chec</tspan><tspan class="cls-102" x="284.65" y="0">k</tspan><tspan x="303.52" y="0">s</tspan></text>
+  <rect class="cls-85" x="-19.66" y="-15.94" width="3175.04" height="108.34"/>
+  <g>
+    <g>
+      <rect class="cls-83" x="2629.82" y="19.93" width="282.15" height="52.67" rx="26.34" ry="26.34"/>
+      <text class="cls-81" transform="translate(2653.57 52.57) scale(.85 1)"><tspan x="0" y="0">search</tspan></text>
+      <g id="Layer_2" data-name="Layer 2">
+        <g>
+          <path d="M2882.01,53.5c-4.35.63-8.32-2.99-8.86-8.1-.54-5.11,2.55-9.76,6.91-10.39,4.35-.63,8.32,2.99,8.86,8.1.53,5.1-2.56,9.75-6.91,10.39ZM2880.4,38.24c-2.83.41-4.84,3.44-4.49,6.75.35,3.32,2.93,5.68,5.76,5.26,2.83-.41,4.84-3.44,4.49-6.75h0c-.35-3.32-2.93-5.67-5.76-5.26Z"/>
+          <path d="M2892.5,56.2c-.37.05-.74-.07-1.03-.33l-6.13-5.6c-.61-.55-.71-1.58-.24-2.29s1.35-.84,1.95-.28h0l6.13,5.6c.61.55.71,1.58.24,2.29-.23.34-.56.56-.93.62Z"/>
+        </g>
+      </g>
+    </g>
+    <path class="cls-83" d="M3034.17,25.56v-2.04c0-1.28-.9-2.31-2-2.31s-2,1.03-2,2.31v2.04c-8.99,1.15-16,9.96-16,20.62,0,11.44,8.07,20.75,18,20.75s18-9.31,18-20.75c0-10.66-7.01-19.47-16-20.62h0ZM3032.16,62.31c-7.71,0-13.99-7.24-13.99-16.13,0-8.11,5.22-14.84,11.99-15.96v9.38c0,1.28.9,2.31,2,2.31s2-1.03,2-2.31v-9.38c6.77,1.12,11.99,7.85,11.99,15.96,0,8.89-6.28,16.13-13.99,16.13h0Z"/>
+    <g id="Layer_3" data-name="Layer 3">
+      <path class="cls-83" d="M2970.38,66.93c-3.38,0-6.14-3.2-6.14-7.14,0-.79.55-1.43,1.23-1.43s1.23.64,1.23,1.43c0,2.36,1.65,4.29,3.68,4.29s3.68-1.92,3.68-4.29c0-.79.55-1.43,1.23-1.43s1.23.64,1.23,1.43c0,3.94-2.75,7.14-6.14,7.14Z"/>
+      <path class="cls-83" d="M2983.88,61.22h-27c-1.58,0-2.86-1.5-2.86-3.33,0-.98.36-1.9,1-2.53.04-.04.09-.08.13-.11,2.4-2.44,3.78-5.95,3.78-9.66v-5.32c0-7.35,5.14-13.34,11.45-13.34.26,0,.54,0,.81.06.67.13,1.12.87,1.01,1.64-.11.78-.76,1.3-1.41,1.17-.13-.02-.27-.02-.4-.02-4.96,0-9,4.7-9,10.48v5.32c0,4.6-1.73,8.96-4.75,11.95-.02.02-.05.04-.07.06-.04.06-.09.16-.09.3,0,.26.19.48.41.48h27c.22,0,.41-.22.41-.48,0-.13-.04-.23-.09-.3-.02-.02-.05-.04-.07-.06-3.02-2.99-4.75-7.34-4.75-11.95v-2.08c0-.79.55-1.43,1.23-1.43s1.23.64,1.23,1.43v2.08c0,3.71,1.38,7.22,3.78,9.67.04.03.09.07.13.11.64.63,1,1.56,1,2.53,0,1.84-1.28,3.33-2.86,3.33Z"/>
+      <path class="cls-83" d="M2981.84,40.26c-4.51,0-8.18-4.27-8.18-9.53s3.67-9.53,8.18-9.53,8.18,4.27,8.18,9.53-3.67,9.53-8.18,9.53ZM2981.84,24.07c-3.16,0-5.73,2.99-5.73,6.67s2.57,6.67,5.73,6.67,5.73-2.99,5.73-6.67-2.57-6.67-5.73-6.67Z"/>
+    </g>
+  </g>
+  <g>
+    <image width="171" height="167" transform="translate(34.46 13.81) scale(.38)" xlink:href="data:image/png;base64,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"/>
+    <image width="559" height="42" transform="translate(101.2 32.55) scale(.61)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAi4AAAArCAYAAABfGANFAAAACXBIWXMAABIlAAASJQG6FKg/AAAgAElEQVR4nO2debRkRZH/P1GvV/Z9aZqmAWVRcQEVFVHABcVRRAZBBVREGARGEHVEcVBQVBgVRUVxAzcQd0U2QRZFR0DFRqGFRgWEUQRks9f3Xvz+iIx3o7LyVt2qbjxz5ne/59Sp927lzTUyMjIiMhJatGjRokWLFi1atGjRokWLFi1atGjRokWLFi1atGjRokWLFi1atGjRokWLFi1atGjRokWLFi1atGjRokWLFi1atGjR4n8lZGUzUNXNReTOIdLPBSZF5O7s+TxgGrDCHwGTQCf9DTAWfnN0Un53luqSypsmIn9S1c2ATpP6qur89M4cEblbVeeJyB1N25nXQUT+PMq76f3NsbEaA9YHVsP6qgMsxvrsbyLyp1HLSOU8B3g2sDkwG+vn24HrgEUi8vsB78+jGhsFVETuGrIOmw37Tp+8dgAelz5bADOAe4BfATcA9+Z0WJPPHEBWtl4pH6fXgeX2y2dl3k95zCWNz6rq87q5varg+WPzoEM3b4CKn/kz5x/LC/xmDjATmztjACJye02584HpwISI/GFl6r8yfGBlkdoxjvGOyWH52bC8vvD+DsBTgMdjfGw6sAy4CfgZcNeqmvurComnTcdoZW1gDYy+lmN9+XfgoUej3qq6RR1NNnh3roj8eViai2Pc7900F6eLyB+HoYuc14xKU0MLLqp6EfAYYCm2gM4GPiUi7+vzzpXAfGACmzRjwCki8qmQ5xMwRrMi1csFl7yek+HvTvpNUt6zgOtF5BUp37nA14CtsAV+eir7VBH5RE1dHw98Dlu8l6R6dFK93y4i5/fpnpjPM4DPYsQ+nh6vAA4VkZ80ySPl8yHgX6n6bbX07cx5PLX9IeB+YBHwdRH5fsP85wBHAq8ANgbWLSR7JH1uAz4mIt8o5PMB4OBQn2nATSLyogHlvxE4jkponQ0sHPTegDxfABwFPB3r/9lZkqXAAxjT+XFq0601eV0MbJfqphiNfUlEThiiPi8BTsMEJ8Xaep2IvHKIZnleF2KMfzFGBzOBc0TkP4fI4yDgHdh8mMT651YRef6QdTk45TMD69O1gN+LyAuGyadhWS8BTk3/CtbuqZ/Dx3+X8Pck8HEROSPlNQf4CrA98DA2pgKcLCJnZeW+EPgIsA7WRgW+JiInNqjzQcDbsX4m1flGEXlZs1ZP5XMNsBm2yM/A+NGnReQDQ+RxDPAWKkFNgU+KyH81ePc0jD9MYgv2asBvReSlDcs+Gng1xofXpeoPx3LgQeA+4Erg8yJyfXh/PnA+NgYTWD9OhPd9TfDxd4F2KSZo3Cwi/9KkroU6b4DNjzFs3k6jorUJbEyWAHcCvwDOFpFbhikrlHkw8C4qHrFayvdVwwjMqnoptllbnOp+G/C6QRtbVb0AmxNLsDkxBrxXRM7O0u0DvAdYM5UxE/gzcHCdEKKqRwBvxuZZBxub2dgaMdR8GAmqeoP24iMD3vl94Z3jw+9XFX4vYbJBmstCvvNV9beFNO+pqed8Vb2mJt8PDdlPF9fk8+0h86mrT0TeL/er9WnfBURVd1TVX2TvTqjqivQZT//nefcwAVU9s1CvXzVo33GFMn6ntrgMDVV9m6rek+U3rqrLQ5tyfLcmr3mquqiQ/o+quuUQdSrR90I1TdowbXtLoa9UVW8fsj7HpP6IWDBCfY7WXtq7UW3DsEqhqvuq6r2FtjfFySGvbVX1lkKa/yiUu7eqPpClW6qqRzao8+Epbeyj/x6y3cfXtOemIfN5u/bSzgOqOlB4VtWzCuU3mdu7qer1hXLHtZvH5DR0i6ruEvLZRlXvqOmHJhiqz1OZn8ry6Lf2+G9L1ebiO4YtL5X5k5r8zxgyn+sKdb6iwXu/zMqdUBM48nT7p7ZGLFDVx9bk+yrt5cmqqndqGOdh0BnhnaVUmpHx9Pd43zdMKtX0ziSV5O54MP22PH37Z5xqB+/vTYTnMe2yUJ+8fV7f+F3Cp4FnpTK8HICviEgPU6uDqj4dM7l433hek8Cuqvq0pnnR3d+T4eMaqVhXL2Nd4DnAOar62po6bgWciWklYj5CtbNwlfwENjaTwL3AwlKWIZ/l4XsQfBydJrzPhqZNVT0KOBHYMLRnIrVjemiTUvXXMuB3NVluiO0K8nGcBxzbsE4HATvTO2fWAFYfsokHY/3idfHPZsBBQ+QzQe98WEz3LrYJvP987GK+qxpL6KaPnO6djpbTzUeWhzo6Jql40vLw/wp6EfvIy5kJvF9V9xtQ56VUWtvY38PgoPB+HPOtVfWtQ+QzTnf/jWPayA+r6rMHvOvv+Zz2+tRCVV8GnAPsRKUR949rsN3c7fPRtZqKmXQdK7B+zMd+ReETx9/XhEcGtK+uzbHPowWgq6khzXSMN7xHVU8ZprDUXzvSy2sUeIkOt6lwHhPrv1uD93ytWRa+SzxhCabhz+m6h9+r6oswTemGVHSnmHXgaBG5pnmzKowiuHTCx9U+0wa8My2k9Tyi+WdtbNBnpG//ROKOZfvzmHZmeraJmi8LWCdFe7jXYUZeQVX9JrAn1eLt6rrLRGSYRQHgGGxR0lC+L5gbAG8bIi9Xe3eyv31iRhWm97MT0qbAf6rqToV8jwWeRjUZvY8mMaK8L327T4GrqK8UkUWF/Px3r98YzUyRnZrPUEiC2NFYvztz9HoswSbKw9gCPUnVX3cD59ZkuyGmDs1pXoC9VXXrBlU7EqNNpyfPZxZmmmvavtdjJlo3XcZ+GgOGUYXPpDKPxDk1LFwgjH3t/69q+HyPbc9p33lI5CMzsPZGIdHnuPuNxfxyxD7yNBMYzzp1wCYk8i//zAz8qS+S0LtF+jfWk9Su4qakBs5Pvc3TUjvmAp9W1e37vDuT7vYLveaeWO/dsE3gPKqFyssdS8+WpM8KKvqbnur004LpNo6D5zW95jMj5edrwkY6mgY3n/MAf8VML3cDf8N4cFyjXLA9TFX3HKKsN2KmIehdM+al34ete6SZCVX9zIB3fH75t2/0cqyGzac4JmuQratq7hJnYjQWBdYlwFtFpKjpboJRmFUJg3ZYpd+jJHcDtkA8QkXIyzAJ8KnYjtIl8Q4mjf88pVkNYyIzsU7+WXD+ce0EVPbPCeAfsSKq+nlgX6rO9YXtJ8Pa69MEcWYWbe+RmT9LVbdqaLeMk8Z9R27HbKEPY0Q9H9gV2IHKn2MaNom2wvw9Xh/qOB94AZWQ42X8A/gQcFn6ezbm67MdsB9GnHXEX5LMtfCslCZP5/UaBi/FFvbo0N0BLgQ+hjGZ6VibNsMW+hcDC0TktzV5bkT3xI3C92bAgcB76yqkqq8GnkTFuCOmYxO6KY6kWyiL/hxgO/ADROS8BnnlGwdYOS1JbJ9rA1c1nAl7eR2M/s/H+MQcqp2qL9LTqRzZf5nlVxKuSvV2Bh3TuBZyPrbo71czl+t26U19C9+E1d/naJyrio35G0Xksw3z83GKviATmM/U6djGre49/47v9iY0M+EZ2KbJtZ3eZ48AlwAXYfNxIrVvB+C5GJ9RejcSkQf6ZnAcc+i9k0pQcZ7nmwQXbn4zgsN4FMB9PbgFeA0mvKyZ0mwKHA7sTTWvVmDOx0ek9vaFqu6KacinHqVvH6sx4ACgqR9biY4FeIOq/lpEPj3gfeehrmnKETXXeRlWAdVtgbOwOTJJ9xr2QRH54oA69MUogktdpzR9JzbAHoi8ufZFkxIPy/L5hYi8fECZnj6XGF11FvM/hGoX5hqG6zDV/LB4PZWglWsdfMHZGPg3zHFvEEoS790i8tX8YTILfRxzkozEsqN2e3Nvhi3KUDGFJcBpInIy3fhFyvuLwAYi8puaeo56Qm0kDUsBz6V7so1hjObomkXla6r6RPrPgcdgmomc4TuN7EMfwQV4Q3rfhQ2HYgy7icbG1a1bpX+FXkY+AayXymsiuDhdrqyAEevxaCPuar3e9wHvF5E/DpnXMOYs105A71yewNT7HwFK/Mg1AxGNaF1Vn48t5KW8XCCajS2aTQQXX1SjEOL5TgIvUNVPiMhRhXdLPKiu/47GDlpEAbsD3AEcIyLfKbzzDYCkodhFRC4rpMnpbDG2AF5UU4+VRRQQp8oUkVwAXgBcoqpnYesIVO1uat45km6endMZwKaqeqCIfKVh3UvPOsC7VfW6QjtKqOPNzj9iOTNJm2ZVfQzwZUwgjWb/DnYQIl9jhsYoC8YojCrfHY7TnGlumOUBlUqtabmx7KndpprD3qFUBOML3i+B1454vPggbABdOPJd4WIqJjEN2KthfpFB9Ah9ESJyDuCMIbZ9LWyH4Fid7kXAtS21TmwiclcfoQXKzK0JSu+NsqBuUni2uJ9WS0QWiEg/J8Mt6D1yCxWtzFfVQ3reAlT1xZh939OT/T2NShgZhCOpTlR0sAX7dOwYqddFgaeonYIZhFJYgVWFkgZtVaDEdx6ued4kr1xgjdq0CPfdge52Rc3L3qpaOlU5g176birsHYlpkn3M/wF8AdMwxAV1XjLNDELJdJvzx0NU9XWFd2Nf5YJP9YM5iO+bpe1gZtp/qxFaqgqIXNLndFxe99nYnHi04Bug2M5+m5wvY6Z110TU0VMXVHU7Km2Lr0M3YRr1e6n8g9agEowGwX0zc3qdwDSTZyet+6hwn9OIZcBDqroFdpL3afRq3M4VkWNWotwpjCK45KYXaK5xiQJMUye1ErE0XSSj3dqJaSlwh6oeC/wH3Yx/DCOaQ0Xk5oZlTEFVD8TU/7GdPwDeCsRz/gpsq6qHN8i2tOj1Gzd3nO03Ju7o5ukmMd+bD6SJNApKAlYTBh3r4tARVLuxf13YeJyG0yQjYAOvT3gW1fZrY+rgEo5Iv5fmi/89kPGq6pOxXX1crP6Imb++R6XWnaTSugzCqvRB+WdpXEo7/NkM7+AMvWrufgtNif942pjHkcnBMk83NNKY70L3mN8mIm/AtBORBtcnmIH7oMQzow/HBNaf7y347ZTmdgm7UGlyHYodEV4ZzUjJ5LYMC2fwaCHXbEL/wwa70LuhbqLVOxCbt764T2LhFk7BTFKej2Ka8yZ+M76e5ZobF7SfAHyy8F6Jb9dpb3Lch/Gzz1AJLdGC8Q0ReXWDujfCKAysk33D4AEq7VibCh/u/R/LG3SKKZab2wtXAz6I+XJMp5tpLQQOEpEbGuaf41CMkbpWZSnwzXS2/XOpLU4802jmXBf71tuytE/6xxXSK92T7nZs0kcCVyw41MWqekJS9w2DEi3NSLZOVHVzVZ2bPvPS9+aYRi2nhVF27NdSTZap8oF3quplanFAhsWa2f+Rbr2cJyRflimkHfAzs/eiX4mP6RoN6nAQpk2KvjsLkjbwUoy5xb5/uqpuMyDPpvOnCaIfFzy6gkxOF34aapR8mta35J80kcr1MZ3EmPZpTu8D8h5E34dTnYxzZ+Afpd++i/n4jVHRxC5ZuSXkfk2+ifszlVbHT8ydPiCvuja8EKPp6PB/DxYzZ2VQOrm6HNMku19hbwWHPN6fv97wGWkD+k4qJ3znEU3Mtq+kikvTAf4H8zEEm98rqByp18ZcDAah5MP2CJUgNgnsFbWEqQ/jJr8k/DiikO9rxxMx2twzvOf88rujxKzqh6EEl0Lj+pou4qsNn5XgnvDDaHhiGXk5fmTNg285FgFvHGA6qC/Idim5tuJu4Mb097lUal7HY5PndT/E9H37LJknognK+20FQdhJETMvCr9H340tgJOBn6YF/40N1YpxZ+oL7LbAD1T1D8BPMYfqn6W/r06fY+lWr+ZtborvYwKZ71oIeT4P+Lqq3qyqn1DVZ9bkkSOnueXAzVQO5B70MNecHYDthJ0Z/QVbDO6hu22z+hZu8+1FoU0dLHSAB0G8NX0i5mIBC/shnvSYKm4ELVdkboN2aasSnv9G2Mmei1T1ClX9sVrMnB+r6tVqcSmuUNXnZu9HB+JBfCja+V3TsRDbpFxLReuTwDbASdm7JdSWmVTtLw7pBDO1fBMgBa/0CNauKZmHBYjrB3c2jdqLazE/vkV08/JnqurHw7sl/l7arG5ML6++H3PEXRlEM5fnvw7wcVVdCFypFitsYfq+RVV/j/Gws2ryHAZRg3uRql6pqteqxTT7E/AJbJPjdKXAxSJyWr9M04ZnPt1z8e7gf/J1rP9in+7UYGOSz8UVwAfoDu6qmJZwr5CuU5NHT9Wzb7AN+zx6ww6cKyL7DKjv0BhKcEmMLVexKn2OxpWyoVIfNYHnPfQuPNW35BkdTxv5YnCYiPx02DICDsEYafSXucqPDieti/uIRDXvoEBWJUetjVT1paq6l6oerKpvVouWeB6V2lHC99X5opSc8H5KJXB4f7j9cmNswf8MxhjeOaCepfGZDTwW2BIj6rmYw9rm6dl8bMLn7w4bTwSx6wjeR2VnjkxkAptY22H9faGqfk/tioNyY+x0hGtEvG/+gp30cDrxsXmiqu6R3tsCs1lHZnM15p/wQFZMX8EF271skT27QUQuSW2+C/gW5v8QNXlNHNdzxiQjHhn9Z6K0eL0CE+52A3bH+n537JTdjpgKf36WT91JnzpzSt5X4yJyLuZc/z9UgrcCLw8m4Lq4H/347q70HpO/S0Si/9m5VJGTJzEeOUhYLbVtQkSuwDTQS7I0h6aNEDX17Zqzake818ufA/etomsO8k2oYP20LcZjtkl/bxP+n0dl7l0Z+PivhtHaczFzyJOw+Rn5jTsiDwxQiG14XOvfwcbgC1OFivwC2+x6HSaxNWZQ6IPIP5UqsvXldGtd1gFOSfN+OkmDRfc8K439JLaJyzfV8VRuB/jvVWkeihhF45KrWYXBqufSwjSMV3+ORju6NJlcY5PXRcL/qzNcHIy8nLmAh0v3QXsY+HyW9CuYys4leAFeqDURB7P6ep0VC8v8ZYyBfRHbzb8AIzxP74vYzZgGpYTXABfQfebfy4ynr7bAAm5dp6pPbVBPRwxMVBcsKhdSBjH2WqQjdu+gWkx80fGdqdPdOsDLgO+p6odrsptNNZG9PtOx3eN/YaY2V6+vQ2X22xs7LeQq4wcxOvDrGiLWGGCSO4jqCLQfAb0wS/MjzL8n0vjWYdEpId98jIqm9u9HC05fdbQ1TnnH7yHcc5TornSQYF1V3UZErsJoYQkVw54BHK92dYjvcCMG9ffrqE6iuZnonCzNNZjjZsxziwFjXuK3q6fThudgGxTfdLm/y7tSutvojm9VaoMfPc61bw/3qdMwiKckHXVB6CJvGZUe48YHuts+SXcAxLgJVsy02zdgqVpsLdfQe9vuo/f49Nep4nUpZlY6YEDd8xOMYMe2j8C0hZHP7wAclUzPSwp5lfqv33Ho+GxTVd15QF1HwigalxIBDZqMJY1HU+fclWGE8ShjRBQcSGmOU9UmNskS9sIk4VjX3+ZRAVPAndtCuknMlr13n7xLY9TB7J1rUTFMX5Rjm27C7qi4o5SxiNyR7hs5BiPo5VRBonIhZhKLqXOelgPa1dW9FFgwBooqnboYGSJyJhbT5ZvYguW7hliO99c6wFtU9cxCVrPopZ1x7MK+i6hMNE7bz0iT9ACsXeOp7EUi8iO6GVzcwRVPyKlFX3aVsNPqbaldsb03Y2MXzX3rYgtgHUpm11FMRXlejyZ8QYzlOX31C0JW8iOK5pJB6AqfEOoyBiAiH6E6yeeL/haYOc8dbPOy63wldsR28bGcOzAzaPXQ4g5dRSXcuPa2n7N/acynzGAiciymSYzHpp+lquen9sSgfaU56lGU8zY2PQHaFFGQGBSEbozuO62GLSe21ctdSnVnla8vkV9CFYDu8j7574/N07gOXVo42n8+5owf+/zxA5x0S2veZBJOjsOE+agZ2V/tCovcp6+OVkt04HzWN56T2KnJbzQ86TgURo2WmaMnEu0AeIc1wcqcgIiTyaHp2czwv6fdX1URkUESbY7XYUJEZCQX1KRdgDEnV9dNw4i47rKzQQu51z/20wSmkTm5SYwLEfkY8LFkc3015qS7Kd0OgGB9tDV2YeAeferpxPsIZiZZjPWPR9d1v5sVmFo3j2eyssLLL4H90kLwSkyQ2YrKNBMDLHWAg1X1MhH5VshmXSq69j5eTEVP52OO0B4heSvgh5hAqVQRIn237BdVxvw8qmsJ+2E7t8jYbosJtLpZ9VzMPLIm1QLzTFV9vIiUrjPwfigtZqPgn6FliZsN/16MxepxtXX0WxMqgTnnT6VQ5j4fc3jU2ByRD56IBXF7IpVQ5LeS58w/+mDl2Bczt8Tf76Ss0b4a0xr6kWkwx+zta05EFrVs2aV4x2Pm5nlUc2M/us3fRT80EblbVX1Bj7+vr6rz6jZPDeF9GvN+BHMG/QPVBi4f0w69gQeHQTy9NYYJEG/G+Naa2BzfDNvQ7Uxl1vX67q6qJ0h2AXGyBLyQKlLwGCYMlU5eTWIO+NtRCcarYa4JdcHtvB/iGC0FEJELVfVj2CWJTotbYlr73NfQ25Kjx8yMzcF/YHwzau42B76gFhxzZVwxurCqAtDlwkGO3AemU3hWh5GZYppM/q8PyIOYo9I22OD7hHTC319V7xeRNzUpI5lOnGBjXQ9U1X0xYvBbj5UqWmqUWDdX1WdkdmxCuhwTmHlgObZg5k5VS4Azhw3MJSJfwwKzPQZjoodjRB2FI8WOcu/UJ4iRp18EHNGPaandiHomNhmdya+S47rJ0fpXwDuS1H8UZtLzsfCJu1r6LQoupdD1Hao58yOsfx5LxXzWp2JaYxjD8d2yC8wRY9T7uTyfylTg9dgFuEBV3QQxU1W97NgmMIb6aip1f15uRM6smmJVmZyGLcsFzzuwU4B1kY/r4LvyJijxyGkEYUhEFqnqCZgp2AOJ+eKR09BEH83WS6n4kI/HTsB3VPURqqtNZqRyXGh2HrYBpv0dFMphSuOiITCliPxcVU/HTlxGvx2f96U86vJ2rM7wG9scufYDbCH+qohcvJJ5Ny0f4O8i8oNiAlsHvoqtK1HA2gfzvYt4Et0BJd0P5f2q+rb0/6zwvUWWFuDJDevtfTYVNkBETkonH3enEjL81uuIXFMdkWuiFmKRfY/D/LT8up0VGC/6sqoetKqEl1EWiGji8UqvO+AdV0F5Y8cxJ8omaKrS7UF2CsrLng2IiBwKfJjeXecEFhr53xsW81pMOxHNNILttnbCCOxp2Nn5HajUg1AxqY0xf5MSckcrwa5+30NE/BRDPEUzifX3J1V1XsM2dEFEFonIh7AdnftUxEmwUfotokhLDXZam9DN2ASoPeI4KkTkUrHr04/ChNcosIIda45HydegbCpakfJbgPkaxEUmNwVdISK3h9/yHeEYlR/NFNQi5Xr7I4NYG6OrJ2G7+23T/9vSawrrYH5PJcTdq5fR0YZ36GTv5Tvs/O9VhdxM5M+aXOSZI5p/cgacwy8YjOg6pQcgIhdg2jVfYONppIhppWO6ybk7BlH09q6OaUCfgx2x3xHjJfOoxtwF8OmY9rYEv8AQuvlPF42LyEexOR+Pu+btd/NxjjvoFTLWT/VdGZQE67VYNY63/ZCXOb1ujojI9ZjmM/erma12j1rEIVSnkOKasQ126e3O2Bx/MqZp8U2Jp1Ms8OBhNEceNuAITFvlWvWcd7nWuCS4+0WWEdOwE7QHY1ouP8Lt3/OBzyXfr5XGKIJLSeB4UuFZRB79dgndAcP6oSS4DHPqJN8VTsfUsYjI2zDHyaiGdhXz+1S1yTGuZ9PNVH1Sx9tq43d+g7Wj7oRLjNrpZdznEWFF5CQsKFWcABOYsLRSoZXTTvYEzJ/DhSwn6HwyFn1xGgggswvPSic5VglE5AuY4AfdfeqM37EavbuNhzLV+pmYk2Ruxuhg/jVTd4Kk99xUFBelEvPdn+4Tal6/3BkxOj3nwgiYJq9EVyU/tVH6uyRMjKq9GYS6fEfdzcf56u0ozcu6E0il56diJwddkCgJQ3UX1x2G0YILnV6fyEvix/mI03DU3pbGfAW9fVh3SOIEzCzp7SjRSmm+fw87Oee/TWICRukagWFQ8qtRys6kqwpFTbdU16aUcAcm0MZ3ZxC0qmnh9hAYkQaV8jj7Dc9RcJlMeR44RN27aDGdwvwElS9eSYCvmxMl39EZwJrJj+YAzAdrGhU9j2MbrKb3avXFKILLb6jiWHgjH6eq/Y5g+skIxz30xp+oQ0lIGYYx5gPhtnHLSOQw4NtUkqcv/GtiV77XCmVqQc189zSlfqX3ttr8xus8LgHAVto/SFokrrz976YSLqJddh9V7ef42wTxVEXO9CJKJo/JBg6fD9PL4AcxiJVFieHlTpjr0Ds5u0w9InIt4D4kcQEEu9jt2uz94mSPD1KMhtwTX6icpnMHRP87OghGTd5+9KK0oI7S5870IlZkwt2qQl3I+lGC6eULofdHSaDIHS9j+u5Mrf9OxDR6uXnFy/Mbi6vM7Jbxp2R1cjV9nQNq7hTqc34jylqXeLpyShgujVXasHwAW4TzdkRBP8f1mHnUBSqfD3v0Ob3XBKWNzHJGCz44TJk5BplDd6O6FNOxjO567oONUdT2unbO14z8E09IEr63TX58OUrzpGfNTNo1d8guaTMnKGs0nf4iJqn8aBZhcY5uoNtP0mMEfamQ51AYxcflcswZdUOqybImFghquYhMHddMKtF309txtwYV+iCUCKiRfTr5uJSc8GZk6fZV1Uswh6l49HRL4LOquk8NUz+Ibmc6wY60nUfl5zA7lTeJLZjLsUXxX6kcMycw08TRmINnRGSmTlxdYc6Tjf292A7f7d6Kjcu7sJ1QF1T1GExleT5mK+7xh0m+Lm+i+9ZlUhtuzJL3i+bbD7PpHWPR7kshGyGN4f3A2cDCEo0lQc53pJEmH6ZbMNmEis767cg/i5kE18QE+jGsf0q3aJfMfvmpl+dhdBexFDu58lcqwdvjLsyiioK8P5XZ0uv9HFWdkwmQpfmztqruQnXbrgsK4+HvFSISHbO2YZMAAAsISURBVIR97CLTm+3+T2lBzgWqKU1E2vUNg9LiNfSuW0T+VOALXr8cJa1E7cZJRL6nqhfQa/r1PippXHfF/ABi/g9jPleLqU5IeT6+SCi2EPqlror19+6F+ePHg+Mx1lozvIh8Xu0Kg5dRFsB61o7Ur5di5o0872NV9QnAe0Tk5/m7SWDfEzM1fElEzsjKzMdmHJgT26mqcz1mjNN80vjOkNHuncvXLQ0O8fHhHCxuy/4hvffZ8qzsPaiccr1dt2LHnv32eqiE1kdSXptiMYtcMPITqa/B/PgiShqyurX+JMyUtwG9l8FC+fBAScO7gsA/05p0KMa3Ng/tnQReo6oLxa41GAlDCy4icqmq3kq31KiYk+J5qno3tngvwez0flU5qeIPYSdemiLfUUX1fl+EOC75+yWmdRR21PSJdMdQeBpwCll4/iSU+R0yUcvxDSnfsJrXbQMsmFG0iW6vqtv2Yeje9h7zioh8NWlsXkU1LpNYpMWTReTd2St7Yj432wCHq+r9mFe4myNmYgxxc6ox9ol8HybARjxCL5qY9Op8DBqN8VRi1Wdh7dkUc1B8UFX/QqVqXY7127ZUTrRR5b9QRKIWcCO6aUcoOKGLyHlJCNyZaie/kHSrdoZSCIC1s/9fhQkjzhg6mLPl8YOEfbUonifRHdRvK4yGo/Dqi57XV6mO8LrJzNW8Ej7LVPUYEfHIvZOFfLbGjkAuwQT0GXQzUu/vxap6vFggtybI4zGR8h7aVJTmblNt80P08qA6M5DjXRhv2J5eU0tJQ7QfvVrpG0Xk9YMqpxaV+mS6NywbY/T47Zg0lR1pepD/4AmYz8UmlBe1Ej6JOZY/jkrodbwQeKqq/pXqZNc0qgsTnV6WAVFwKTmTr4U5vR6vqt6mseC43knC6QQWr+YHItLkbri8nCg0PQb4qKr+HfNVXBsTJOZgPke5ED9JOPmTBLcYs6uDbTo+LCKljU53ZUz7v0OoWwfj48dlSQfR5xRE5ApVPRt4C8NrNHMXiS76SJuX4+ndUI9hUXsvFwuyNzRG0biAeZ1/AZPS/Npq3+HHOzNKzmCXyIBbQjPkOyqheQwYT5+jZ1BF5Fa16LBnYwtbPAJ4gKpenDHZvTBidXSwHXE8mdIPZ2ILikebdAn6X6hCeuf1jwtECR/Edm9zqYh3DIsp8G0R+TVMTaC52KSenv6eW8yxV9MgWETg/D6nHgdbhhNcIobxYXK8guoG5bXSp8cJMsHb4+2/B/holsZNRbnat4SPYALHBhgj+kyNuaS0UExdtKh2bYTTlDOCCeCHDTWUlwD/TuXw65q8I+gWXEp0NIPKIbgOU/fDJERGHU0hucbIEXewf2d4M0/uQNhhNB8XdxiMdZqkrBavo8/aRVxEblfVDwKfojot5/l0nWhS1e3pvl/Mtb3F0ysFXIX5U7kWdhJbVA+hW3CZSRWltRFE5Ea1kPnvpHA6quadW1T1KOyE1Rx6ndfXozu6d4T79Gyqqk9xfkW34BLHvnQjfB2a3AsW4VqFeLpqLbpvv45wPulppwE/F5F3hDR7UUVF9nH4G3BFwzqdhwk+M0J581T1QBH5Ckxt1j0QIFRa035mtTOwdSfXlE1Q1mgupQopEum6RzuTNtTPwXy4Ik+bg4UA2bVvi2sw0rHTdCTsRMwx0XdCk/Q6F7ma1dVeV2NhsodB9Hr2zzD1zt+FmhtlReSHgNvfnAD9kqt3Z6dO9qcKNOYEew/V7cyDsIDq9k93wJtFdU+Jw/PP21Cq/wJMcHJnLpeY18PiDzj2w+JOjIU0JaewPCpkB7tv6PhC8V6eM5+m4+R04++OeorspVSaqHH6t8mZ5nRsQn9SRK6sqZuPbd3ChoicLyL7iMiuIvKyREd18Dy9j6Ig8Fwq06Mztr9jl60NhIgsxKIGx3Imge20+9bveGQ3pquLQjpOpYmLY9qhlzZzB+Lx8L5rviYw7d6DTdqVEFXN0Wl1FB8Xp7k4tt7+HLPoNhVO0sC3QkS+RBViPfZPXt89qWJf+Hg8CPy4SUPSkf9b6O4XMJ+5GB8pCg9TdD3IeV5ETsR4lTtYDuTBYtcIHIwFwMxPV/m8zOen98sYpiWMvnmx7/PxyvPoR7/DwM0rscyctuPHF2V3XL0W8/OIeEX6LdLAXSJyS8M6fZtqfjvfXgOjIau0mc1c6OpHd4R37sAcy/+RHkW+UBrnpdgciPnXmqOSpusnVDRE+n6Wdt+J1Rgjx8sQkU9hUv31VCq/3LnIHcjuxjQMrxnB1uiE73l2GHzHS4Tb4b0+vmAVISLHYRLwNKodXQdT+54CoHZJ35OpBssl3F9Jw3s5Uj8sDPVxlfqTtTsy7Sy62++OmnU4HdPY+ATyzz6q+uyU5ufYxHo4pBvkAPgQtgs8sGYM3XnM82q6G4597N/TGzj15vgWdsmi73YGtWkF1v/HpJNZOTag29G65MA2LEq0vF74fR9Ma+nlCvA7sYv1muJLGAOKZczBBDuHt8f7wse4Lgqpp5tN9y55NlWAtrHwyd/19z3+yVhq9zDHrzuY9sLr6eUMo311jGObF8+rk9pRivI6LT133zhP24QWTsJOT0Yays28L8dMDpH+f11w7O6HK8P7zke2x+L4OKIDsrdZGs6z07D5H2mqr5+hiFyOLdTfwUzLcVGvo7EOxpN+Q3csGh/76KReclrul3ceFXYQZlIJ6rHMujI62GK+CDhVRHYWkZs8M1XdHdOsOY90rZ+bXQcibUzuoJq7PtZPV9Wo5XTzVpwnfSMIi12Xcjndc6J0shIqM1lM6+2vw1uxueB18vE+WFWf169uJYxqKgKmNC8/UNUDMUfVzanUWG6m+Bt263LuzNkUF2IDHB0Sr2pYv7tU9VuY/f5hjFkKvf4ZOd6MaVS2xVRiD2EL2fJ0Jn86ppZ3qXftVL8zirnV41RsUrtk78chNw1pfohd7recimleU5dhcpA7HosYuxTrOz+9MjeluVhVF2Bqx90wm/T6dN9BMZHefzCVd5GIXN2nLVdgpq4HUj5rYTdBD8K1VFoiv/dn2IBiiMg71UL3vyi1Z0usza6xc+2ZYoLdZViI7T/VZHkN1ucPUC0IjTQfffD9VAffrczCtJCOX2Fau/uptIJ1EZiLEJGzknZlLpVj53oEkxQmuF5GJYT4Di06b7p2aTnVoiHY7t5xIybMLsfmxDKqxSWaolwz4ov/dIyuBgVKi1iIqcrXxObymthu9Q9D5AFM8YULsBNhS6jofkEh+e+xne4szI9rQ+C2tIgMKueXqno0lXlhEvhL5sN2Mzbe92JzZibD+QCCxY+ZQ+UvNYGNd9QsL8AWSXcMnQB+TQMkP66tMVPCw5j/123938Kdr/dNJtAXYY7nm9AtMC/G+MxD2K78UrE7oCIexISzLakug/RwAO6q4AvsEro1Y7MwYfFHTdoacDrWZzsB87HF2stxdwXXxNyKCVu39nGD2CS1YUl6dx3gryLy6Zr0dfgoJgDcm+qxIVUkX8dlqU4rqO69arL+Ho+tR36gZEXNe4swWnKzz3rATZnjfhdE5Fq1II17UJ20WgOjpd0YvCZ35zdM4iZINjbfnTY5DtvifwncA5+0yP9fGLvgoN0pnZxq0aLFPxdql9K6xmbZ/wU+06JFixYtWrRo0aJFixYtWrRo0aJFixYtWrRo0aJFixYtWrRo0aJFixYtWrRo0aJFixYtWrRo0aJFixYtWrRo0aJFixYtWrRo0aJFixYtWrRo0aJFixYtWrRo0aJFixYtWrT4/xn/D7QNPgPyGJj5AAAAAElFTkSuQmCC"/>
+  </g>
+  <line class="cls-31" x1="34.46" y1="438.66" x2="443.12" y2="438.66"/>
+  <g>
+    <g>
+      <text class="cls-11" transform="translate(80.96 480.36)"><tspan x="0" y="0">Application received</tspan></text>
+      <text class="cls-8" transform="translate(80.96 504.36)"><tspan x="0" y="0">24 Apr 2025, 10:05 AM</tspan></text>
+    </g>
+    <g>
+      <text class="cls-11" transform="translate(80.96 543.6)"><tspan x="0" y="0">Documents uploaded</tspan></text>
+      <text class="cls-2" transform="translate(80.96 568.6)"><tspan x="0" y="0">24 Apr 2025, 10:42 AM</tspan></text>
+    </g>
+    <g>
+      <text class="cls-11" transform="translate(80.96 609.52)"><tspan x="0" y="0">Extraction completed</tspan></text>
+      <text class="cls-12" transform="translate(80.96 634.52)"><tspan x="0" y="0">24 Apr 2025, 11:16 AM</tspan></text>
+    </g>
+    <g>
+      <text class="cls-11" transform="translate(80.96 675.44)"><tspan x="0" y="0">Consistency reviewed</tspan></text>
+      <text class="cls-12" transform="translate(80.96 700.44)"><tspan x="0" y="0">24 Apr 2025, 12:00 PM</tspan></text>
+    </g>
+    <g>
+      <text class="cls-11" transform="translate(80.96 741.36)"><tspan x="0" y="0">Closed</tspan></text>
+      <text class="cls-12" transform="translate(80.96 766.36)"><tspan x="0" y="0">24 Apr 2025, 12:46 PM</tspan></text>
+    </g>
+    <rect class="cls-40" x="46.77" y="490.22" width=".16" height="118.54"/>
+    <rect class="cls-40" x="46.77" y="627.73" width=".16" height="46.95"/>
+    <rect class="cls-40" x="46.77" y="693.4" width=".16" height="46.95"/>
+    <g>
+      <circle class="cls-85" cx="46.77" cy="487.63" r="9.32"/>
+      <path class="cls-38" d="M43.48,487.92l2.29,2.29,4.3-4.73"/>
+    </g>
+    <g>
+      <circle class="cls-85" cx="46.77" cy="552.37" r="9.32"/>
+      <path class="cls-38" d="M43.48,552.65l2.29,2.29,4.3-4.73"/>
+    </g>
+    <g>
+      <polyline class="cls-39" points="46.46 611.83 46.46 619.33 51.46 622.33"/>
+      <circle class="cls-39" cx="46.77" cy="618.08" r="9.32"/>
+    </g>
+    <g>
+      <polyline class="cls-39" points="46.46 677.75 46.46 685.25 51.46 688.25"/>
+      <circle class="cls-39" cx="46.77" cy="684" r="9.32"/>
+    </g>
+    <g>
+      <polyline class="cls-39" points="46.46 743.67 46.46 751.17 51.46 754.17"/>
+      <circle class="cls-39" cx="46.77" cy="749.92" r="9.32"/>
+    </g>
+  </g>
+  <rect class="cls-84" x="34.46" y="806.19" width="414.03" height="230.32" rx="10.94" ry="10.94"/>
+  <g>
+    <g>
+      <circle class="cls-85" cx="68.7" cy="822.64" r="5.28"/>
+      <path class="cls-85" d="M58.8,838.04c0-5.87,4.4-8.8,9.9-8.8s9.9,2.93,9.9,8.8h-19.81Z"/>
+    </g>
+    <text class="cls-47" transform="translate(92.43 834.37)"><tspan x="0" y="0">Sou</tspan><tspan class="cls-164" x="30.94" y="0">r</tspan><tspan x="37.76" y="0">cer D</tspan><tspan class="cls-130" x="80.44" y="0">e</tspan><tspan class="cls-90" x="90.37" y="0">t</tspan><tspan x="97.11" y="0">ails</tspan></text>
+  </g>
+  <rect class="cls-84" x="58.8" y="852.16" width="118.27" height="38.72" rx="9.21" ry="9.21"/>
+  <rect class="cls-84" x="184.04" y="852.16" width="240.11" height="38.72" rx="9.21" ry="9.21"/>
+  <rect class="cls-84" x="58.8" y="940.68" width="118.27" height="38.72" rx="9.21" ry="9.21"/>
+  <rect class="cls-84" x="184.04" y="940.68" width="240.11" height="38.72" rx="9.21" ry="9.21"/>
+  <rect class="cls-84" x="58.8" y="896" width="118.27" height="38.72" rx="9.21" ry="9.21"/>
+  <rect class="cls-84" x="184.04" y="896" width="240.11" height="38.72" rx="9.21" ry="9.21"/>
+  <g>
+    <g>
+      <circle class="cls-86" cx="368.76" cy="915.68" r="14.74"/>
+      <path class="cls-83" d="M375.98,919.46l-3.55-2.13c-.52-.31-1.2-.13-1.49.4l-.72,1.3c-.04.07-.14.1-.21.06-1.85-1.07-3.58-2.8-4.65-4.65-.04-.07-.02-.17.06-.21l1.3-.73c.53-.3.71-.97.4-1.49l-2.13-3.55c-.3-.5-.95-.67-1.46-.38-1.65.95-1.55.89-1.61.95-2.02,2-.48,6.57,3.22,10.28,3.71,3.71,8.28,5.24,10.28,3.22.06-.06,0,.04.95-1.61.29-.51.12-1.16-.38-1.46h0Z"/>
+    </g>
+    <g>
+      <circle class="cls-86" cx="405.39" cy="915.68" r="14.74"/>
+      <g>
+        <path class="cls-83" d="M397.56,910.65c2.36,2,6.49,5.51,7.71,6.6.16.15.34.22.52.22s.36-.07.52-.22c1.22-1.1,5.35-4.61,7.71-6.61.15-.12.17-.34.05-.49-.27-.35-.68-.55-1.12-.55h-14.31c-.44,0-.85.2-1.12.55-.12.15-.1.37.05.49Z"/>
+        <path class="cls-83" d="M414.17,911.74c-.13-.06-.28-.04-.38.05-1.54,1.31-3.58,3.04-5.11,4.36-.08.07-.13.17-.12.28,0,.11.05.21.13.27,1.43,1.14,3.57,2.71,5.12,3.83.06.04.14.07.21.07.06,0,.11-.01.16-.04.12-.06.19-.18.19-.32v-8.17c0-.14-.08-.27-.21-.32Z"/>
+        <path class="cls-83" d="M397.77,920.52c1.55-1.12,3.7-2.69,5.12-3.83.08-.07.13-.17.13-.27,0-.11-.04-.21-.12-.28-1.53-1.32-3.57-3.05-5.11-4.36-.11-.09-.26-.11-.38-.05-.13.06-.21.19-.21.32v8.17c0,.13.08.26.19.32.05.03.11.04.16.04.07,0,.15-.02.21-.07Z"/>
+        <path class="cls-83" d="M413.94,921.5c-1.5-1.07-4.26-3.07-5.9-4.41-.13-.11-.33-.11-.46,0-.32.28-.59.52-.79.69-.59.53-1.41.53-2,0-.19-.17-.46-.41-.78-.69-.13-.11-.33-.12-.46,0-1.64,1.33-4.4,3.33-5.9,4.41-.08.06-.14.15-.15.26-.01.1.02.2.09.28.27.29.65.46,1.05.46h14.31c.39,0,.78-.17,1.05-.46.07-.08.1-.18.09-.28-.01-.1-.06-.2-.15-.26Z"/>
+      </g>
+    </g>
+  </g>
+  <rect class="cls-84" x="58.8" y="985.36" width="365.35" height="38.72" rx="9.21" ry="9.21"/>
+  <g>
+    <rect class="cls-84" x="281.13" y="494.03" width="165.45" height="250.79" rx="10.94" ry="10.94"/>
+    <g>
+      <g>
+        <g>
+          <text transform="translate(336.71 583.5) scale(1.07 1)"><tspan><tspan class="cls-51" x="0" y="0">25</tspan><tspan class="cls-44" x="39.92" y="0">%</tspan></tspan></text>
+          <path class="cls-85" d="M406.8,623.51c-1.62,0-3.24-.62-4.48-1.85-2.47-2.47-2.47-6.48,0-8.95,10.01-10.01,15.52-23.32,15.52-37.48s-5.51-27.47-15.52-37.48c-10.01-10.01-23.32-15.52-37.48-15.52s-27.47,5.51-37.48,15.52c-10.01,10.01-15.52,23.32-15.52,37.48s5.51,27.47,15.52,37.48c2.47,2.47,2.47,6.48,0,8.95-2.47,2.47-6.48,2.47-8.95,0-12.4-12.4-19.23-28.89-19.23-46.43s6.83-34.03,19.23-46.43c12.4-12.4,28.89-19.23,46.43-19.23s34.03,6.83,46.43,19.23c12.4,12.4,19.23,28.89,19.23,46.43s-6.83,34.03-19.23,46.43c-1.24,1.24-2.86,1.85-4.48,1.85Z"/>
+          <path class="cls-66" d="M411.28,528.8c-12.4-12.4-28.89-19.23-46.43-19.23-12.56,0-24.57,3.52-34.94,10.06,3.79,2.37,6.32,6.05,7.59,10.18,8.17-4.94,17.55-7.58,27.35-7.58,14.16,0,27.47,5.51,37.48,15.52,10.01,10.01,15.52,23.32,15.52,37.48s-5.51,27.47-15.52,37.48c-2.47,2.47-2.47,6.48,0,8.95,1.24,1.24,2.86,1.85,4.48,1.85s3.24-.62,4.48-1.85c12.4-12.4,19.23-28.89,19.23-46.43s-6.83-34.03-19.23-46.43Z"/>
+        </g>
+        <text class="cls-25" transform="translate(331.91 641.06)"><tspan x="0" y="0">Progress</tspan></text>
+      </g>
+      <g>
+        <text class="cls-27" transform="translate(300.15 725.98)"><tspan x="0" y="0">Days</tspan></text>
+        <text class="cls-27" transform="translate(335.45 725.98)"><tspan x="0" y="0">Hours</tspan></text>
+        <text class="cls-27" transform="translate(368.3 725.98)"><tspan x="0" y="0">Minutes</tspan></text>
+        <text class="cls-27" transform="translate(405.5 725.98)"><tspan x="0" y="0">Seconds</tspan></text>
+        <g>
+          <rect class="cls-159" x="433.51" y="695.53" width="1.4" height="4.86"/>
+          <g>
+            <rect class="cls-65" x="294.8" y="681.61" width="28.79" height="33.07" rx="3.86" ry="3.86"/>
+            <rect class="cls-62" x="331.77" y="681.61" width="28.79" height="33.07" rx="3.86" ry="3.86"/>
+            <rect class="cls-69" x="368.96" y="681.61" width="28.79" height="33.07" rx="3.86" ry="3.86"/>
+            <rect class="cls-67" x="406.12" y="681.61" width="28.79" height="33.07" rx="3.86" ry="3.86"/>
+            <rect class="cls-98" x="294.75" y="695.36" width="1.4" height="4.86"/>
+            <path class="cls-85" d="M298.35,698.22l.09-2.4c0-.28,0-.5.02-.67.01-.17.05-.51.12-1.01.07-.51.14-.93.22-1.29.08-.35.19-.69.34-1.01.31-.71.82-1.26,1.54-1.64.71-.38,1.59-.57,2.61-.57,2.22,0,3.68.85,4.37,2.56.08.21.14.43.2.65.06.23.1.45.13.68l.23,4.75v1.07c0,1.32-.05,2.37-.16,3.15-.1.78-.28,1.47-.53,2.07-.69,1.65-2.14,2.48-4.34,2.48-1.37,0-2.47-.37-3.28-1.12-.35-.35-.65-.8-.9-1.36-.25-.56-.42-1.24-.52-2.05-.1-.81-.14-1.93-.14-3.36v-.92ZM301.67,699.79c0,2.29.05,3.65.16,4.05.1.26.28.47.53.64.25.16.55.24.89.24.62,0,1.05-.22,1.31-.67.07-.11.13-.25.17-.43.04-.18.06-.39.06-.62,0-.07,0-.46.02-1.18.02-.72.02-1.4.02-2.05v-2.83c0-2.27-.04-3.56-.12-3.87-.05-.31-.21-.56-.48-.76-.27-.2-.6-.3-.99-.3-.65,0-1.1.25-1.36.76l-.06.19-.06.19c-.08.42-.12,1.68-.12,3.8v2.85Z"/>
+            <path class="cls-85" d="M310.14,701.26h3.08v.5c0,1.96.6,2.94,1.81,2.94.59,0,1.04-.29,1.33-.86.12-.25.23-.68.32-1.29.09-.61.13-1.27.13-1.96,0-.98-.17-1.76-.5-2.32-.33-.57-.79-.85-1.39-.85-.95,0-1.52.47-1.7,1.4h-2.92l.47-8.87h8.46v2.7h-5.99l-.18,3.39c.41-.36.79-.61,1.15-.75.35-.13.77-.2,1.27-.2,1.51,0,2.64.47,3.42,1.42.77.95,1.16,2.36,1.16,4.23,0,1.42-.18,2.6-.55,3.53-.37.93-.94,1.63-1.71,2.08-.77.45-1.75.68-2.93.68-1.43,0-2.54-.37-3.35-1.1-.38-.38-.66-.78-.83-1.2-.21-.49-.35-.95-.42-1.4-.04-.27-.07-.56-.09-.88-.02-.32-.03-.71-.03-1.18Z"/>
+            <rect class="cls-149" x="322.19" y="695.36" width="1.4" height="4.86"/>
+            <rect class="cls-124" x="294.8" y="697.95" width="28.79" height=".38"/>
+            <rect class="cls-140" x="331.71" y="695.35" width="1.4" height="4.86"/>
+            <path class="cls-85" d="M339.18,706.71v-11.93h-3.92v-2.02c.36,0,.68-.02.97-.06.29-.04.6-.09.92-.16.32-.07.69-.2,1.1-.41.48-.25.88-.57,1.22-.97.12-.15.24-.36.35-.61.11-.25.2-.55.29-.91h2.2v17.06h-3.13Z"/>
+            <path class="cls-85" d="M347.15,700.98h3.1v.5c0,.57.03,1.03.09,1.41.06.37.15.67.28.91.29.53.77.8,1.43.8s1.1-.23,1.38-.7c.13-.22.24-.53.31-.93.08-.39.12-.86.12-1.39,0-1.3-.24-2.12-.72-2.47-.17-.14-.38-.23-.64-.28-.26-.05-.69-.07-1.28-.07h-.71v-2.21l.27.02h.23c.9,0,1.55-.2,1.96-.59.41-.39.62-1.03.62-1.9,0-1.45-.54-2.18-1.61-2.18-.58,0-1,.19-1.26.57-.22.32-.32.9-.32,1.76v.42h-3.08v-.47c0-1,.12-1.77.37-2.32.21-.48.52-.88.93-1.22.41-.33.92-.59,1.53-.77.61-.18,1.26-.27,1.98-.27.95,0,1.77.18,2.47.54.7.36,1.23.89,1.6,1.58.37.69.56,1.5.56,2.43,0,.75-.15,1.39-.45,1.92-.11.2-.23.38-.35.53-.13.15-.28.29-.45.39-.29.19-.78.37-1.46.54.22,0,.42.02.61.05.19.03.36.08.5.13.26.09.52.25.76.46.8.66,1.2,1.8,1.2,3.41,0,1.1-.14,2.02-.42,2.73-.35.85-.92,1.51-1.73,1.98-.81.47-1.77.71-2.9.71-2.12,0-3.55-.68-4.29-2.05-.43-.77-.65-1.93-.65-3.49v-.5Z"/>
+            <rect class="cls-56" x="359.15" y="695.35" width="1.4" height="4.86"/>
+            <rect class="cls-124" x="331.77" y="697.94" width="28.79" height=".38"/>
+            <rect class="cls-57" x="368.9" y="695.35" width="1.4" height="4.86"/>
+            <path class="cls-85" d="M372.53,706.71c0-.32,0-.63.02-.93.02-.29.04-.57.06-.84.03-.27.09-.64.2-1.11.16-.73.54-1.56,1.12-2.48.29-.46.6-.89.93-1.29.32-.4.68-.78,1.05-1.14l1.71-1.59c1.01-.99,1.52-2.11,1.52-3.37,0-.63-.15-1.12-.45-1.48-.3-.36-.71-.54-1.24-.54-.59,0-1.04.21-1.32.63-.29.42-.43,1.07-.43,1.96v.79h-3.08c0-.52,0-.92.03-1.21.02-.29.06-.6.11-.94.08-.49.24-.97.45-1.44.63-1.42,2.1-2.13,4.41-2.13,1.01,0,1.88.18,2.6.54.72.36,1.27.88,1.65,1.56.37.68.56,1.51.56,2.48,0,.68-.11,1.33-.32,1.95-.15.45-.39.9-.74,1.34-.17.22-.39.47-.66.77-.27.3-.59.64-.97,1.03-.59.58-1.12,1.11-1.58,1.6-.46.49-.87.95-1.24,1.38-.37.44-.71,1.02-1.03,1.76h6.31v2.71h-9.69Z"/>
+            <path class="cls-85" d="M384.36,698.22l.09-2.4c0-.28,0-.5.02-.67.01-.17.05-.51.12-1.01.07-.51.14-.93.22-1.29.08-.35.19-.69.34-1.01.31-.71.82-1.26,1.54-1.64.71-.38,1.59-.57,2.61-.57,2.22,0,3.68.85,4.37,2.56.08.21.14.43.2.65.06.23.1.45.13.68l.23,4.75v1.07c0,1.32-.05,2.37-.16,3.15-.1.78-.28,1.47-.53,2.07-.69,1.65-2.14,2.48-4.34,2.48-1.37,0-2.47-.37-3.28-1.12-.35-.35-.65-.8-.9-1.36-.25-.56-.42-1.24-.52-2.05-.1-.81-.14-1.93-.14-3.36v-.92ZM387.69,699.78c0,2.29.05,3.65.16,4.05.1.26.28.47.53.64.25.16.55.24.89.24.62,0,1.05-.22,1.31-.67.07-.11.13-.25.17-.43.04-.18.06-.39.06-.62,0-.07,0-.46.02-1.18.02-.72.02-1.4.02-2.05v-2.83c0-2.27-.04-3.56-.12-3.87-.05-.31-.21-.56-.48-.76-.27-.2-.6-.3-.99-.3-.65,0-1.1.25-1.36.76l-.06.19-.06.19c-.08.42-.12,1.68-.12,3.8v2.85Z"/>
+            <rect class="cls-60" x="396.34" y="695.35" width="1.4" height="4.86"/>
+            <rect class="cls-124" x="368.96" y="697.94" width="28.79" height=".38"/>
+            <rect class="cls-109" x="406.07" y="695.53" width="1.4" height="4.86"/>
+            <path class="cls-85" d="M415.12,706.89v-3.53h-5.62v-2.85s5.27-10.68,5.27-10.68h3.38v10.87h1.49v2.66h-1.49v3.53h-3.04ZM411.88,700.77h3.31v-7.25l-3.31,7.25Z"/>
+            <path class="cls-85" d="M423.7,706.89c.16-1.47.3-2.51.42-3.14.12-.63.3-1.38.56-2.26.32-1.03.6-1.9.85-2.6.38-1.03.75-1.94,1.1-2.71.36-.77.88-1.84,1.59-3.22h-6.7v-2.8h9.87v2.44c-.4.76-.75,1.43-1.03,2.01-.29.58-.53,1.09-.72,1.53-.35.8-.72,1.86-1.12,3.16-.13.42-.25.83-.35,1.21-.1.38-.19.74-.27,1.09-.08.34-.17.79-.26,1.35-.09.56-.15.89-.16,1-.12.83-.23,1.82-.35,2.95h-3.42Z"/>
+            <rect class="cls-124" x="406.12" y="698.12" width="28.79" height=".38"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g>
+    <rect class="cls-133" x="360.12" y="122.06" width="83" height="38" rx="8" ry="8"/>
+    <text class="cls-14" transform="translate(378.07 147.73)"><tspan x="0" y="0">OPEN</tspan></text>
+  </g>
+  <g>
+    <g>
+      <circle class="cls-86" cx="368.76" cy="1004.64" r="14.74"/>
+      <path class="cls-83" d="M375.98,1008.42l-3.55-2.13c-.52-.31-1.2-.13-1.49.4l-.72,1.3c-.04.07-.14.1-.21.06-1.85-1.07-3.58-2.8-4.65-4.65-.04-.07-.02-.17.06-.21l1.3-.73c.53-.3.71-.97.4-1.49l-2.13-3.55c-.3-.5-.95-.67-1.46-.38-1.65.95-1.55.89-1.61.95-2.02,2-.48,6.57,3.22,10.28,3.71,3.71,8.28,5.24,10.28,3.22.06-.06,0,.04.95-1.61.29-.51.12-1.16-.38-1.46h0Z"/>
+    </g>
+    <g>
+      <circle class="cls-86" cx="405.39" cy="1004.64" r="14.74"/>
+      <g>
+        <path class="cls-83" d="M397.56,999.61c2.36,2,6.49,5.51,7.71,6.6.16.15.34.22.52.22s.36-.07.52-.22c1.22-1.1,5.35-4.61,7.71-6.61.15-.12.17-.34.05-.49-.27-.35-.68-.55-1.12-.55h-14.31c-.44,0-.85.2-1.12.55-.12.15-.1.37.05.49Z"/>
+        <path class="cls-83" d="M414.17,1000.69c-.13-.06-.28-.04-.38.05-1.54,1.31-3.58,3.04-5.11,4.36-.08.07-.13.17-.12.28,0,.11.05.21.13.27,1.43,1.14,3.57,2.71,5.12,3.83.06.04.14.07.21.07.06,0,.11-.01.16-.04.12-.06.19-.18.19-.32v-8.17c0-.14-.08-.27-.21-.32Z"/>
+        <path class="cls-83" d="M397.77,1009.48c1.55-1.12,3.7-2.69,5.12-3.83.08-.07.13-.17.13-.27,0-.11-.04-.21-.12-.28-1.53-1.32-3.57-3.05-5.11-4.36-.11-.09-.26-.11-.38-.05-.13.06-.21.19-.21.32v8.17c0,.13.08.26.19.32.05.03.11.04.16.04.07,0,.15-.02.21-.07Z"/>
+        <path class="cls-83" d="M413.94,1010.45c-1.5-1.07-4.26-3.07-5.9-4.41-.13-.11-.33-.11-.46,0-.32.28-.59.52-.79.69-.59.53-1.41.53-2,0-.19-.17-.46-.41-.78-.69-.13-.11-.33-.12-.46,0-1.64,1.33-4.4,3.33-5.9,4.41-.08.06-.14.15-.15.26-.01.1.02.2.09.28.27.29.65.46,1.05.46h14.31c.39,0,.78-.17,1.05-.46.07-.08.1-.18.09-.28-.01-.1-.06-.2-.15-.26Z"/>
+      </g>
+    </g>
+  </g>
+  <text class="cls-26" transform="translate(75.25 875.25)"><tspan class="cls-92" x="0" y="0">L</tspan><tspan x="5.26" y="0">G Code</tspan></text>
+  <text class="cls-26" transform="translate(200.49 875.25)"><tspan class="cls-92" x="0" y="0">L</tspan><tspan x="5.26" y="0">G name</tspan></text>
+  <text class="cls-26" transform="translate(75.25 963.77)"><tspan x="0" y="0">Branch Code</tspan></text>
+  <text class="cls-26" transform="translate(200.49 963.77)"><tspan x="0" y="0">Branch name</tspan></text>
+  <text class="cls-26" transform="translate(75.25 919.09)"><tspan class="cls-138" x="0" y="0">L</tspan><tspan x="5.24" y="0">C Code</tspan></text>
+  <text class="cls-26" transform="translate(200.49 919.09)"><tspan class="cls-138" x="0" y="0">L</tspan><tspan x="5.24" y="0">C name</tspan></text>
+  <text class="cls-26" transform="translate(75.25 1008.45)"><tspan x="0" y="0">Branch Manager name</tspan></text>
+  <path class="cls-71" d="M1838.28,776.41l7.66-7.66M1841.76,776.41l4.18-4.18"/>
+  <g>
+    <g>
+      <circle class="cls-55" cx="705.09" cy="316.28" r="10.52"/>
+      <text class="cls-54" transform="translate(701.79 321.06)"><tspan x="0" y="0">2</tspan></text>
+      <circle class="cls-133" cx="733.64" cy="316.28" r="10.52"/>
+      <text class="cls-54" transform="translate(730.64 320.23)"><tspan x="0" y="0">3</tspan></text>
+    </g>
+    <g>
+      <circle class="cls-55" cx="899.47" cy="316.28" r="10.52"/>
+      <text class="cls-54" transform="translate(896.17 321.06)"><tspan x="0" y="0">2</tspan></text>
+      <circle class="cls-133" cx="928.02" cy="316.28" r="10.52"/>
+      <text class="cls-54" transform="translate(925.02 320.23)"><tspan x="0" y="0">3</tspan></text>
+    </g>
+    <g>
+      <circle class="cls-55" cx="1175.22" cy="316.28" r="10.52"/>
+      <text class="cls-54" transform="translate(1171.91 321.06)"><tspan x="0" y="0">2</tspan></text>
+      <circle class="cls-133" cx="1203.77" cy="316.28" r="10.52"/>
+      <text class="cls-54" transform="translate(1200.77 320.23)"><tspan x="0" y="0">3</tspan></text>
+    </g>
+    <g>
+      <circle class="cls-55" cx="1500.68" cy="316.28" r="10.52"/>
+      <text class="cls-54" transform="translate(1497.38 321.06)"><tspan x="0" y="0">2</tspan></text>
+      <circle class="cls-133" cx="1529.24" cy="316.28" r="10.52"/>
+      <text class="cls-54" transform="translate(1526.24 320.23)"><tspan x="0" y="0">3</tspan></text>
+    </g>
+    <text class="cls-4" transform="translate(529.18 322.42)"><tspan x="0" y="0">Compa</tspan><tspan class="cls-117" x="64.03" y="0">n</tspan><tspan x="75.44" y="0">y d</tspan><tspan class="cls-130" x="102.64" y="0">e</tspan><tspan class="cls-90" x="113.57" y="0">t</tspan><tspan x="120.98" y="0">ails</tspan></text>
+    <text class="cls-4" transform="translate(791.27 322.42)"><tspan x="0" y="0">Di</tspan><tspan class="cls-93" x="19.27" y="0">r</tspan><tspan x="26.84" y="0">ec</tspan><tspan class="cls-90" x="47.13" y="0">t</tspan><tspan x="54.54" y="0">o</tspan><tspan class="cls-152" x="66.37" y="0">r</tspan><tspan x="73.92" y="0">s</tspan></text>
+    <text class="cls-4" transform="translate(992.81 322.42)"><tspan x="0" y="0">Ben</tspan><tspan class="cls-136" x="35.21" y="0">e</tspan><tspan x="46.13" y="0">ficial </tspan><tspan class="cls-167" x="94.17" y="0">o</tspan><tspan x="105.95" y="0">wne</tspan><tspan class="cls-152" x="145.22" y="0">r</tspan><tspan x="152.78" y="0">s</tspan></text>
+    <text class="cls-4" transform="translate(1270.88 322.42)"><tspan x="0" y="0">Authorised Sign</tspan><tspan class="cls-105" x="144.29" y="0">a</tspan><tspan class="cls-90" x="154.95" y="0">t</tspan><tspan x="162.36" y="0">ories</tspan></text>
+    <line class="cls-34" x1="519.22" y1="337.19" x2="1877.77" y2="337.19"/>
+    <rect class="cls-100" x="519.22" y="334.96" width="226.34" height="4.47"/>
+  </g>
+  <rect class="cls-36" x="519.22" y="368.61" width="2485.02" height="1405.34" rx="12" ry="12"/>
+  <text class="cls-4" transform="translate(536.82 425.82)"><tspan class="cls-156" x="0" y="0">D</tspan><tspan class="cls-127" x="14.69" y="0">A</tspan><tspan class="cls-118" x="27.65" y="0">T</tspan><tspan class="cls-73" x="38.15" y="0">A FIELD</tspan></text>
+  <line class="cls-32" x1="852.21" y1="368.61" x2="852.21" y2="1773.95"/>
+  <text class="cls-19" transform="translate(902.09 403.82)"><tspan x="0" y="0">Certifi</tspan><tspan class="cls-160" x="55.61" y="0">c</tspan><tspan class="cls-105" x="64.69" y="0">a</tspan><tspan class="cls-152" x="75.35" y="0">t</tspan><tspan x="82.7" y="0">e of</tspan></text>
+  <text class="cls-19" transform="translate(902.09 427.29)"><tspan x="0" y="0">In</tspan><tspan class="cls-132" x="17.67" y="0">c</tspan><tspan x="26.77" y="0">orpo</tspan><tspan class="cls-139" x="70.05" y="0">r</tspan><tspan class="cls-105" x="77.39" y="0">a</tspan><tspan x="88.04" y="0">tion</tspan></text>
+  <text class="cls-16" transform="translate(902.09 450.76)"><tspan x="0" y="0">PDF p.31</tspan></text>
+  <line class="cls-30" x1="1119.93" y1="368.61" x2="1119.93" y2="1773.95"/>
+  <text class="cls-19" transform="translate(1169.81 414.09)"><tspan x="0" y="0">M</tspan><tspan class="cls-143" x="19.23" y="0">O</tspan><tspan x="33.81" y="0">A</tspan></text>
+  <text class="cls-16" transform="translate(1169.81 443.43)"><tspan x="0" y="0">PDF pp.19–22</tspan></text>
+  <line class="cls-30" x1="1387.65" y1="368.61" x2="1387.65" y2="1773.95"/>
+  <text class="cls-19" transform="translate(1437.53 414.09)"><tspan class="cls-143" x="0" y="0">AO</tspan><tspan x="27.61" y="0">A</tspan></text>
+  <text class="cls-16" transform="translate(1437.53 443.43)"><tspan x="0" y="0">PDF pp.11–18</tspan></text>
+  <line class="cls-30" x1="1655.37" y1="368.61" x2="1655.37" y2="1773.95"/>
+  <text class="cls-19" transform="translate(1705.25 403.82)"><tspan x="0" y="0">Compa</tspan><tspan class="cls-117" x="64.03" y="0">n</tspan><tspan x="75.44" y="0">y </tspan><tspan class="cls-113" x="90.84" y="0">P</tspan><tspan x="101.05" y="0">AN (e-</tspan></text>
+  <text class="cls-19" transform="translate(1705.25 427.29)"><tspan class="cls-113" x="0" y="0">P</tspan><tspan x="10.22" y="0">AN)</tspan></text>
+  <text class="cls-16" transform="translate(1705.25 450.76)"><tspan x="0" y="0">PDF p.30</tspan></text>
+  <line class="cls-30" x1="1923.09" y1="368.61" x2="1923.09" y2="1773.95"/>
+  <text class="cls-19" transform="translate(1972.96 414.09)"><tspan x="0" y="0">G</tspan><tspan class="cls-90" x="14.02" y="0">S</tspan><tspan x="24.2" y="0">T </tspan><tspan class="cls-148" x="40.07" y="0">R</tspan><tspan x="52.13" y="0">egi</tspan><tspan class="cls-93" x="79.04" y="0">s</tspan><tspan x="87.57" y="0">t</tspan><tspan class="cls-139" x="95.2" y="0">r</tspan><tspan class="cls-105" x="102.53" y="0">a</tspan><tspan x="113.19" y="0">tion</tspan></text>
+  <text class="cls-16" transform="translate(1972.96 443.43)"><tspan x="0" y="0">PDF pp.27–29</tspan></text>
+  <line class="cls-30" x1="2190.81" y1="368.61" x2="2190.81" y2="1773.95"/>
+  <text class="cls-19" transform="translate(2240.68 403.82)"><tspan x="0" y="0">Ac</tspan><tspan class="cls-132" x="22.54" y="0">c</tspan><tspan x="31.64" y="0">ou</tspan><tspan class="cls-105" x="55.27" y="0">n</tspan><tspan x="66.87" y="0">t Opening</tspan></text>
+  <text class="cls-19" transform="translate(2240.68 427.29)"><tspan class="cls-152" x="0" y="0">F</tspan><tspan x="9.83" y="0">orm</tspan></text>
+  <text class="cls-16" transform="translate(2240.68 450.76)"><tspan x="0" y="0">PDF pp.1–6</tspan></text>
+  <line class="cls-30" x1="2458.52" y1="368.61" x2="2458.52" y2="1773.95"/>
+  <text class="cls-19" transform="translate(2508.4 414.09)"><tspan x="0" y="0">Boa</tspan><tspan class="cls-152" x="35.02" y="0">r</tspan><tspan x="42.57" y="0">d </tspan><tspan class="cls-148" x="59.35" y="0">R</tspan><tspan x="71.41" y="0">esolution</tspan></text>
+  <text class="cls-16" transform="translate(2508.4 443.43)"><tspan x="0" y="0">PDF p.10</tspan></text>
+  <line class="cls-30" x1="2726.24" y1="368.61" x2="2726.24" y2="1773.95"/>
+  <text class="cls-19" transform="translate(2776.12 414.09)"><tspan x="0" y="0">UBO Decla</tspan><tspan class="cls-139" x="96.96" y="0">r</tspan><tspan class="cls-105" x="104.3" y="0">a</tspan><tspan x="114.95" y="0">tion</tspan></text>
+  <text class="cls-16" transform="translate(2776.12 443.43)"><tspan x="0" y="0">PDF pp.7–8</tspan></text>
+  <line class="cls-33" x1="519.22" y1="468.37" x2="3004.23" y2="468.37"/>
+  <line class="cls-30" x1="852.21" y1="368.61" x2="852.21" y2="1773.95"/>
+  <line class="cls-35" x1="519.22" y1="469.83" x2="3004.23" y2="469.83"/>
+  <path class="cls-28" d="M541.22,494.04l5.87,5.87,5.87-5.87"/>
+  <text class="cls-53" transform="translate(567.62 504.31)"><tspan class="cls-73" x="0" y="0">Ide</tspan><tspan class="cls-110" x="32.77" y="0">n</tspan><tspan class="cls-73" x="45.72" y="0">tity</tspan></text>
+  <line class="cls-35" x1="519.22" y1="524.11" x2="3004.23" y2="524.11"/>
+  <text class="cls-53" transform="translate(536.82 556.38)"><tspan class="cls-73" x="0" y="0">Compa</tspan><tspan class="cls-122" x="70.74" y="0">n</tspan><tspan class="cls-73" x="83.49" y="0">y Name</tspan></text>
+  <text class="cls-3" transform="translate(536.82 578.39)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 8 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-94" x="859.55" y="531.45" width="252.32" height="90.95" rx="6" ry="6"/>
+  <text class="cls-7" transform="translate(871.28 557.85)"><tspan class="cls-137" x="0" y="0">Z</tspan><tspan x="8.33" y="0">ARI</tspan><tspan class="cls-88" x="33.06" y="0">T</tspan><tspan x="41.32" y="0">O </tspan><tspan class="cls-148" x="57.3" y="0">D</tspan><tspan class="cls-108" x="68.12" y="0">AT</tspan><tspan x="84.49" y="0">A SO</tspan><tspan class="cls-97" x="119.16" y="0">L</tspan><tspan x="126.34" y="0">UTIONS</tspan></text>
+  <text class="cls-7" transform="translate(871.28 579.12)"><tspan x="0" y="0">PRI</tspan><tspan class="cls-150" x="23.61" y="0">V</tspan><tspan class="cls-108" x="32.98" y="0">A</tspan><tspan x="41.99" y="0">TE LIMITED</tspan></text>
+  <circle class="cls-155" cx="883.02" cy="604.79" r="10.27"/>
+  <path class="cls-29" d="M877.89,604.79l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(900.62 611.39)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="1127.27" y="531.45" width="252.32" height="90.95" rx="6" ry="6"/>
+  <text class="cls-7" transform="translate(1139 557.85)"><tspan class="cls-137" x="0" y="0">Z</tspan><tspan x="8.33" y="0">ARI</tspan><tspan class="cls-88" x="33.06" y="0">T</tspan><tspan x="41.32" y="0">O </tspan><tspan class="cls-148" x="57.3" y="0">D</tspan><tspan class="cls-108" x="68.12" y="0">AT</tspan><tspan x="84.49" y="0">A SO</tspan><tspan class="cls-97" x="119.16" y="0">L</tspan><tspan x="126.34" y="0">UTIONS</tspan></text>
+  <text class="cls-7" transform="translate(1139 579.12)"><tspan x="0" y="0">PRI</tspan><tspan class="cls-150" x="23.61" y="0">V</tspan><tspan class="cls-108" x="32.98" y="0">A</tspan><tspan x="41.99" y="0">TE LIMITED</tspan></text>
+  <circle class="cls-155" cx="1150.74" cy="604.79" r="10.27"/>
+  <path class="cls-29" d="M1145.6,604.79l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(1168.34 611.39)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="1394.99" y="531.45" width="252.32" height="90.95" rx="6" ry="6"/>
+  <text class="cls-7" transform="translate(1406.72 557.85)"><tspan class="cls-137" x="0" y="0">Z</tspan><tspan x="8.33" y="0">ARI</tspan><tspan class="cls-88" x="33.06" y="0">T</tspan><tspan x="41.32" y="0">O </tspan><tspan class="cls-148" x="57.3" y="0">D</tspan><tspan class="cls-108" x="68.12" y="0">AT</tspan><tspan x="84.49" y="0">A SO</tspan><tspan class="cls-97" x="119.16" y="0">L</tspan><tspan x="126.34" y="0">UTIONS</tspan></text>
+  <text class="cls-7" transform="translate(1406.72 579.12)"><tspan x="0" y="0">PRI</tspan><tspan class="cls-150" x="23.61" y="0">V</tspan><tspan class="cls-108" x="32.98" y="0">A</tspan><tspan x="41.99" y="0">TE LIMITED</tspan></text>
+  <circle class="cls-155" cx="1418.46" cy="604.79" r="10.27"/>
+  <path class="cls-29" d="M1413.32,604.79l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(1436.06 611.39)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="1662.7" y="531.45" width="252.32" height="90.95" rx="6" ry="6"/>
+  <text class="cls-7" transform="translate(1674.44 557.85)"><tspan class="cls-137" x="0" y="0">Z</tspan><tspan x="8.33" y="0">ARI</tspan><tspan class="cls-88" x="33.06" y="0">T</tspan><tspan x="41.32" y="0">O </tspan><tspan class="cls-148" x="57.3" y="0">D</tspan><tspan class="cls-108" x="68.12" y="0">AT</tspan><tspan x="84.49" y="0">A SO</tspan><tspan class="cls-97" x="119.16" y="0">L</tspan><tspan x="126.34" y="0">UTIONS</tspan></text>
+  <text class="cls-7" transform="translate(1674.44 579.12)"><tspan x="0" y="0">PRI</tspan><tspan class="cls-150" x="23.61" y="0">V</tspan><tspan class="cls-108" x="32.98" y="0">A</tspan><tspan x="41.99" y="0">TE LIMITED</tspan></text>
+  <circle class="cls-155" cx="1686.18" cy="604.79" r="10.27"/>
+  <path class="cls-29" d="M1681.04,604.79l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(1703.78 611.39)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="1930.42" y="531.45" width="252.32" height="90.95" rx="6" ry="6"/>
+  <text class="cls-7" transform="translate(1942.16 557.85)"><tspan class="cls-137" x="0" y="0">Z</tspan><tspan x="8.33" y="0">ARI</tspan><tspan class="cls-88" x="33.06" y="0">T</tspan><tspan x="41.32" y="0">O </tspan><tspan class="cls-148" x="57.3" y="0">D</tspan><tspan class="cls-108" x="68.12" y="0">AT</tspan><tspan x="84.49" y="0">A SO</tspan><tspan class="cls-97" x="119.16" y="0">L</tspan><tspan x="126.34" y="0">UTIONS</tspan></text>
+  <text class="cls-7" transform="translate(1942.16 579.12)"><tspan x="0" y="0">PRI</tspan><tspan class="cls-150" x="23.61" y="0">V</tspan><tspan class="cls-108" x="32.98" y="0">A</tspan><tspan x="41.99" y="0">TE LIMITED</tspan></text>
+  <circle class="cls-155" cx="1953.89" cy="604.79" r="10.27"/>
+  <path class="cls-29" d="M1948.76,604.79l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(1971.5 611.39)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="2198.14" y="531.45" width="252.32" height="90.95" rx="6" ry="6"/>
+  <text class="cls-7" transform="translate(2209.88 557.85)"><tspan class="cls-137" x="0" y="0">Z</tspan><tspan x="8.33" y="0">ARI</tspan><tspan class="cls-88" x="33.06" y="0">T</tspan><tspan x="41.32" y="0">O </tspan><tspan class="cls-148" x="57.3" y="0">D</tspan><tspan class="cls-108" x="68.12" y="0">AT</tspan><tspan x="84.49" y="0">A SO</tspan><tspan class="cls-97" x="119.16" y="0">L</tspan><tspan x="126.34" y="0">UTIONS</tspan></text>
+  <text class="cls-7" transform="translate(2209.88 579.12)"><tspan x="0" y="0">PRI</tspan><tspan class="cls-150" x="23.61" y="0">V</tspan><tspan class="cls-108" x="32.98" y="0">A</tspan><tspan x="41.99" y="0">TE LIMITED</tspan></text>
+  <circle class="cls-155" cx="2221.61" cy="604.79" r="10.27"/>
+  <path class="cls-29" d="M2216.48,604.79l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(2239.22 611.39)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="2465.86" y="531.45" width="252.32" height="90.95" rx="6" ry="6"/>
+  <text class="cls-7" transform="translate(2477.6 557.85)"><tspan class="cls-137" x="0" y="0">Z</tspan><tspan x="8.33" y="0">ARI</tspan><tspan class="cls-88" x="33.06" y="0">T</tspan><tspan x="41.32" y="0">O </tspan><tspan class="cls-148" x="57.3" y="0">D</tspan><tspan class="cls-108" x="68.12" y="0">AT</tspan><tspan x="84.49" y="0">A SO</tspan><tspan class="cls-97" x="119.16" y="0">L</tspan><tspan x="126.34" y="0">UTIONS</tspan></text>
+  <text class="cls-7" transform="translate(2477.6 579.12)"><tspan x="0" y="0">PRI</tspan><tspan class="cls-150" x="23.61" y="0">V</tspan><tspan class="cls-108" x="32.98" y="0">A</tspan><tspan x="41.99" y="0">TE LIMITED</tspan></text>
+  <circle class="cls-155" cx="2489.33" cy="604.79" r="10.27"/>
+  <path class="cls-29" d="M2484.2,604.79l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(2506.94 611.39)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="2733.58" y="531.45" width="252.32" height="90.95" rx="6" ry="6"/>
+  <text class="cls-7" transform="translate(2745.31 557.85)"><tspan class="cls-137" x="0" y="0">Z</tspan><tspan x="8.33" y="0">ARI</tspan><tspan class="cls-88" x="33.06" y="0">T</tspan><tspan x="41.32" y="0">O </tspan><tspan class="cls-148" x="57.3" y="0">D</tspan><tspan class="cls-108" x="68.12" y="0">AT</tspan><tspan x="84.49" y="0">A SO</tspan><tspan class="cls-97" x="119.16" y="0">L</tspan><tspan x="126.34" y="0">UTIONS</tspan></text>
+  <text class="cls-7" transform="translate(2745.31 579.12)"><tspan x="0" y="0">PRI</tspan><tspan class="cls-150" x="23.61" y="0">V</tspan><tspan class="cls-108" x="32.98" y="0">A</tspan><tspan x="41.99" y="0">TE LIMITED</tspan></text>
+  <circle class="cls-155" cx="2757.05" cy="604.79" r="10.27"/>
+  <path class="cls-29" d="M2751.92,604.79l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(2774.65 611.39)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <line class="cls-35" x1="519.22" y1="629.73" x2="3004.23" y2="629.73"/>
+  <text class="cls-50" transform="translate(536.82 662)"><tspan x="0" y="0">CIN</tspan></text>
+  <text class="cls-3" transform="translate(536.82 684.01)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 2 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-94" x="859.55" y="637.07" width="252.32" height="83.62" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(871.28 663.47)"><tspan x="0" y="0">U62020MH2023</tspan><tspan class="cls-91" x="120.26" y="0">P</tspan><tspan class="cls-104" x="129.48" y="0">T</tspan><tspan x="137.88" y="0">C398848</tspan></text>
+  <g>
+    <circle class="cls-155" cx="883.02" cy="703.08" r="10.27"/>
+    <path class="cls-29" d="M877.89,703.08l3.67,3.81,6.75-7.33"/>
+  </g>
+  <text class="cls-17" transform="translate(900.62 709.68)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-119" x="1127.27" y="637.07" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-13" transform="translate(1193.14 686.21)"><tspan x="0" y="0">Not Applicable</tspan></text>
+  <rect class="cls-119" x="1394.99" y="637.07" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1464.86 686.21)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1662.7" y="637.07" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-13" transform="translate(1728.57 686.21)"><tspan x="0" y="0">Not Applicable</tspan></text>
+  <rect class="cls-119" x="1930.42" y="637.07" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-13" transform="translate(1996.29 686.21)"><tspan x="0" y="0">Not Applicable</tspan></text>
+  <rect class="cls-94" x="2198.14" y="637.07" width="252.32" height="83.62" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(2209.88 663.47)"><tspan x="0" y="0">U62020MH2023</tspan><tspan class="cls-91" x="120.26" y="0">P</tspan><tspan class="cls-104" x="129.48" y="0">T</tspan><tspan x="137.88" y="0">C398848</tspan></text>
+  <circle class="cls-155" cx="2221.61" cy="703.08" r="10.27"/>
+  <path class="cls-29" d="M2216.48,703.08l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(2239.22 709.68)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-119" x="2465.86" y="637.07" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2531.73 686.21)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2733.58" y="637.07" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2803.45 686.21)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <line class="cls-35" x1="519.22" y1="728.02" x2="3004.23" y2="728.02"/>
+  <text class="cls-53" transform="translate(536.82 760.29)"><tspan class="cls-73" x="0" y="0">Compa</tspan><tspan class="cls-122" x="70.74" y="0">n</tspan><tspan class="cls-73" x="83.49" y="0">y </tspan><tspan class="cls-89" x="101.57" y="0">P</tspan><tspan class="cls-73" x="113.13" y="0">AN</tspan></text>
+  <text class="cls-3" transform="translate(536.82 782.29)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 4 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-94" x="859.55" y="735.35" width="252.32" height="83.62" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(871.28 761.76)"><tspan x="0" y="0">A</tspan><tspan class="cls-136" x="10.42" y="0">A</tspan><tspan x="20.7" y="0">CCZ1542R</tspan></text>
+  <circle class="cls-155" cx="883.02" cy="801.36" r="10.27"/>
+  <path class="cls-29" d="M877.89,801.36l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(900.62 807.97)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-119" x="1127.27" y="735.35" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-13" transform="translate(1193.14 784.49)"><tspan x="0" y="0">Not Applicable</tspan></text>
+  <rect class="cls-119" x="1394.99" y="735.35" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1464.86 784.49)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-94" x="1662.7" y="735.35" width="252.32" height="83.62" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(1674.44 761.76)"><tspan x="0" y="0">A</tspan><tspan class="cls-136" x="10.42" y="0">A</tspan><tspan x="20.7" y="0">CCZ1542R</tspan></text>
+  <circle class="cls-155" cx="1686.18" cy="801.36" r="10.27"/>
+  <path class="cls-29" d="M1681.04,801.36l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(1703.78 807.97)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="1930.42" y="735.35" width="252.32" height="83.62" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(1942.16 761.76)"><tspan x="0" y="0">A</tspan><tspan class="cls-136" x="10.42" y="0">A</tspan><tspan x="20.7" y="0">CCZ1542R (within G</tspan><tspan class="cls-130" x="165.61" y="0">S</tspan><tspan x="173.76" y="0">TIN)</tspan></text>
+  <circle class="cls-155" cx="1953.89" cy="801.36" r="10.27"/>
+  <path class="cls-29" d="M1948.76,801.36l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(1971.5 807.97)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="2198.14" y="735.35" width="252.32" height="83.62" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(2209.88 761.76)"><tspan x="0" y="0">A</tspan><tspan class="cls-136" x="10.42" y="0">A</tspan><tspan x="20.7" y="0">CCZ1542R</tspan></text>
+  <circle class="cls-155" cx="2221.61" cy="801.36" r="10.27"/>
+  <path class="cls-29" d="M2216.48,801.36l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(2239.22 807.97)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-119" x="2465.86" y="735.35" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2531.73 784.49)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2733.58" y="735.35" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2803.45 784.49)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <line class="cls-35" x1="519.22" y1="826.3" x2="3004.23" y2="826.3"/>
+  <text class="cls-53" transform="translate(536.82 858.57)"><tspan class="cls-73" x="0" y="0">D</tspan><tspan class="cls-110" x="15.21" y="0">a</tspan><tspan class="cls-106" x="27.21" y="0">t</tspan><tspan class="cls-73" x="35.91" y="0">e of In</tspan><tspan class="cls-146" x="102.78" y="0">c</tspan><tspan class="cls-154" x="113.22" y="0">orpo</tspan><tspan class="cls-157" x="161.87" y="0">r</tspan><tspan class="cls-161" x="170.55" y="0">a</tspan><tspan class="cls-73" x="182.55" y="0">tion</tspan></text>
+  <text class="cls-3" transform="translate(536.82 880.58)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 3 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-79" x="859.55" y="833.64" width="252.32" height="85.08" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(871.28 860.04)"><tspan x="0" y="0">13 Ma</tspan><tspan class="cls-148" x="46.33" y="0">r</tspan><tspan x="52.34" y="0">ch 2023 (in </tspan><tspan class="cls-105" x="137.15" y="0">w</tspan><tspan x="149.85" y="0">o</tspan><tspan class="cls-143" x="159.35" y="0">r</tspan><tspan x="165.38" y="0">ds)</tspan></text>
+  <circle class="cls-103" cx="883.02" cy="901.12" r="9.1"/>
+  <path class="cls-41" d="M878.62,901.12h8.8"/>
+  <text class="cls-17" transform="translate(900.62 907.72)"><tspan class="cls-152" x="0" y="0">F</tspan><tspan x="8.04" y="0">orm</tspan><tspan class="cls-105" x="38.76" y="0">a</tspan><tspan x="47.48" y="0">tting Di</tspan><tspan class="cls-118" x="101.61" y="0">ff</tspan><tspan x="112.1" y="0">e</tspan><tspan class="cls-93" x="121.17" y="0">r</tspan><tspan x="127.36" y="0">ence</tspan></text>
+  <rect class="cls-119" x="1127.27" y="833.64" width="252.32" height="85.08" rx="5" ry="5"/>
+  <text class="cls-13" transform="translate(1193.14 883.51)"><tspan x="0" y="0">Not Applicable</tspan></text>
+  <rect class="cls-119" x="1394.99" y="833.64" width="252.32" height="85.08" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1464.86 883.51)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-94" x="1662.7" y="833.64" width="252.32" height="85.08" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(1674.44 860.04)"><tspan x="0" y="0">13/03/2023</tspan></text>
+  <circle class="cls-155" cx="1686.18" cy="901.12" r="10.27"/>
+  <path class="cls-29" d="M1681.04,901.12l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(1703.78 907.72)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-119" x="1930.42" y="833.64" width="252.32" height="85.08" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1996.29 883.51)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-94" x="2198.14" y="833.64" width="252.32" height="85.08" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(2209.88 860.04)"><tspan x="0" y="0">13/03/2023</tspan></text>
+  <circle class="cls-155" cx="2221.61" cy="901.12" r="10.27"/>
+  <path class="cls-29" d="M2216.48,901.12l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(2239.22 907.72)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-119" x="2465.86" y="833.64" width="252.32" height="85.08" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2531.73 883.51)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2733.58" y="833.64" width="252.32" height="85.08" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2803.45 883.51)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-84" x="520.65" y="926.05" width="2482.15" height="52.81"/>
+  <line class="cls-35" x1="519.22" y1="926.05" x2="3004.23" y2="926.05"/>
+  <path class="cls-28" d="M541.22,949.53l5.87,5.87,5.87-5.87"/>
+  <text class="cls-53" transform="translate(567.62 959.8)"><tspan class="cls-73" x="0" y="0">Add</tspan><tspan class="cls-70" x="40.97" y="0">r</tspan><tspan class="cls-73" x="49.88" y="0">ess</tspan></text>
+  <text class="cls-42" transform="translate(674.42 959.8)"><tspan x="0" y="0">2 fields · 2 </tspan><tspan class="cls-90" x="78.18" y="0">t</tspan><tspan x="84.03" y="0">o </tspan><tspan class="cls-114" x="97.59" y="0">r</tspan><tspan x="103.63" y="0">esol</tspan><tspan class="cls-90" x="133.25" y="0">v</tspan><tspan x="141.21" y="0">e</tspan></text>
+  <line class="cls-35" x1="519.22" y1="978.87" x2="3004.23" y2="978.87"/>
+  <text class="cls-53" transform="translate(536.82 1011.14)"><tspan class="cls-99" x="0" y="0">R</tspan><tspan class="cls-73" x="13.41" y="0">egi</tspan><tspan class="cls-70" x="44.34" y="0">s</tspan><tspan class="cls-135" x="54.21" y="0">t</tspan><tspan class="cls-73" x="62.91" y="0">e</tspan><tspan class="cls-111" x="75.33" y="0">r</tspan><tspan class="cls-73" x="84.25" y="0">ed Office Add</tspan><tspan class="cls-70" x="222.39" y="0">r</tspan><tspan class="cls-73" x="231.31" y="0">ess</tspan></text>
+  <text class="cls-44" transform="translate(536.82 1033.14)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 5 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-94" x="859.55" y="986.2" width="252.32" height="92.42" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(871.28 1012.61)"><tspan x="0" y="0">1302 Millenium </tspan><tspan class="cls-61" x="118.79" y="0">T</tspan><tspan class="cls-74" x="125.96" y="0">o</tspan><tspan class="cls-72" x="135.39" y="0">w</tspan><tspan x="148.1" y="0">er;</tspan></text>
+  <text class="cls-46" transform="translate(871.28 1033.88)"><tspan x="0" y="0">Behind IOC </tspan><tspan class="cls-125" x="85.44" y="0">P</tspan><tspan class="cls-137" x="94.38" y="0">e</tspan><tspan x="103.24" y="0">t</tspan><tspan class="cls-162" x="109.27" y="0">r</tspan><tspan x="115.25" y="0">ol Pump,...</tspan></text>
+  <circle class="cls-155" cx="883.02" cy="1061.01" r="10.27"/>
+  <path class="cls-29" d="M877.89,1061.01l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(900.62 1067.62)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-94" x="1127.27" y="986.2" width="252.32" height="92.42" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(1139 1012.61)"><tspan x="0" y="0">Maha</tspan><tspan class="cls-104" x="42.09" y="0">r</tspan><tspan x="48" y="0">as</tspan><tspan class="cls-105" x="63.66" y="0">h</tspan><tspan x="72.95" y="0">t</tspan><tspan class="cls-104" x="78.98" y="0">r</tspan><tspan x="84.88" y="0">a (S</tspan><tspan class="cls-152" x="111.3" y="0">t</tspan><tspan class="cls-105" x="117.11" y="0">a</tspan><tspan class="cls-115" x="125.57" y="0">t</tspan><tspan x="131.41" y="0">e only)</tspan></text>
+  <circle class="cls-155" cx="1150.74" cy="1061.01" r="10.27"/>
+  <path class="cls-29" d="M1145.6,1061.01l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(1168.34 1067.62)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-119" x="1394.99" y="986.2" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1464.86 1039.74)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1662.7" y="986.2" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1728.57 1039.74)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1930.42" y="986.2" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1996.29 1039.74)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-95" x="2198.14" y="986.2" width="252.32" height="92.42" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(2209.88 1012.61)"><tspan x="0" y="0">1302 Millenium </tspan><tspan class="cls-61" x="118.79" y="0">T</tspan><tspan class="cls-74" x="125.96" y="0">o</tspan><tspan class="cls-72" x="135.39" y="0">w</tspan><tspan x="148.1" y="0">e</tspan><tspan class="cls-77" x="157.05" y="0">r</tspan><tspan x="161.78" y="0">, IOC</tspan></text>
+  <text class="cls-46" transform="translate(2209.88 1033.88)"><tspan class="cls-125" x="0" y="0">P</tspan><tspan class="cls-137" x="8.94" y="0">e</tspan><tspan x="17.8" y="0">t</tspan><tspan class="cls-162" x="23.83" y="0">r</tspan><tspan x="29.81" y="0">ol Pump, Bh</tspan><tspan class="cls-107" x="117.91" y="0">a</tspan><tspan class="cls-148" x="126.23" y="0">v</tspan><tspan x="134.09" y="0">ani Au</tspan><tspan class="cls-90" x="180.25" y="0">t</tspan><tspan x="186.1" y="0">o...</tspan></text>
+  <circle class="cls-121" cx="2221.61" cy="1061.01" r="10.27"/>
+  <path class="cls-83" d="M2221.61,1055.15h0c.73,0,1.32.59,1.32,1.32v4.69c0,.73-.59,1.32-1.32,1.32h0c-.73,0-1.32-.59-1.32-1.32v-4.69c0-.73.59-1.32,1.32-1.32Z"/>
+  <circle class="cls-83" cx="2221.61" cy="1066" r="1.47"/>
+  <text class="cls-6" transform="translate(2239.22 1067.62)"><tspan class="cls-148" x="0" y="0">R</tspan><tspan x="9.87" y="0">equi</tspan><tspan class="cls-93" x="42.67" y="0">r</tspan><tspan x="48.87" y="0">es </tspan><tspan class="cls-148" x="69.18" y="0">R</tspan><tspan class="cls-132" x="79.05" y="0">e</tspan><tspan x="88.02" y="0">vi</tspan><tspan class="cls-132" x="100.96" y="0">e</tspan><tspan x="109.93" y="0">w</tspan></text>
+  <rect class="cls-78" x="2465.86" y="986.2" width="252.32" height="92.42" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(2477.6 1012.61)"><tspan x="0" y="0">1302, Millenium </tspan><tspan class="cls-61" x="123.28" y="0">T</tspan><tspan class="cls-74" x="130.46" y="0">o</tspan><tspan class="cls-72" x="139.88" y="0">w</tspan><tspan x="152.59" y="0">e</tspan><tspan class="cls-77" x="161.54" y="0">r</tspan><tspan x="166.27" y="0">, Ads</tspan></text>
+  <text class="cls-46" transform="translate(2477.6 1033.88)"><tspan x="0" y="0">Ma</tspan><tspan class="cls-143" x="24.01" y="0">r</tspan><tspan class="cls-126" x="30.04" y="0">g</tspan><tspan x="38.72" y="0">, Opp. IIT G</tspan><tspan class="cls-105" x="119.99" y="0">a</tspan><tspan class="cls-115" x="128.44" y="0">t</tspan><tspan x="134.28" y="0">e,...</tspan></text>
+  <g>
+    <circle class="cls-103" cx="2489.33" cy="1061.01" r="9.1"/>
+    <path class="cls-41" d="M2484.93,1061.01h8.8"/>
+  </g>
+  <text class="cls-15" transform="translate(2506.94 1067.62)"><tspan class="cls-152" x="0" y="0">F</tspan><tspan x="8.04" y="0">orm</tspan><tspan class="cls-105" x="38.76" y="0">a</tspan><tspan x="47.48" y="0">tting Di</tspan><tspan class="cls-118" x="101.61" y="0">ff</tspan><tspan x="112.1" y="0">e</tspan><tspan class="cls-93" x="121.17" y="0">r</tspan><tspan x="127.36" y="0">ence</tspan></text>
+  <rect class="cls-78" x="2733.58" y="986.2" width="252.32" height="92.42" rx="6" ry="6"/>
+  <text class="cls-46" transform="translate(2745.31 1012.61)"><tspan x="0" y="0">1302 Millenium </tspan><tspan class="cls-61" x="118.79" y="0">T</tspan><tspan class="cls-74" x="125.96" y="0">o</tspan><tspan class="cls-72" x="135.39" y="0">w</tspan><tspan x="148.1" y="0">er;</tspan></text>
+  <text class="cls-46" transform="translate(2745.31 1033.88)"><tspan x="0" y="0">Behind IOC </tspan><tspan class="cls-125" x="85.44" y="0">P</tspan><tspan class="cls-137" x="94.38" y="0">e</tspan><tspan x="103.24" y="0">t</tspan><tspan class="cls-162" x="109.27" y="0">r</tspan><tspan x="115.25" y="0">ol Pump;...</tspan></text>
+  <circle class="cls-103" cx="2757.05" cy="1061.01" r="9.1"/>
+  <path class="cls-41" d="M2752.65,1061.01h8.8"/>
+  <text class="cls-15" transform="translate(2774.65 1067.62)"><tspan class="cls-152" x="0" y="0">F</tspan><tspan x="8.04" y="0">orm</tspan><tspan class="cls-105" x="38.76" y="0">a</tspan><tspan x="47.48" y="0">tting Di</tspan><tspan class="cls-118" x="101.61" y="0">ff</tspan><tspan x="112.1" y="0">e</tspan><tspan class="cls-93" x="121.17" y="0">r</tspan><tspan x="127.36" y="0">ence</tspan></text>
+  <line class="cls-35" x1="519.22" y1="1085.95" x2="3004.23" y2="1085.95"/>
+  <text class="cls-50" transform="translate(536.82 1118.22)"><tspan x="0" y="0">Principal Place of Business</tspan></text>
+  <text class="cls-44" transform="translate(536.82 1140.23)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 1 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-119" x="859.55" y="1093.29" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-13" transform="translate(925.42 1142.43)"><tspan x="0" y="0">Not Applicable</tspan></text>
+  <rect class="cls-119" x="1127.27" y="1093.29" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-13" transform="translate(1193.14 1142.43)"><tspan x="0" y="0">Not Applicable</tspan></text>
+  <rect class="cls-119" x="1394.99" y="1093.29" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1464.86 1142.43)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1662.7" y="1093.29" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1728.57 1142.43)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-64" x="1930.42" y="1093.29" width="252.32" height="83.62" rx="6" ry="6"/>
+  <text class="cls-23" transform="translate(1942.16 1119.69)"><tspan x="0" y="0">Flat 1302, Millenium </tspan><tspan class="cls-59" x="155.8" y="0">T</tspan><tspan x="163.05" y="0">ower</tspan></text>
+  <text class="cls-23" transform="translate(1942.16 1140.96)"><tspan x="0" y="0">IOC </tspan><tspan class="cls-1" x="32.55" y="0">P</tspan><tspan x="41.45" y="0">etrol Pump BHD,...</tspan></text>
+  <circle class="cls-55" cx="1953.89" cy="1159.3" r="10.27"/>
+  <path class="cls-83" d="M1953.89,1153.43h0c.73,0,1.32.59,1.32,1.32v4.69c0,.73-.59,1.32-1.32,1.32h0c-.73,0-1.32-.59-1.32-1.32v-4.69c0-.73.59-1.32,1.32-1.32Z"/>
+  <circle class="cls-83" cx="1953.89" cy="1164.29" r="1.47"/>
+  <text class="cls-5" transform="translate(1971.5 1165.9)"><tspan x="0" y="0">Mism</tspan><tspan class="cls-105" x="41.98" y="0">a</tspan><tspan class="cls-114" x="50.7" y="0">t</tspan><tspan x="56.7" y="0">ch</tspan></text>
+  <rect class="cls-119" x="2198.14" y="1093.29" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2264.01 1142.43)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2465.86" y="1093.29" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2531.73 1142.43)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2733.58" y="1093.29" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2803.45 1142.43)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-84" x="520.65" y="1185.71" width="2482.15" height="60.14"/>
+  <line class="cls-35" x1="519.22" y1="1185.71" x2="3004.23" y2="1185.71"/>
+  <path class="cls-28" d="M541.22,1212.11l5.87,5.87,5.87-5.87"/>
+  <text class="cls-50" transform="translate(567.62 1222.38)"><tspan x="0" y="0">Business</tspan></text>
+  <text class="cls-42" transform="translate(686.74 1222.38)"><tspan x="0" y="0">2 fields · 3 </tspan><tspan class="cls-90" x="78.18" y="0">t</tspan><tspan x="84.03" y="0">o </tspan><tspan class="cls-114" x="97.59" y="0">r</tspan><tspan x="103.63" y="0">esol</tspan><tspan class="cls-90" x="133.25" y="0">v</tspan><tspan x="141.21" y="0">e</tspan></text>
+  <line class="cls-35" x1="519.22" y1="1245.85" x2="3004.23" y2="1245.85"/>
+  <text class="cls-53" transform="translate(536.82 1278.12)"><tspan class="cls-73" x="0" y="0">N</tspan><tspan class="cls-110" x="15.83" y="0">a</tspan><tspan class="cls-154" x="27.83" y="0">tu</tspan><tspan class="cls-70" x="49.95" y="0">r</tspan><tspan class="cls-73" x="58.86" y="0">e of Business</tspan></text>
+  <text class="cls-44" transform="translate(536.82 1300.13)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 2 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-119" x="859.55" y="1253.18" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-10" transform="translate(925.42 1306.73)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-95" x="1127.27" y="1253.18" width="252.32" height="92.42" rx="6" ry="6"/>
+  <text class="cls-21" transform="translate(1139 1279.59)"><tspan x="0" y="0">Compu</tspan><tspan class="cls-128" x="49.52" y="0">t</tspan><tspan x="55.04" y="0">er and </tspan><tspan class="cls-147" x="103.16" y="0">r</tspan><tspan x="108.87" y="0">el</tspan><tspan class="cls-131" x="121.24" y="0">a</tspan><tspan class="cls-96" x="129.24" y="0">t</tspan><tspan x="134.75" y="0">ed</tspan></text>
+  <text class="cls-21" transform="translate(1139 1300.86)"><tspan x="0" y="0">activities</tspan></text>
+  <circle class="cls-121" cx="1150.74" cy="1328" r="10.27"/>
+  <path class="cls-83" d="M1150.74,1322.13h0c.73,0,1.32.59,1.32,1.32v4.69c0,.73-.59,1.32-1.32,1.32h0c-.73,0-1.32-.59-1.32-1.32v-4.69c0-.73.59-1.32,1.32-1.32Z"/>
+  <circle class="cls-83" cx="1150.74" cy="1332.99" r="1.47"/>
+  <text class="cls-6" transform="translate(1168.34 1334.6)"><tspan class="cls-148" x="0" y="0">R</tspan><tspan x="9.87" y="0">equi</tspan><tspan class="cls-93" x="42.67" y="0">r</tspan><tspan x="48.87" y="0">es </tspan><tspan class="cls-148" x="69.18" y="0">R</tspan><tspan class="cls-132" x="79.05" y="0">e</tspan><tspan x="88.02" y="0">vi</tspan><tspan class="cls-132" x="100.96" y="0">e</tspan><tspan x="109.93" y="0">w</tspan></text>
+  <rect class="cls-119" x="1394.99" y="1253.18" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1464.86 1306.73)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1662.7" y="1253.18" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1728.57 1306.73)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1930.42" y="1253.18" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1996.29 1306.73)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-95" x="2198.14" y="1253.18" width="252.32" height="92.42" rx="6" ry="6"/>
+  <text class="cls-21" transform="translate(2209.88 1279.59)"><tspan x="0" y="0">Se</tspan><tspan class="cls-75" x="16.29" y="0">r</tspan><tspan x="22.38" y="0">vice P</tspan><tspan class="cls-58" x="62.27" y="0">r</tspan><tspan class="cls-76" x="67.92" y="0">o</tspan><tspan x="76.82" y="0">vider (IT /</tspan></text>
+  <text class="cls-21" transform="translate(2209.88 1300.86)"><tspan x="0" y="0">Soft</tspan><tspan class="cls-145" x="27.27" y="0">w</tspan><tspan class="cls-165" x="39.24" y="0">a</tspan><tspan class="cls-141" x="47.39" y="0">r</tspan><tspan x="53.1" y="0">e / BPO)</tspan></text>
+  <circle class="cls-121" cx="2221.61" cy="1328" r="10.27"/>
+  <path class="cls-83" d="M2221.61,1322.13h0c.73,0,1.32.59,1.32,1.32v4.69c0,.73-.59,1.32-1.32,1.32h0c-.73,0-1.32-.59-1.32-1.32v-4.69c0-.73.59-1.32,1.32-1.32Z"/>
+  <circle class="cls-83" cx="2221.61" cy="1332.99" r="1.47"/>
+  <text class="cls-6" transform="translate(2239.22 1334.6)"><tspan class="cls-148" x="0" y="0">R</tspan><tspan x="9.87" y="0">equi</tspan><tspan class="cls-93" x="42.67" y="0">r</tspan><tspan x="48.87" y="0">es </tspan><tspan class="cls-148" x="69.18" y="0">R</tspan><tspan class="cls-132" x="79.05" y="0">e</tspan><tspan x="88.02" y="0">vi</tspan><tspan class="cls-132" x="100.96" y="0">e</tspan><tspan x="109.93" y="0">w</tspan></text>
+  <rect class="cls-119" x="2465.86" y="1253.18" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2531.73 1306.73)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2733.58" y="1253.18" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2803.45 1306.73)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <line class="cls-35" x1="519.22" y1="1352.94" x2="3004.23" y2="1352.94"/>
+  <text class="cls-50" transform="translate(536.82 1385.21)"><tspan x="0" y="0">Main Business Activity /</tspan></text>
+  <text class="cls-50" transform="translate(536.82 1410.15)"><tspan x="0" y="0">Objects</tspan></text>
+  <text class="cls-44" transform="translate(536.82 1432.15)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 1 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-119" x="859.55" y="1360.27" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-10" transform="translate(925.42 1413.82)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-95" x="1127.27" y="1360.27" width="252.32" height="92.42" rx="6" ry="6"/>
+  <text class="cls-21" transform="translate(1139 1386.68)"><tspan x="0" y="0">D</tspan><tspan class="cls-131" x="10.47" y="0">a</tspan><tspan class="cls-134" x="18.46" y="0">t</tspan><tspan x="23.95" y="0">a </tspan><tspan class="cls-112" x="35.95" y="0">g</tspan><tspan class="cls-131" x="43.65" y="0">a</tspan><tspan x="51.64" y="0">therin</tspan><tspan class="cls-48" x="93.53" y="0">g</tspan><tspan x="101.73" y="0">, anal</tspan><tspan class="cls-158" x="138.97" y="0">y</tspan><tspan x="146.75" y="0">tics,</tspan></text>
+  <text class="cls-21" transform="translate(1139 1407.95)"><tspan x="0" y="0">AI/ML and </tspan><tspan class="cls-123" x="76.13" y="0">c</tspan><tspan x="83.19" y="0">onsul</tspan><tspan class="cls-134" x="120.6" y="0">t</tspan><tspan x="126.1" y="0">anc</tspan><tspan class="cls-129" x="150.38" y="0">y</tspan><tspan x="156.96" y="0">...</tspan></text>
+  <circle class="cls-121" cx="1150.74" cy="1435.09" r="10.27"/>
+  <path class="cls-83" d="M1150.74,1429.22h0c.73,0,1.32.59,1.32,1.32v4.69c0,.73-.59,1.32-1.32,1.32h0c-.73,0-1.32-.59-1.32-1.32v-4.69c0-.73.59-1.32,1.32-1.32Z"/>
+  <circle class="cls-83" cx="1150.74" cy="1440.07" r="1.47"/>
+  <text class="cls-6" transform="translate(1168.34 1441.69)"><tspan class="cls-148" x="0" y="0">R</tspan><tspan x="9.87" y="0">equi</tspan><tspan class="cls-93" x="42.67" y="0">r</tspan><tspan x="48.87" y="0">es </tspan><tspan class="cls-148" x="69.18" y="0">R</tspan><tspan class="cls-132" x="79.05" y="0">e</tspan><tspan x="88.02" y="0">vi</tspan><tspan class="cls-132" x="100.96" y="0">e</tspan><tspan x="109.93" y="0">w</tspan></text>
+  <rect class="cls-119" x="1394.99" y="1360.27" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1464.86 1413.82)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1662.7" y="1360.27" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1728.57 1413.82)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1930.42" y="1360.27" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1996.29 1413.82)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2198.14" y="1360.27" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2264.01 1413.82)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2465.86" y="1360.27" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2531.73 1413.82)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2733.58" y="1360.27" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2803.45 1413.82)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-84" x="520.65" y="1460.02" width="2482.15" height="52.81"/>
+  <line class="cls-35" x1="519.22" y1="1460.02" x2="3004.23" y2="1460.02"/>
+  <path class="cls-28" d="M541.22,1483.5l5.87,5.87,5.87-5.87"/>
+  <text class="cls-53" transform="translate(567.62 1493.76)"><tspan class="cls-73" x="0" y="0">Capi</tspan><tspan class="cls-101" x="45.08" y="0">t</tspan><tspan class="cls-73" x="53.84" y="0">al</tspan></text>
+  <text class="cls-42" transform="translate(674.42 1493.76)"><tspan x="0" y="0">1 field · 1 </tspan><tspan class="cls-90" x="71.14" y="0">t</tspan><tspan x="76.99" y="0">o </tspan><tspan class="cls-114" x="90.55" y="0">r</tspan><tspan x="96.59" y="0">esol</tspan><tspan class="cls-90" x="126.21" y="0">v</tspan><tspan x="134.17" y="0">e</tspan></text>
+  <line class="cls-35" x1="519.22" y1="1512.84" x2="3004.23" y2="1512.84"/>
+  <text class="cls-53" transform="translate(536.82 1545.11)"><tspan class="cls-73" x="0" y="0">Authorised Sha</tspan><tspan class="cls-70" x="158.1" y="0">r</tspan><tspan class="cls-73" x="167.02" y="0">e Capi</tspan><tspan class="cls-116" x="230.83" y="0">t</tspan><tspan class="cls-73" x="239.59" y="0">al</tspan></text>
+  <text class="cls-44" transform="translate(536.82 1567.11)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 1 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-119" x="859.55" y="1520.17" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-10" transform="translate(925.42 1573.71)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-95" x="1127.27" y="1520.17" width="252.32" height="92.42" rx="6" ry="6"/>
+  <text class="cls-21" transform="translate(1139 1546.58)"><tspan x="0" y="0">₹1,00,000 (10,000 equity</tspan></text>
+  <text class="cls-21" transform="translate(1139 1567.85)"><tspan x="0" y="0">sha</tspan><tspan class="cls-147" x="23.75" y="0">r</tspan><tspan x="29.46" y="0">es of ₹10 each)</tspan></text>
+  <circle class="cls-121" cx="1150.74" cy="1594.98" r="10.27"/>
+  <path class="cls-83" d="M1150.74,1589.12h0c.73,0,1.32.59,1.32,1.32v4.69c0,.73-.59,1.32-1.32,1.32h0c-.73,0-1.32-.59-1.32-1.32v-4.69c0-.73.59-1.32,1.32-1.32Z"/>
+  <circle class="cls-83" cx="1150.74" cy="1599.97" r="1.47"/>
+  <text class="cls-6" transform="translate(1168.34 1601.59)"><tspan class="cls-148" x="0" y="0">R</tspan><tspan x="9.87" y="0">equi</tspan><tspan class="cls-93" x="42.67" y="0">r</tspan><tspan x="48.87" y="0">es </tspan><tspan class="cls-148" x="69.18" y="0">R</tspan><tspan class="cls-132" x="79.05" y="0">e</tspan><tspan x="88.02" y="0">vi</tspan><tspan class="cls-132" x="100.96" y="0">e</tspan><tspan x="109.93" y="0">w</tspan></text>
+  <rect class="cls-119" x="1394.99" y="1520.17" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1464.86 1573.71)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1662.7" y="1520.17" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1728.57 1573.71)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1930.42" y="1520.17" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1996.29 1573.71)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2198.14" y="1520.17" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2264.01 1573.71)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2465.86" y="1520.17" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2531.73 1573.71)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2733.58" y="1520.17" width="252.32" height="92.42" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2803.45 1573.71)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-84" x="520.65" y="1619.92" width="2482.15" height="55.74"/>
+  <line class="cls-35" x1="519.22" y1="1619.92" x2="3004.23" y2="1619.92"/>
+  <path d="M541.22,1644.86l5.87,5.87,5.87-5.87"/>
+  <text class="cls-53" transform="translate(567.62 1655.13)"><tspan class="cls-163" x="0" y="0">T</tspan><tspan class="cls-110" x="10.57" y="0">a</tspan><tspan class="cls-154" x="22.57" y="0">x </tspan><tspan class="cls-99" x="40.33" y="0">R</tspan><tspan class="cls-73" x="53.74" y="0">egi</tspan><tspan class="cls-70" x="84.67" y="0">s</tspan><tspan class="cls-73" x="94.55" y="0">t</tspan><tspan class="cls-157" x="103.51" y="0">r</tspan><tspan class="cls-110" x="112.19" y="0">a</tspan><tspan class="cls-154" x="124.19" y="0">tion</tspan></text>
+  <text class="cls-42" transform="translate(785.32 1655.13)"><tspan x="0" y="0">1 field</tspan></text>
+  <line class="cls-35" x1="519.22" y1="1675.67" x2="3004.23" y2="1675.67"/>
+  <text class="cls-53" transform="translate(536.82 1707.94)"><tspan class="cls-73" x="0" y="0">G</tspan><tspan class="cls-101" x="15.36" y="0">S</tspan><tspan class="cls-154" x="26.89" y="0">TIN</tspan></text>
+  <text class="cls-44" transform="translate(536.82 1729.94)"><tspan x="0" y="0">Expec</tspan><tspan class="cls-115" x="47.34" y="0">t</tspan><tspan x="53.83" y="0">ed in 1 of 8 docume</tspan><tspan class="cls-105" x="214.86" y="0">n</tspan><tspan x="225.19" y="0">ts</tspan></text>
+  <rect class="cls-119" x="859.55" y="1683" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-10" transform="translate(925.42 1732.14)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1127.27" y="1683" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-13" transform="translate(1193.14 1732.14)"><tspan x="0" y="0">Not Applicable</tspan></text>
+  <rect class="cls-119" x="1394.99" y="1683" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1464.86 1732.14)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="1662.7" y="1683" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(1728.57 1732.14)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-94" x="1930.42" y="1683" width="252.32" height="83.62" rx="6" ry="6"/>
+  <text class="cls-23" transform="translate(1942.16 1709.41)"><tspan x="0" y="0">27A</tspan><tspan class="cls-142" x="29.32" y="0">A</tspan><tspan class="cls-151" x="39.97" y="0">C</tspan><tspan class="cls-165" x="50.04" y="0">CZ1542R1ZR</tspan></text>
+  <circle class="cls-155" cx="1953.89" cy="1749.01" r="10.27"/>
+  <path class="cls-29" d="M1948.76,1749.01l3.67,3.81,6.75-7.33"/>
+  <text class="cls-17" transform="translate(1971.5 1755.62)"><tspan x="0" y="0">M</tspan><tspan class="cls-105" x="15.73" y="0">a</tspan><tspan class="cls-114" x="24.45" y="0">t</tspan><tspan x="30.45" y="0">ch</tspan></text>
+  <rect class="cls-119" x="2198.14" y="1683" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2264.01 1732.14)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2465.86" y="1683" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2531.73 1732.14)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-119" x="2733.58" y="1683" width="252.32" height="83.62" rx="5" ry="5"/>
+  <text class="cls-43" transform="translate(2803.45 1732.14)"><tspan x="0" y="0">Not Appli</tspan><tspan class="cls-102" x="68.8" y="0">c</tspan><tspan x="76.26" y="0">able</tspan></text>
+  <rect class="cls-84" x="520.65" y="469.83" width="2482.15" height="54.28"/>
+  <text class="cls-42" transform="translate(686.74 505.31)"><tspan x="0" y="0">4 fields</tspan></text>
+  <g>
+    <rect class="cls-63" x="3031.59" y="368.61" width="25.57" height="1405.34" rx="12.79" ry="12.79"/>
+    <polygon class="cls-49" points="3039.72 391.78 3050.38 391.78 3045.05 383.61 3039.72 391.78"/>
+    <polygon class="cls-49" points="3038.72 1756.06 3049.38 1756.06 3044.05 1764.22 3038.72 1756.06"/>
+    <rect class="cls-49" x="3031.36" y="546.68" width="26.03" height="95.69" rx="13.02" ry="13.02" transform="translate(6088.75 1189.05) rotate(180)"/>
+  </g>
+  <g>
+    <rect class="cls-68" x="1751.49" y="566.62" width="25.57" height="2490.12" rx="12.79" ry="12.79" transform="translate(-47.4 3575.96) rotate(-90)"/>
+    <rect class="cls-49" x="1990.04" y="1763.84" width="26.03" height="95.69" rx="13.02" ry="13.02" transform="translate(3814.74 -191.38) rotate(90)"/>
+    <polygon class="cls-49" points="2985.89 1807.72 2985.89 1817.36 2994.34 1812.54 2985.89 1807.72"/>
+    <polygon class="cls-49" points="538.76 1807.72 538.76 1817.36 530.32 1812.54 538.76 1807.72"/>
+  </g>
+  <g>
+    <path class="cls-87" d="M533.31,126.31h328.61v76.42h-328.61c-7.78,0-14.1-6.31-14.1-14.1v-48.22c0-7.78,6.31-14.1,14.1-14.1Z"/>
+    <rect class="cls-87" x="861.92" y="126.31" width="342.71" height="76.42"/>
+    <rect class="cls-144" x="1204.63" y="126.31" width="342.71" height="76.42"/>
+    <path class="cls-87" d="M1547.34,126.31h328.93c7.61,0,13.78,6.17,13.78,13.78v48.86c0,7.61-6.17,13.78-13.78,13.78h-328.93v-76.42Z"/>
+    <g>
+      <circle class="cls-83" cx="562.3" cy="163.44" r="20.32"/>
+      <g class="cls-120">
+        <text class="cls-47" transform="translate(557.67 170.39)"><tspan x="0" y="0">1</tspan></text>
+      </g>
+    </g>
+    <text class="cls-24" transform="translate(599.3 170.99)"><tspan x="0" y="0">Upload</tspan></text>
+    <g>
+      <circle class="cls-83" cx="897.27" cy="163.44" r="20.32"/>
+      <g class="cls-120">
+        <text class="cls-47" transform="translate(892.65 170.39)"><tspan x="0" y="0">2</tspan></text>
+      </g>
+    </g>
+    <text class="cls-45" transform="translate(935.28 172.99)"><tspan x="0" y="0">Docume</tspan><tspan class="cls-105" x="84.68" y="0">n</tspan><tspan x="97.58" y="0">t Checkli</tspan><tspan class="cls-93" x="183.92" y="0">s</tspan><tspan x="193.42" y="0">t</tspan></text>
+    <g>
+      <circle class="cls-83" cx="1243.97" cy="164.52" r="20.32"/>
+      <text class="cls-47" transform="translate(1239.34 171.47)"><tspan x="0" y="0">3</tspan></text>
+    </g>
+    <text class="cls-45" transform="translate(1281.98 174.07)"><tspan x="0" y="0">Consi</tspan><tspan class="cls-93" x="55.16" y="0">s</tspan><tspan class="cls-115" x="64.66" y="0">t</tspan><tspan x="72.77" y="0">ency Chec</tspan><tspan class="cls-105" x="175.35" y="0">k</tspan><tspan x="186.49" y="0">s</tspan></text>
+    <g>
+      <circle class="cls-83" cx="1590.18" cy="164.52" r="20.32"/>
+      <g class="cls-120">
+        <text class="cls-47" transform="translate(1584.55 171.47)"><tspan x="0" y="0">4</tspan></text>
+      </g>
+    </g>
+    <text class="cls-45" transform="translate(1628.19 172.81)"><tspan x="0" y="0">Final </tspan><tspan class="cls-118" x="53.72" y="0">R</tspan><tspan class="cls-132" x="66.86" y="0">e</tspan><tspan x="79.17" y="0">vi</tspan><tspan class="cls-132" x="96.2" y="0">e</tspan><tspan x="108.52" y="0">w</tspan></text>
+  </g>
+  <g>
+    <rect class="cls-85" y="1948.46" width="3118.62" height="54.66"/>
+    <text class="cls-82" transform="translate(2911.2 1985.42)"><tspan x="0" y="0">www.bargad.ai</tspan></text>
+  </g>
+</svg>

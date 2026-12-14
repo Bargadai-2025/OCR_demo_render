@@ -1,0 +1,2 @@
+# Server deploy hook — commit only to trigger GitHub Actions (ocrdemo VM).
+2026-03-30Tdeploy-92751b2-baseline

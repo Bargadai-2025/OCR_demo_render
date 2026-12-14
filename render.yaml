@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: ocr-demo
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: ocr-demo-db
+          property: connectionString
+      - key: AUTH_SECRET_KEY
+        generateValue: true
+      - key: AUTH_COOKIE_SECURE
+        value: "true"
+
+databases:
+  - name: ocr-demo-db
+    plan: free

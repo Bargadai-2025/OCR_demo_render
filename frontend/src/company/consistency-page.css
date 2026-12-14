@@ -1,0 +1,448 @@
+/* Consistency Checks page. Every rule is scoped to .cc-* classes used only by ConsistencyPage.jsx. */
+
+.cc-page {
+  margin-top: 22px;
+}
+
+.cc-head h1 {
+  margin: 0;
+  color: #0f1a2b;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.cc-page .ck-chev {
+  margin-right: 10px;
+}
+
+.cc-tabs {
+  margin-top: 18px;
+  gap: 36px;
+  border-bottom: 2px solid #ccc;
+}
+
+.cc-page .co-tabs button {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111b2b;
+  padding: 8px 0 12px;
+}
+
+.cc-page .co-tabs button.on {
+  border-bottom: 4px solid #24aa4d;
+}
+
+.cc-page .co-dot {
+  width: 21px;
+  min-width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  margin-left: 8px;
+  font-size: 13px;
+  line-height: 21px;
+  color: #fff;
+}
+
+.cc-table-scroll {
+  margin-top: 8px;
+  /* No bottom horizontal bar: the table scrolls sideways via the bar above it (.cc-top-scroll). */
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-height: min(70vh, 820px);
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.cc-top-scroll {
+  margin-top: 14px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  height: 16px;
+  border-radius: 8px;
+  background: #f4f5f6;
+}
+
+.cc-top-scroll > div {
+  height: 1px;
+}
+
+.cc-panel {
+  margin-top: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+}
+
+.cc-page .co-cc {
+  font-size: 16px;
+}
+
+.cc-page .co-cc th,
+.cc-page .co-cc td.f {
+  font-size: 18px;
+  color: #1b2a22;
+}
+
+.cc-page .co-cc th small,
+.cc-page .co-cc td.f small {
+  color: #6b7a72;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.cc-page .co-cc-group td {
+  background: #fff;
+  font-size: 22px;
+  border-bottom: 2px solid #ccc;
+}
+
+.cc-page .co-k-m {
+  background: #e9f6ec;
+  border-color: #b6dfc1;
+}
+
+.cc-page .co-k-m em {
+  color: #1a8a40;
+}
+
+.cc-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+}
+
+.cc-title h1 {
+  white-space: nowrap;
+}
+
+.cc-zoombar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  margin-top: 0;
+  flex: none;
+}
+
+.cc-zoombar button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #cfcfcf;
+  border-radius: 6px;
+  background: #fff;
+  color: #14212b;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cc-zoombar button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.cc-zoombar span {
+  min-width: 58px;
+  text-align: center;
+  color: #0f1a2b;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.cc-zoom-view {
+  overflow: visible;
+}
+
+.cc-zoom-sheet {
+  width: max-content;
+  min-width: 100%;
+}
+
+.cc-board {
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  width: max-content;
+  color: #14212b;
+}
+
+.cc-col-f {
+  width: 340px;
+}
+
+.cc-col {
+  width: 260px;
+}
+
+.cc-board th,
+.cc-board td {
+  height: 1px;
+  padding: 6px;
+  vertical-align: top;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #d5d9e0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  white-space: normal;
+}
+
+.cc-board .cc-inner {
+  height: 100%;
+  background: #f4f5f6;
+  padding: 12px 14px;
+  box-sizing: border-box;
+  min-height: 64px;
+  border-radius: 6px;
+  border: 1px solid #d8dce3;
+}
+
+.cc-board th .cc-inner,
+.cc-board td.f .cc-inner {
+  background: #fff;
+  border: 0;
+  border-radius: 0;
+}
+
+.cc-board th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  width: 260px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.cc-board th.f,
+.cc-board td.f {
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  width: 340px;
+}
+
+.cc-board th.f {
+  z-index: 4;
+  letter-spacing: 0.02em;
+}
+
+.cc-board th small {
+  display: block;
+  margin-top: 6px;
+  color: #5b6a62;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.cc-board td.f strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.cc-board td.f em {
+  display: block;
+  margin-top: 8px;
+  color: #5a0096;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.cc-board .cc-band td,
+.cc-board .cc-band td .cc-inner {
+  background: #DECCEA;
+  border: 0;
+  border-radius: 0;
+}
+
+.cc-band-btn {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  width: 100%;
+  gap: 10px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: #14212b;
+  font: inherit;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cc-board .cc-band td.f,
+.cc-board .cc-band td.f .cc-inner {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.cc-entity-name {
+  white-space: nowrap;
+  word-break: normal;
+  overflow-wrap: normal;
+  flex-shrink: 0;
+}
+
+.cc-band-btn span:last-child {
+  margin-left: auto;
+  color: #667085;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.cc-cell {
+  min-height: 72px;
+}
+
+.cc-cell b {
+  display: block;
+  color: #14212b;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.cc-cell em {
+  display: block;
+  margin-top: 10px;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.cc-cell .cc-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin-top: 10px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.cc-cell .cc-status svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+.cc-cell .cc-status circle {
+  fill: currentColor;
+}
+
+.cc-cell .cc-status path {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cc-cell .cc-status img {
+  display: block;
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+.cc-cell .cc-status-m {
+  color: #178a3d;
+}
+
+.cc-cell .cc-status-f {
+  color: #3a3a3a;
+}
+
+.cc-cell .cc-status-r {
+  color: #d97706;
+}
+
+.cc-cell .cc-status-x {
+  color: #e11d1d;
+}
+
+.cc-board td.co-k-m,
+.cc-board td.co-k-f,
+.cc-board td.co-k-r,
+.cc-board td.co-k-x {
+  background: #fff;
+  border-color: #d5d9e0;
+}
+
+.cc-board td.co-k-m .cc-inner {
+  background: #e5f6eb;
+  border: 1px solid #1a8a40;
+  border-radius: 6px;
+}
+
+.cc-board td.co-k-f .cc-inner {
+  background: #d9d9d9;
+  border: 2px dotted #3fae62;
+  border-radius: 6px;
+}
+
+.cc-board td.co-k-r .cc-inner {
+  background: #fff4e0;
+  border: 1px solid #d97706;
+  border-radius: 6px;
+}
+
+.cc-board td.co-k-x .cc-inner {
+  background: #fde8e8;
+  border: 1px solid #e11d1d;
+  border-radius: 6px;
+}
+
+.cc-board td.co-k-r,
+.cc-board td.co-k-x {
+  cursor: pointer;
+}
+
+.cc-board td.cc-na {
+  color: #8b95a1;
+  font-size: 18px;
+  font-weight: 400;
+  vertical-align: middle;
+}
+
+.cc-cell .cc-note {
+  display: block;
+  margin-top: 6px;
+  color: #6b7a72;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.cc-band-notes {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #8a5a00;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.cc-band-roles {
+  margin-left: 12px;
+  color: #5b6a62;
+  font-size: 16px;
+  font-weight: 400;
+}

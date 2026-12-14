@@ -1,0 +1,170 @@
+{
+  "reference_id": "moa_reference_v1",
+  "rule_key": "moa",
+  "version": 1,
+  "title": "MOA (Memorandum of Association)",
+  "source_sample_pdf": "MOA.pdf",
+  "sample_page_count": 2,
+  "content_kind": "scanned_filled",
+  "fingerprint": {
+    "phrases": [
+      "memorandum of association",
+      "name of the company",
+      "subscriber",
+      "e-moa",
+      "emoa"
+    ],
+    "min_phrase_hits": 2
+  },
+  "sections": [
+    {
+      "section_id": "name_clause",
+      "title": "Name of the company",
+      "anchors": [
+        "the name of the company is",
+        "name of the company",
+        "1. name",
+        "i. name",
+        "clause 1"
+      ],
+      "fields": [
+        "name"
+      ],
+      "typical_pages": [
+        "first"
+      ],
+      "observed_in_sample": null
+    },
+    {
+      "section_id": "objects_clause",
+      "title": "Objects (matters for furtherance)",
+      "anchors": [
+        "objects",
+        "main objects",
+        "matters considered necessary",
+        "furtherance of",
+        "iii.",
+        "3."
+      ],
+      "fields": [
+        "objects_pursued"
+      ],
+      "typical_pages": [
+        "first",
+        "middle"
+      ],
+      "observed_in_sample": null
+    },
+    {
+      "section_id": "subscriber_table",
+      "title": "Subscriber Details",
+      "anchors": [
+        "subscriber details",
+        "particulars of subscribers",
+        "name address",
+        "d/f/h",
+        "din/"
+      ],
+      "fields": [
+        "subscriber_details"
+      ],
+      "typical_pages": [
+        "last"
+      ],
+      "observed_in_sample": null
+    }
+  ],
+  "field_regions": {
+    "multi_page": {
+      "first": [
+        {"field_key": "name", "label": "Name (entity)", "bbox_norm": [0.04, 0.05, 0.96, 0.2]},
+        {"field_key": "objects_pursued", "label": "Objects pursued", "bbox_norm": [0.04, 0.14, 0.96, 0.82]},
+        {"field_key": "subscriber_details", "label": "Subscriber Details", "bbox_norm": [0.02, 0.02, 0.98, 0.98]}
+      ],
+      "middle": [
+        {"field_key": "objects_pursued", "label": "Objects pursued", "bbox_norm": [0.04, 0.06, 0.96, 0.45]},
+        {"field_key": "subscriber_details", "label": "Subscriber Details", "bbox_norm": [0.02, 0.02, 0.98, 0.98]}
+      ],
+      "last": [
+        {"field_key": "objects_pursued", "label": "Objects pursued", "bbox_norm": [0.04, 0.05, 0.96, 0.42]},
+        {"field_key": "subscriber_details", "label": "Subscriber Details", "bbox_norm": [0.02, 0.02, 0.98, 0.98]}
+      ]
+    },
+    "single_page": [
+      {"field_key": "name", "label": "Name (entity)", "bbox_norm": [0.04, 0.05, 0.96, 0.18]},
+      {"field_key": "objects_pursued", "label": "Objects pursued", "bbox_norm": [0.04, 0.12, 0.96, 0.55]},
+      {"field_key": "subscriber_details", "label": "Subscriber Details", "bbox_norm": [0.02, 0.02, 0.98, 0.98]}
+    ]
+  },
+  "subscriber_table": {
+    "header_patterns": [
+      "subscriber details",
+      "particulars of subscribers",
+      "details of subscribers"
+    ],
+    "columns": [
+      "name",
+      "address",
+      "din_pan_passport"
+    ],
+    "exclude_sections": [
+      "signed before me",
+      "witness",
+      "notary",
+      "before me",
+      "csin"
+    ]
+  },
+  "page_roles": {
+    "multi_page": {
+      "first": {
+        "scalar_fields": [
+          "name",
+          "objects_pursued"
+        ],
+        "repeating_groups": [],
+        "focus": "Entity legal name in the name clause; main objects on page 1 when present."
+      },
+      "middle": {
+        "scalar_fields": [
+          "name",
+          "objects_pursued"
+        ],
+        "repeating_groups": [
+          "subscriber_details"
+        ],
+        "focus": "Objects continuation, entity name if visible, and Subscriber Details table when present on this page."
+      },
+      "last": {
+        "scalar_fields": [
+          "name",
+          "objects_pursued"
+        ],
+        "repeating_groups": [
+          "subscriber_details"
+        ],
+        "focus": "Subscriber Details table rows (Name, Address, DIN/PAN/Passport); ignore Signed Before Me / witness."
+      }
+    },
+    "single_page": {
+      "scalar_fields": [
+        "name",
+        "objects_pursued"
+      ],
+      "repeating_groups": [
+        "subscriber_details"
+      ],
+      "focus": "Name clause, objects, and subscriber table if all appear on one page."
+    }
+  },
+  "prompt_addenda": [
+    "This MOA follows typical MCA / e-MOA structure: name clause, objects clause, capital clauses, then subscriber table.",
+    "Company Name is the incorporated entity name from the name clause (often ends with PRIVATE LIMITED or LIMITED).",
+    "Objects pursued: copy the substantive objects text (main objects / matter necessary for furtherance), not clause numbers alone.",
+    "Subscriber rows: each person who signed as initial subscriber; split Address on its own column when the table has separate columns.",
+    "DIN/ PAN/ Passport: use the value in the subscriber row (DIN, PAN, or passport as printed).",
+    "Sample reference was a scan without embedded text \u2014 rely on layout and headings visible on the image, not exact wording.",
+    "The Subscriber Details table may fill a whole page, often a later page. Read the whole table, not only the bottom of the page."
+  ],
+  "sample_text_excerpt": null
+}

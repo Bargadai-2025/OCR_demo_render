@@ -1,0 +1,306 @@
+/* Document Checklist pages (1/2 checklist, 2/2 viewer). Scoped to .ck-page / .pv-page so no other screen is affected. */
+
+/* The group header is a button here; reset the browser button look without touching the shared .co-ck rules. */
+.ck-page .grp > .gh {
+  width: 100%;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  background-color: transparent;
+  color: inherit;
+  font-family: inherit;
+  text-align: left;
+}
+
+.ck-page .co-g5 > div:not(:first-child) {
+  text-align: left;
+}
+.ck-page {
+  margin-top: 22px;
+  color: #111b2b;
+}
+
+.ck-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.ck-pager {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 33px;
+  margin-top: 0;
+}
+
+.ck-nav {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.ck-nav.prev {
+  width: 48px;
+  height: 48px;
+}
+
+.ck-nav.next {
+  width: 46px;
+  height: 46px;
+}
+
+.ck-nav img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.ck-nav:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.ck-head h1 {
+  margin: 0;
+  color: #0f1a2b;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.ck-head p {
+  margin: 12px 0 0;
+  color: #111b2b;
+  font-size: 20.5px;
+  line-height: 1.2;
+}
+
+.ck-panel {
+  margin-top: 22px;
+  overflow: hidden;
+  border: 2px solid #ccc;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.ck-page .gh {
+  height: 61px;
+  padding: 0 28px 0 28px;
+  gap: 16px;
+  border-bottom: 0;
+  font-size: 20px;
+  font-weight: 600;
+  background-image: linear-gradient(#ccc, #ccc);
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: calc(100% - 50px) 2px;
+}
+
+.ck-page .gh.open {
+  font-size: 22px;
+  font-weight: 700;
+  background-image: none;
+}
+
+.ck-page .gh small {
+  color: #111b2b;
+  font-size: 18.5px;
+  font-weight: 400;
+}
+
+.ck-chev {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-right: 22px;
+  border-right: 2px solid #5a0096;
+  border-bottom: 2px solid #5a0096;
+  transform: rotate(45deg) translateY(-3px);
+}
+
+.ck-chev.closed {
+  transform: rotate(-45deg) translateY(-1px);
+}
+
+.ck-page .co-g5 {
+  grid-template-columns: minmax(180px, 1.75fr) minmax(72px, 0.9fr) minmax(130px, 1.05fr) minmax(64px, 0.85fr) 100px;
+  padding: 0 28px 0 78px;
+  font-size: 18.5px;
+}
+
+.ck-page .co-g5 > div,
+.ck-page .co-g5 > div:not(:first-child) {
+  text-align: left;
+}
+
+.ck-page .co-chd {
+  height: 68px;
+  background-color: rgba(90, 0, 150, 0.2);
+  background-image: linear-gradient(#ccc, #ccc);
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: calc(100% - 50px) 2px;
+  color: #5a0096;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ck-page .co-crw {
+  min-height: 54px;
+  border-bottom: 0;
+  background-image: linear-gradient(#ccc, #ccc);
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: calc(100% - 50px) 2px;
+}
+
+.ck-page .co-st-g,
+.ck-page .co-st-a,
+.ck-page .co-st-r,
+.ck-page .co-st-b {
+  font-size: 17.5px;
+}
+
+.ck-page .co-abtn {
+  width: 83px;
+  min-width: 83px;
+  height: 38px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.ck-empty {
+  margin: 0;
+  padding: 24px 28px;
+  color: #666;
+}
+
+.ck-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  color: #666;
+}
+
+.pv-page {
+  margin-top: 22px;
+}
+
+.pv-page .co-viewer {
+  height: auto;
+  background: transparent;
+}
+
+.pv-page .co-viewer-docs {
+  padding: 16px 0 0;
+  border-bottom: 0;
+}
+
+.pv-page .co-viewer-split {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 18px;
+  padding: 16px 0 0;
+  min-height: 640px;
+}
+
+.pv-page .co-viewer-preview,
+.pv-page .co-viewer-fields {
+  border: 2px solid #ccc;
+  border-radius: 16px;
+}
+
+.pv-col-title {
+  margin: 0;
+  padding: 18px 22px 0;
+  color: #14212b;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  background: #fff;
+}
+
+.pv-page .co-viewer-fields .pv-col-title {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding-bottom: 12px;
+}
+
+.pv-page .co-pager {
+  height: auto;
+  padding: 8px 16px 12px;
+  border-bottom: 0;
+  color: #5b6573;
+  font-size: 16px;
+}
+
+.pv-page .co-pv {
+  min-height: 520px;
+  background: #fff;
+}
+
+.pv-page .co-ex {
+  padding: 16px 22px 18px;
+}
+
+.pv-page .co-ex .lb {
+  color: #667385;
+  font-size: 20px;
+}
+
+.pv-page .co-ex .in {
+  border: 0;
+  padding: 4px 0 0;
+  font-size: 22px;
+  color: #14212b;
+  min-height: 0;
+}
+
+.pv-page .co-ex .ch {
+  background: transparent;
+  padding: 0;
+  font-size: 17.5px;
+  font-weight: 400;
+}
+
+.pv-page .co-ex .ch.g {
+  color: #16a34a;
+}
+
+.pv-page .co-ex .ch.g::before,
+.pv-page .co-ex .ch.r::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 8px;
+  border-radius: 50%;
+  vertical-align: 1px;
+}
+
+.pv-page .co-ex .ch.g::before {
+  background: #d7f0df;
+  box-shadow: inset 0 0 0 2px #1e9e45;
+}
+
+.pv-page .co-ex .ch.r {
+  color: red;
+}
+
+.pv-page .co-ex .ch.r::before {
+  background: #ffdcdc;
+  box-shadow: inset 0 0 0 2px red;
+}
+
+.pv-page .co-show-btn {
+  color: #15803d;
+  font-size: 18px;
+}

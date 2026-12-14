@@ -1,0 +1,119 @@
+{
+  "onboarding_form": {
+    "title": "Onboarding Form",
+    "subject": "ENTITY",
+    "expected_fields": [
+      "Name",
+      "Date of Incorporation",
+      "CIN",
+      "PAN Number",
+      "Mailing Address",
+      "Registered Address",
+      "Constitution of Business",
+      "Industry Type",
+      "Nature of Business",
+      "Phone Number",
+      "Email ID",
+      "GSTIN Number"
+    ]
+  },
+  "individual": {
+    "title": "Individual / Director KYC",
+    "subject": "INDIVIDUAL",
+    "expected_fields": [
+      "PAN",
+      "PAN Number",
+      "Name",
+      "DOB",
+      "Aadhaar",
+      "Aadhaar Number",
+      "Address",
+      "Phone Number",
+      "Email",
+      "Designation"
+    ]
+  },
+  "gst": {
+    "title": "GST",
+    "subject": "ENTITY",
+    "expected_fields": [
+      "Registration Number",
+      "Legal Name",
+      "Trade Name",
+      "Constitution of Business",
+      "Address",
+      "GSTIN Number",
+      "Total Number of Additional places of business",
+      "Details of Managing Directors"
+    ]
+  },
+  "coi": {
+    "title": "COI",
+    "subject": "ENTITY",
+    "expected_fields": [
+      "Name",
+      "Date of Incorporation",
+      "PAN Number",
+      "Corporate Identity Number (CIN)",
+      "TAN"
+    ]
+  },
+  "moa": {
+    "title": "MOA",
+    "subject": "ENTITY",
+    "expected_fields": [
+      "Name (entity)",
+      "Objects pursued by company (1ST PAGE)",
+      "Director",
+      "DIN/ PAN/ Passport No."
+    ]
+  },
+  "aoa": {
+    "title": "AOA",
+    "subject": "DIRECTOR",
+    "expected_fields": [
+      "Director",
+      "Name",
+      "Address",
+      "DIN/ PAN/ Passport No."
+    ]
+  },
+  "ubo_ca": {
+    "title": "UBO/ CA",
+    "subject": "ENTITY",
+    "expected_fields": [
+      "Name",
+      "UBO Disclosure",
+      "Stake held in entity",
+      "Address",
+      "DOB",
+      "PAN Number"
+    ]
+  },
+  "br": {
+    "title": "Board Resolution (BR)",
+    "subject": "INDIVIDUAL",
+    "expected_fields": [
+      "Address",
+      "Directors Name"
+    ]
+  },
+  "debit_card_application": {
+    "title": "Debit card Application",
+    "subject": "DIRECTOR",
+    "expected_fields": [
+      "Name",
+      "Constitution",
+      "Date of Incorporation"
+    ]
+  },
+  "cib": {
+    "title": "CIB",
+    "subject": "USER",
+    "expected_fields": [
+      "Name",
+      "Mobile Number",
+      "Role (Maker/ Authoriser/ Viewer)"
+    ]
+  }
+}

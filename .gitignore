@@ -1,0 +1,21 @@
+# Local models and runtime binaries
+models/*.gguf
+models/.cache/
+tools/*.zip
+tools/llama/
+
+# Uploads, logs, and secrets
+uploads/*
+!uploads/approved/
+logs/
+.env
+
+# Python
+backend/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+frontend/dist/

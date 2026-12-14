@@ -1,0 +1,135 @@
+{
+  "reference_id": "aoa_reference_v1",
+  "rule_key": "aoa",
+  "version": 1,
+  "title": "AOA (Articles of Association)",
+  "source_sample_pdf": "AOA.pdf",
+  "sample_page_count": 2,
+  "content_kind": "scanned_filled",
+  "fingerprint": {
+    "phrases": [
+      "articles of association",
+      "e-articles of association",
+      "e-aoa",
+      "eaoa",
+      "subscriber details",
+      "subscriber"
+    ],
+    "min_phrase_hits": 2
+  },
+  "sections": [
+    {
+      "section_id": "document_header",
+      "title": "Articles of Association",
+      "anchors": [
+        "articles of association",
+        "e-articles of association",
+        "e-aoa",
+        "e-aoa (e-articles of association)",
+        "eaoa",
+        "table a",
+        "table f"
+      ],
+      "fields": [],
+      "typical_pages": [
+        "first"
+      ],
+      "observed_in_sample": null
+    },
+    {
+      "section_id": "subscriber_table",
+      "title": "Subscriber Details",
+      "anchors": [
+        "subscriber details",
+        "particulars of subscribers",
+        "details of subscribers",
+        "name",
+        "address",
+        "din/",
+        "pan",
+        "passport"
+      ],
+      "fields": [
+        "subscriber_details"
+      ],
+      "typical_pages": [
+        "first",
+        "middle",
+        "last"
+      ],
+      "observed_in_sample": null
+    }
+  ],
+  "field_regions": {
+    "multi_page": {
+      "first": [],
+      "middle": [],
+      "last": [
+        {"field_key": "subscriber_details", "label": "Subscriber Details", "bbox_norm": [0.04, 0.32, 0.96, 0.88]}
+      ]
+    },
+    "single_page": [
+      {"field_key": "subscriber_details", "label": "Subscriber Details", "bbox_norm": [0.04, 0.3, 0.96, 0.88]}
+    ]
+  },
+  "subscriber_table": {
+    "header_patterns": [
+      "subscriber details",
+      "particulars of subscribers",
+      "details of subscribers"
+    ],
+    "columns": [
+      "name",
+      "address",
+      "din_pan_passport"
+    ],
+    "exclude_sections": [
+      "signed before me",
+      "witness",
+      "notary",
+      "before me",
+      "csin"
+    ]
+  },
+  "page_roles": {
+    "multi_page": {
+      "first": {
+        "scalar_fields": [],
+        "repeating_groups": [
+          "subscriber_details"
+        ],
+        "focus": "Any AOA page, including the first, may include Subscriber Details. Extract director Name, Address, and DIN/ PAN/ Passport when that table is visible. Ignore Signed Before Me."
+      },
+      "middle": {
+        "scalar_fields": [],
+        "repeating_groups": [
+          "subscriber_details"
+        ],
+        "focus": "Continuation pages are part of the AOA. Extract Subscriber Details (Name, Address, DIN/ PAN/ Passport) when that table is visible. Ignore Signed Before Me."
+      },
+      "last": {
+        "scalar_fields": [],
+        "repeating_groups": [
+          "subscriber_details"
+        ],
+        "focus": "Extract the Subscriber Details table on this AOA page — Name, Address, DIN/ PAN/ Passport per row (mapped to Director). Ignore Signed Before Me / witness / notary."
+      }
+    },
+    "single_page": {
+      "scalar_fields": [],
+      "repeating_groups": [
+        "subscriber_details"
+      ],
+      "focus": "If this single page shows Subscriber Details, extract rows; otherwise empty fields. Ignore Signed Before Me."
+    }
+  },
+  "prompt_addenda": [
+    "AOA identifies by a clear header: Articles of Association, e-AOA, e-AOA (e-Articles of Association), or eAOA.",
+    "Director Name, Address, and DIN/ PAN/ Passport may appear on any AOA page, including continuation pages.",
+    "Each Subscriber Details row \u2192 Name, Address, DIN/ PAN/ Passport No. (output group key subscriber_details, label Director).",
+    "Do NOT extract article text, description, occupation, shares, or names from the Signed Before Me block.",
+    "Do not skip a page because of its position. If Subscriber Details is not visible, return empty fields.",
+    "Sample reference was a scan without embedded text \u2014 use visible headings (especially 'Subscriber Details') and table columns, not exact template layout."
+  ],
+  "sample_text_excerpt": null
+}

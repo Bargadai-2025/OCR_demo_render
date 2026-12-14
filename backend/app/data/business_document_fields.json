@@ -1,0 +1,181 @@
+{
+  "gst": {
+    "title": "GST",
+    "document_type_hint": "gst_registration_certificate",
+    "extraction_notes": [
+      "Use printed labels on the GST registration certificate (Form GST REG-06 style).",
+      "Registration Number and GSTIN Number are different fields — extract each from its own labeled row; never copy GSTIN into Registration Number.",
+      "GSTIN = Goods and Services Tax Identification Number (15 characters); also accept 'GST Identification Number' labels.",
+      "The business address may be labelled Address, Address of Principal Place of Business, Principal Place of Business, or an equivalent heading. Join every printed line into address: building, street, city, district, state and PIN code. Do not return only the first line or only the city. Do not use an additional place of business.",
+      "TAN (Tax Deduction and Collection Account Number, 10 characters: four letters, five digits, one letter) goes in tan only when it is printed on the certificate. It is not the PAN and not the GSTIN. Use null when absent.",
+      "The address string holds only address lines (building, street, locality, city, district, state, PIN). Never add email, phone, GSTIN, PAN, TAN, dates, or field names to it.",
+      "Legal Name, Trade Name, Constitution of Business, and Address are separate rows — do not merge.",
+      "Managing Directors: Status column may be labeled Designation or Designation/Status — map to status.",
+      "Details of Managing Directors: plain string values per column — never nest {value:...} inside table cells.",
+      "Details of Managing Directors is usually on the LAST page of the GST certificate: each row has Name, Designation/Status, Resident of State.",
+      "Total Number of Additional places of business: the number printed beside 'Total Number of Additional Places of Business' (often on an annexure page); return it as text, even when it is 0.",
+      "Annexure pages repeat the GSTIN / Legal Name header — read the new rows on this page (additional places, managing directors), not only the repeated header.",
+      "Structural hints from gst_reference_v1 are appended at OCR time."
+    ],
+    "scalar_fields": [
+      { "key": "registration_number", "label": "Registration Number" },
+      { "key": "legal_name", "label": "Legal Name" },
+      { "key": "trade_name", "label": "Trade Name" },
+      { "key": "constitution_of_business", "label": "Constitution of Business" },
+      { "key": "address", "label": "Address" },
+      { "key": "gstin_number", "label": "GSTIN Number" },
+      { "key": "tan", "label": "TAN" },
+      { "key": "additional_places_of_business_count", "label": "Total Number of Additional places of business" }
+    ],
+    "repeating_groups": [
+      {
+        "key": "managing_directors",
+        "label": "Details of Managing Directors",
+        "item_fields": [
+          { "key": "name", "label": "Name" },
+          { "key": "status", "label": "Designation/Status" },
+          { "key": "resident_of_state", "label": "Resident of State" }
+        ]
+      }
+    ]
+  },
+  "coi": {
+    "title": "COI (Certificate of Incorporation)",
+    "document_type_hint": "certificate_of_incorporation",
+    "extraction_notes": [
+      "Name is the company name printed on this certificate.",
+      "Date of Incorporation is often written IN WORDS, not only digits. Copy it exactly as printed. Accept labels Date of Incorporation, Date of Registration, or Incorporated on. JSON key date_of_incorporation.",
+      "PAN Number is the company's Permanent Account Number. Accept labels PAN, PAN No, or Permanent Account Number. JSON key pan_number. Do not put the TAN here.",
+      "TAN is the Tax Deduction and Collection Account Number. Accept labels TAN or TAN No. JSON key tan. Do not copy the PAN into TAN.",
+      "CIN is the Corporate Identity Number. JSON key cin.",
+      "Read these fields on any page of this certificate where they are printed."
+    ],
+    "scalar_fields": [
+      { "key": "name", "label": "Name" },
+      { "key": "date_of_incorporation", "label": "Date of Incorporation" },
+      { "key": "pan_number", "label": "PAN Number" },
+      { "key": "cin", "label": "Corporate Identity Number (CIN)" },
+      { "key": "tan", "label": "TAN" }
+    ],
+    "repeating_groups": []
+  },
+  "moa": {
+    "title": "MOA (Memorandum of Association)",
+    "document_type_hint": "memorandum_of_association",
+    "extraction_notes": [
+      "Name is the ENTITY / company name on the MOA (not a person name). Page 1 has a labelled 'Name of the Company' field (also the name clause 'The name of the company is ...'): copy that value exactly. Never use a subscriber/director name, a witness, a father's name or a person's signature as the company name.",
+      "Objects pursued may span multiple pages; extract continuation text from any MOA page where it appears.",
+      "Director rows come ONLY from the 'Subscriber Details' table (not 'Signed Before Me' or witness blocks). That table may fill a whole page.",
+      "In the name column, name is only the director name before D/o, S/o, or W/o. address starts at that marker and includes the father's name and the residence after R/o. The father's name is not a director.",
+      "Each subscriber row: Name, Address, and the DIN/ PAN/ Passport No. from that same row. Do not leave the number out.",
+      "Structural hints from reference profile moa_reference_v1 (see docs/DOCUMENT_REFERENCES.md) are appended at OCR time."
+    ],
+    "scalar_fields": [
+      { "key": "name", "label": "Name (entity)" },
+      { "key": "objects_pursued", "label": "Objects pursued by company (1ST PAGE)" }
+    ],
+    "repeating_groups": [
+      {
+        "key": "subscriber_details",
+        "label": "Director",
+        "item_fields": [
+          { "key": "name", "label": "Name" },
+          { "key": "address", "label": "Address" },
+          { "key": "din_pan_passport", "label": "DIN/ PAN/ Passport No." }
+        ]
+      }
+    ]
+  },
+  "aoa": {
+    "title": "AOA (Articles of Association)",
+    "document_type_hint": "articles_of_association",
+    "extraction_notes": [
+      "company_name is the company the Articles belong to, printed in the title of the first page ('Articles of Association of ... Private Limited', or the 'Name of the Company' field). Never use a director/subscriber name for it. Return it only from the page where it is printed.",
+      "Read every page of the AOA, including continuation pages. Do not skip a page because of its position.",
+      "Director Name, Address, and DIN/ PAN/ Passport No. may appear on any page. Extract them wherever the Subscriber Details table is visible.",
+      "Each row: Name, Address, and DIN/ PAN/ Passport No. JSON key subscriber_details.",
+      "The name column reads: director name, then D/o or S/o or W/o and the father's or husband's name, then R/o and the full address. name is only the words before D/o, S/o, or W/o. address starts at that marker and keeps the father's name and the whole residence. The father's name is not a director.",
+      "din_pan_passport is the single DIN, PAN, or passport printed in that same row. Do not omit it and do not join every row's number into one value.",
+      "subscriber_details.value MUST be a JSON array with one object per director row, even though other field values are plain strings. Do not flatten the table into numbered keys or one text string.",
+      "IGNORE description, occupation, number of shares, signature, and the Signed Before Me table.",
+      "Structural hints from reference profile aoa_reference_v1 (see docs/DOCUMENT_REFERENCES.md) are appended at OCR time."
+    ],
+    "scalar_fields": [
+      { "key": "company_name", "label": "Name (entity)" }
+    ],
+    "repeating_groups": [
+      {
+        "key": "subscriber_details",
+        "label": "Director",
+        "item_fields": [
+          { "key": "name", "label": "Name" },
+          { "key": "address", "label": "Address" },
+          { "key": "din_pan_passport", "label": "DIN/ PAN/ Passport No." }
+        ]
+      }
+    ]
+  },
+  "ubo_ca": {
+    "title": "UBO / CA certificate",
+    "document_type_hint": "ubo_ca_certificate",
+    "extraction_notes": [
+      "Find the individuals (beneficial owners, UBOs, directors, shareholders) wherever they are listed. The table may be called UBO Disclosure, Beneficial Ownership, Shareholding Pattern, Details of Directors/BO, an annexure, or have no title; column headings differ between documents, so identify each column by its meaning, not by its exact heading.",
+      "Return ONE row per individual in ubo_disclosure. For each individual give separate values: name, stake_held (ownership / shareholding percentage), address (that individual's own address), dob (date of birth), pan_number (that individual's PAN).",
+      "Never put several values in one cell. If name, PAN, date of birth, percentage or address are printed together in one cell or sentence, split them into their own keys for that same individual.",
+      "If one individual's details are spread over several tables or pages (for example the percentage in one table and DOB / PAN / address in another), return each part under the same individual name exactly as printed so they can be matched.",
+      "Do not copy a value from one individual to another. Use null when a value is not printed for that individual.",
+      "Name (top level) is the company/entity name. entity_address (top level) is the company/entity's own address. The entity's name, address or PAN must never be placed in an individual's row."
+    ],
+    "scalar_fields": [
+      { "key": "name", "label": "Name" },
+      { "key": "entity_address", "label": "Entity Address" }
+    ],
+    "repeating_groups": [
+      {
+        "key": "ubo_disclosure",
+        "label": "UBO Disclosure",
+        "item_fields": [
+          { "key": "name", "label": "Name" },
+          { "key": "stake_held", "label": "Stake held in entity" },
+          { "key": "address", "label": "Address" },
+          { "key": "dob", "label": "DOB" },
+          { "key": "pan_number", "label": "PAN Number" }
+        ]
+      }
+    ]
+  },
+  "br": {
+    "title": "Board Resolution (BR)",
+    "document_type_hint": "board_resolution",
+    "extraction_notes": [
+      "Read the whole Board Resolution. It is often PARAGRAPH text plus a table. Do not assume a fixed layout.",
+      "Entity name is the company that passes the resolution (e.g. 'Board of Directors of ... Private Limited'). It is not a bank and not a person.",
+      "Address is the registered office in the introductory meeting paragraph (situated at, located at, or Registered Office:). Copy the full address through the building, street, city and PIN code. Do not stop at a comma, at 'No.', or after the city. It is not a person's home and not the bank.",
+      "The authorised-signatories table has a Name column and a Designation column. Return one object per director in directors_mentioned, not one line for the whole table. Match the name in a row to the designation in that same row. Do not also copy those names into a separate Name field.",
+      "Do not return the company name, the bank name, or operating instructions (singly, jointly, either or survivor) as a person."
+    ],
+    "scalar_fields": [
+      { "key": "entity_name", "label": "Entity Name" },
+      { "key": "address", "label": "Address" },
+      { "key": "directors_name", "label": "Directors Name" }
+    ],
+    "repeating_groups": [
+      {
+        "key": "individuals",
+        "label": "Individual",
+        "item_fields": [
+          { "key": "name", "label": "Name" },
+          { "key": "designation", "label": "Designation" }
+        ]
+      },
+      {
+        "key": "directors_mentioned",
+        "label": "Directors Name",
+        "item_fields": [
+          { "key": "name", "label": "Name" },
+          { "key": "designation", "label": "Designation" }
+        ]
+      }
+    ]
+  }
+}

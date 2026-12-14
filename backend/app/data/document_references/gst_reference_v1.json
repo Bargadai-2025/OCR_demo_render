@@ -1,0 +1,196 @@
+{
+  "reference_id": "gst_reference_v1",
+  "rule_key": "gst",
+  "version": 1,
+  "title": "GST registration certificate",
+  "source_sample_pdf": "GST.pdf",
+  "sample_page_count": 3,
+  "content_kind": "scanned_filled",
+  "fingerprint": {
+    "phrases": [
+      "goods and service tax",
+      "goods and services tax",
+      "registration certificate",
+      "gstin",
+      "gst reg",
+      "form gst reg-06"
+    ],
+    "min_phrase_hits": 2
+  },
+  "sections": [
+    {
+      "section_id": "certificate_header",
+      "title": "GST registration certificate",
+      "anchors": [
+        "goods and service tax",
+        "goods and services tax",
+        "registration certificate",
+        "form gst reg",
+        "gst reg-06",
+        "gstin"
+      ],
+      "fields": [
+        "registration_number",
+        "gstin_number",
+        "legal_name"
+      ],
+      "typical_pages": [
+        "first"
+      ],
+      "observed_in_sample": null
+    },
+    {
+      "section_id": "business_identity",
+      "title": "Legal / trade name and constitution",
+      "anchors": [
+        "legal name",
+        "trade name",
+        "constitution of business",
+        "constitution",
+        "principal place of business"
+      ],
+      "fields": [
+        "legal_name",
+        "trade_name",
+        "constitution_of_business",
+        "address"
+      ],
+      "typical_pages": [
+        "first",
+        "middle"
+      ],
+      "observed_in_sample": null
+    },
+    {
+      "section_id": "managing_directors_table",
+      "title": "Details of Managing Directors",
+      "anchors": [
+        "details of managing directors",
+        "managing director",
+        "resident of state"
+      ],
+      "fields": [
+        "managing_directors"
+      ],
+      "typical_pages": [
+        "last"
+      ],
+      "observed_in_sample": null
+    }
+  ],
+  "subscriber_table": {},
+  "field_regions": {
+    "multi_page": {
+      "first": [
+        {
+          "field_key": "certificate_panel",
+          "label": "GST certificate labeled rows",
+          "bbox_norm": [0.03, 0.08, 0.97, 0.95]
+        }
+      ],
+      "middle": [
+        {
+          "field_key": "certificate_panel",
+          "label": "GST certificate continuation",
+          "bbox_norm": [0.03, 0.08, 0.97, 0.9]
+        }
+      ],
+      "last": [
+        {
+          "field_key": "certificate_panel",
+          "label": "GST certificate fields",
+          "bbox_norm": [0.03, 0.08, 0.97, 0.92]
+        },
+        {
+          "field_key": "managing_directors",
+          "label": "Details of Managing Directors",
+          "bbox_norm": [0.03, 0.1, 0.97, 0.95]
+        }
+      ]
+    },
+    "single_page": [
+      {
+        "field_key": "certificate_panel",
+        "label": "GST certificate labeled rows",
+        "bbox_norm": [0.03, 0.08, 0.97, 0.92]
+      },
+      {
+        "field_key": "managing_directors",
+        "label": "Details of Managing Directors",
+        "bbox_norm": [0.03, 0.48, 0.97, 0.92]
+      }
+    ]
+  },
+  "page_roles": {
+    "multi_page": {
+      "first": {
+        "scalar_fields": [
+          "registration_number",
+          "legal_name",
+          "trade_name",
+          "constitution_of_business",
+          "address",
+          "gstin_number",
+          "additional_places_of_business_count"
+        ],
+        "repeating_groups": [
+          "managing_directors"
+        ],
+        "focus": "Certificate header: Registration Number, Legal Name, Trade Name, Constitution, Address, GSTIN."
+      },
+      "middle": {
+        "scalar_fields": [
+          "registration_number",
+          "legal_name",
+          "trade_name",
+          "constitution_of_business",
+          "address",
+          "gstin_number",
+          "additional_places_of_business_count"
+        ],
+        "repeating_groups": [],
+        "focus": "Continue any missing scalar fields; principal place / additional places if shown."
+      },
+      "last": {
+        "scalar_fields": [
+          "registration_number",
+          "legal_name",
+          "trade_name",
+          "constitution_of_business",
+          "address",
+          "gstin_number",
+          "additional_places_of_business_count"
+        ],
+        "repeating_groups": [
+          "managing_directors"
+        ],
+        "focus": "Any visible certificate scalars plus Details of Managing Directors (Name, Status/Designation, Resident of State)."
+      }
+    },
+    "single_page": {
+      "scalar_fields": [
+        "registration_number",
+        "legal_name",
+        "trade_name",
+        "constitution_of_business",
+        "address",
+        "gstin_number",
+        "additional_places_of_business_count"
+      ],
+      "repeating_groups": [
+        "managing_directors"
+      ],
+      "focus": "All GST certificate fields on one page when visible."
+    }
+  },
+  "prompt_addenda": [
+    "Indian GST REG-06 / registration certificate layout: read labeled rows, not fixed positions.",
+    "Registration Number: value beside the 'Registration Number' label only (not the GSTIN row — these are separate fields).",
+    "Legal Name, Trade Name, Constitution of Business, Address (principal place of business) are separate labeled rows.",
+    "GSTIN Number: Goods and Services Tax Identification Number (15-character GSTIN).",
+    "managing_directors: table titled 'Details of Managing Directors' \u2014 each row Name (plain string), Status, Resident of State (plain strings, not nested objects).",
+    "Return managing_directors as: \"managing_directors\": { \"value\": [ {\"name\": \"...\", \"status\": \"...\", \"resident_of_state\": \"...\"} ] }.",
+    "Sample was a scan \u2014 read visible printed labels on the certificate image across all pages of this GST segment."
+  ],
+  "sample_text_excerpt": null
+}

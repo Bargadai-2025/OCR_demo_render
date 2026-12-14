@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "source": "Axis_Consistency_Check.xlsx (tabs: Company Details, Directors, Beneficial Owners, Authorised Signatories)",
+  "notes": [
+    "docs  = documents where the Excel expects the field. A missing value there is shown as 'Not Found'.",
+    "also  = documents that may state the field explicitly. The Excel marks them 'Not Applicable', so they are shown only when the value is really printed; otherwise 'Not Applicable'.",
+    "docLabels = exact labels read from one document type (overrides labels for that type).",
+    "strict = document types read by exact label only (never by similar-looking label).",
+    "derive = a value computed by a fixed rule from another field of the same document, never guessed.",
+    "compare = comparison rule used in comparison.js."
+  ],
+  "expectedRoles": {
+    "onboarding_form": ["director", "beneficial", "signatory"],
+    "gst": ["director"],
+    "moa": ["director"],
+    "aoa": ["director"],
+    "ubo_ca": ["beneficial"],
+    "br": ["director", "signatory"],
+    "debit_card_application": ["signatory"]
+  },
+  "kycDocs": ["pan", "aadhaar", "passport"],
+  "tabs": [
+    {
+      "name": "Company Details",
+      "kind": "company",
+      "cols": [
+        { "title": "Account Opening Form", "type": "onboarding_form" },
+        { "title": "GST Registration", "type": "gst" },
+        { "title": "Certificate of Incorporation", "type": "coi" },
+        { "title": "MOA", "type": "moa" },
+        { "title": "AOA", "type": "aoa" },
+        { "title": "CA Shareholding Certificate", "type": "ubo_ca" },
+        { "title": "Board Resolution", "type": "br" },
+        { "title": "Debit Card Application", "type": "debit_card_application" },
+        { "title": "Company PAN Card", "type": "pan" }
+      ],
+      "sections": [
+        {
+          "ent": "Identity",
+          "fields": [
+            {
+              "field": "Company Name",
+              "labels": ["Name", "Company Name", "Name of the Company", "Name (entity)", "Legal Name", "Entity Name"],
+              "docs": ["onboarding_form", "gst", "coi", "moa", "aoa", "ubo_ca", "br", "debit_card_application", "pan"],
+              "docLabels": {
+                "gst": ["Legal Name", "Legal Name of Business"],
+                "br": ["Entity Name"],
+                "moa": ["Name (entity)", "Name of the Company"],
+                "aoa": ["Name (entity)", "Name of the Company"]
+              },
+              "strict": ["gst", "br", "moa", "aoa"],
+              "compare": "company-name"
+            },
+            {
+              "field": "CIN",
+              "labels": ["CIN", "Corporate Identity Number (CIN)", "Corporate Identity Number"],
+              "docs": ["onboarding_form", "coi"],
+              "also": [],
+              "compare": "id"
+            },
+            {
+              "field": "Company PAN",
+              "labels": ["PAN Number", "PAN", "Company PAN"],
+              "docs": ["onboarding_form", "gst", "coi", "pan"],
+              "derive": { "gst": "gstin-pan" },
+              "compare": "id"
+            },
+            {
+              "field": "Date of Incorporation",
+              "labels": ["Date of Incorporation", "Date of incorporation", "DOI"],
+              "docs": ["onboarding_form", "coi", "debit_card_application", "pan"],
+              "compare": "date"
+            }
+          ]
+        },
+        {
+          "ent": "Address",
+          "fields": [
+            {
+              "field": "Registered Office Address",
+              "labels": ["Registered Address", "Registered Office Address", "Registered Office", "Entity Address"],
+              "docs": ["onboarding_form", "coi", "moa", "ubo_ca", "br"],
+              "also": ["gst"],
+              "docLabels": {
+                "gst": ["Registered Address", "Registered Office Address", "Registered Office"],
+                "coi": ["Registered Address", "Registered Office Address", "Registered Office", "Address"],
+                "moa": ["Registered Address", "Registered Office Address", "Registered Office"],
+                "ubo_ca": ["Entity Address"],
+                "br": ["Address", "Registered Address", "Registered Office Address"]
+              },
+              "strict": ["gst", "coi", "moa", "ubo_ca", "br"],
+              "compare": "address"
+            },
+            {
+              "field": "Principal Place of Business",
+              "labels": ["Principal Place of Business", "Address of Principal Place of Business", "Address"],
+              "docs": ["gst"],
+              "strict": ["gst"],
+              "compare": "address"
+            }
+          ]
+        },
+        {
+          "ent": "Business",
+          "fields": [
+            {
+              "field": "Company Type",
+              "labels": ["Constitution of Business", "Constitution", "Company Type", "Type of Company", "Type of Entity"],
+              "docs": ["onboarding_form", "coi"],
+              "also": ["moa", "aoa", "gst", "debit_card_application"],
+              "strict": ["onboarding_form", "coi", "moa", "aoa", "gst", "debit_card_application"],
+              "compare": "company-type"
+            },
+            {
+              "field": "Nature of Business",
+              "labels": ["Nature of Business", "Nature of business"],
+              "docs": ["onboarding_form", "moa"],
+              "strict": ["onboarding_form", "moa"],
+              "compare": "semantic"
+            },
+            {
+              "field": "Industry Type",
+              "labels": ["Industry Type", "Industry type"],
+              "docs": ["onboarding_form"],
+              "compare": "semantic"
+            },
+            {
+              "field": "Main Business / Objects",
+              "labels": ["Main Business / Objects", "Objects pursued by company (1ST PAGE)", "Objects pursued", "Main objects", "Objects"],
+              "docs": ["moa"],
+              "also": ["aoa"],
+              "strict": ["moa", "aoa"],
+              "compare": "semantic"
+            },
+            {
+              "field": "Type of Account",
+              "labels": ["Type of Account"],
+              "docs": ["onboarding_form"],
+              "strict": ["onboarding_form"],
+              "compare": "text"
+            },
+            {
+              "field": "Mode of Operation",
+              "labels": ["Mode of Operation"],
+              "docs": ["onboarding_form"],
+              "strict": ["onboarding_form"],
+              "compare": "text"
+            }
+          ]
+        },
+        {
+          "ent": "Contact",
+          "fields": [
+            {
+              "field": "Company Email",
+              "labels": ["Email ID", "Email"],
+              "docs": ["onboarding_form"],
+              "also": ["gst", "br", "coi", "debit_card_application", "ubo_ca"],
+              "strict": ["onboarding_form", "gst", "br", "coi", "debit_card_application", "ubo_ca"],
+              "compare": "email"
+            },
+            {
+              "field": "Company Mobile",
+              "labels": ["Phone Number", "Mobile", "Mobile Number"],
+              "docs": ["onboarding_form"],
+              "also": ["gst", "br", "coi", "debit_card_application", "ubo_ca"],
+              "strict": ["onboarding_form", "gst", "br", "coi", "debit_card_application", "ubo_ca"],
+              "compare": "phone"
+            }
+          ]
+        },
+        {
+          "ent": "Capital",
+          "fields": [
+            {
+              "field": "Share Capital",
+              "labels": ["Share Capital", "Authorized Share Capital", "Authorised Share Capital", "Authorized Capital", "Authorised Capital"],
+              "docs": ["moa", "ubo_ca"],
+              "also": ["aoa"],
+              "strict": ["moa", "aoa", "ubo_ca"],
+              "compare": "amount"
+            }
+          ]
+        },
+        {
+          "ent": "Tax Registration",
+          "fields": [
+            {
+              "field": "GSTIN",
+              "labels": ["GSTIN Number", "GSTIN", "GSTIN / UIN"],
+              "docs": ["gst"],
+              "also": ["onboarding_form"],
+              "compare": "id"
+            },
+            {
+              "field": "TAN",
+              "labels": ["TAN", "TAN Number"],
+              "docs": ["coi"],
+              "also": ["gst", "onboarding_form"],
+              "strict": ["coi", "gst", "onboarding_form"],
+              "compare": "id"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Directors",
+      "kind": "people",
+      "people": "directors",
+      "cols": [
+        { "title": "Account Opening Form", "type": "onboarding_form" },
+        { "title": "GST Registration", "type": "gst" },
+        { "title": "MOA", "type": "moa" },
+        { "title": "AOA", "type": "aoa" },
+        { "title": "CA Shareholding Certificate", "type": "ubo_ca" },
+        { "title": "Board Resolution", "type": "br" },
+        { "title": "Debit Card Application", "type": "debit_card_application" },
+        { "title": "PAN Card", "type": "pan" },
+        { "title": "Aadhaar Card", "type": "aadhaar" },
+        { "title": "Passport", "type": "passport" }
+      ],
+      "fields": [
+        {
+          "field": "Full Name",
+          "labels": ["Name", "Full Name", "Directors Name"],
+          "docs": ["onboarding_form", "gst", "moa", "aoa", "ubo_ca", "br", "debit_card_application", "pan", "aadhaar", "passport"],
+          "compare": "person-name"
+        },
+        {
+          "field": "Designation",
+          "labels": ["Designation", "Designation/Status", "Status"],
+          "docs": ["onboarding_form", "gst", "moa", "br"],
+          "also": ["aoa"],
+          "compare": "text"
+        },
+        {
+          "field": "DIN",
+          "labels": ["DIN", "DIN Number"],
+          "docs": ["moa"],
+          "also": ["onboarding_form", "aoa", "br"],
+          "identifier": "din",
+          "compare": "id"
+        },
+        {
+          "field": "Date of Birth",
+          "labels": ["Date of Birth", "DOB"],
+          "docs": ["onboarding_form", "pan", "aadhaar"],
+          "also": ["passport", "ubo_ca"],
+          "compare": "date"
+        },
+        {
+          "field": "PAN",
+          "labels": ["PAN", "PAN Number"],
+          "docs": ["onboarding_form", "aoa", "ubo_ca", "pan"],
+          "also": ["moa", "br"],
+          "identifier": "pan",
+          "compare": "id"
+        },
+        {
+          "field": "Passport No.",
+          "labels": ["Passport", "Passport No.", "Passport Number"],
+          "docs": ["passport"],
+          "also": ["onboarding_form", "moa", "aoa", "br"],
+          "identifier": "passport",
+          "compare": "id"
+        },
+        {
+          "field": "Father's Name",
+          "labels": ["Father's Name", "Father Name", "Fathers Name"],
+          "docs": ["onboarding_form", "aoa", "pan", "aadhaar"],
+          "also": ["moa"],
+          "compare": "person-name"
+        },
+        {
+          "field": "Residential Address",
+          "labels": ["Residential Address", "Address", "Permanent Address", "Current Address", "Resident of State"],
+          "docs": ["onboarding_form", "gst", "aoa", "aadhaar"],
+          "also": ["moa", "br"],
+          "compare": "address"
+        },
+        {
+          "field": "Mobile",
+          "labels": ["Mobile", "Mobile Number", "Phone Number", "Phone"],
+          "docs": ["onboarding_form"],
+          "also": ["aoa", "br", "debit_card_application", "aadhaar", "moa", "gst"],
+          "compare": "phone"
+        },
+        {
+          "field": "Email",
+          "labels": ["Email", "Email ID"],
+          "docs": ["onboarding_form"],
+          "also": ["aoa", "br", "debit_card_application", "moa", "gst"],
+          "compare": "email"
+        }
+      ]
+    },
+    {
+      "name": "Beneficial Owners",
+      "kind": "people",
+      "people": "beneficial",
+      "cols": [
+        { "title": "Account Opening Form", "type": "onboarding_form" },
+        { "title": "GST Registration", "type": "gst" },
+        { "title": "MOA", "type": "moa" },
+        { "title": "AOA", "type": "aoa" },
+        { "title": "CA Shareholding Certificate", "type": "ubo_ca" },
+        { "title": "Board Resolution", "type": "br" },
+        { "title": "PAN Card", "type": "pan" },
+        { "title": "Aadhaar Card", "type": "aadhaar" }
+      ],
+      "fields": [
+        {
+          "field": "Full Name",
+          "labels": ["Name", "Full Name"],
+          "docs": ["onboarding_form", "aoa", "ubo_ca", "pan", "aadhaar"],
+          "compare": "person-name"
+        },
+        {
+          "field": "Date of Birth",
+          "labels": ["Date of Birth", "DOB"],
+          "docs": ["onboarding_form", "ubo_ca", "pan", "aadhaar"],
+          "compare": "date"
+        },
+        {
+          "field": "PAN",
+          "labels": ["PAN", "PAN Number"],
+          "docs": ["onboarding_form", "aoa", "ubo_ca", "pan"],
+          "identifier": "pan",
+          "compare": "id"
+        },
+        {
+          "field": "Address",
+          "labels": ["Address", "Residential Address", "Permanent Address", "Current Address"],
+          "docs": ["ubo_ca"],
+          "also": ["onboarding_form", "aadhaar"],
+          "compare": "address"
+        },
+        {
+          "field": "Identified on the basis of",
+          "labels": ["Identified on the basis of", "Basis of Identification", "Identified On", "Identified on basis of"],
+          "docs": ["ubo_ca"],
+          "compare": "text"
+        },
+        {
+          "field": "Nationality / Tax Residency",
+          "labels": ["Nationality / Tax Residency", "Nationality/Tax Residency", "Nationality", "Tax Residency", "Country of Tax Residency"],
+          "docs": ["ubo_ca"],
+          "compare": "text"
+        },
+        {
+          "field": "Tax Residency No. / ID No.",
+          "labels": [
+            "Tax Residency No. / Social Security No. / Passport No. / Government-issued ID No.",
+            "Tax Residency No.",
+            "Tax Residency Number",
+            "Tax Identification Number",
+            "TIN",
+            "Social Security No.",
+            "Government-issued ID No.",
+            "Government ID No.",
+            "ID Number"
+          ],
+          "docs": ["ubo_ca"],
+          "compare": "id"
+        },
+        {
+          "field": "Ownership %",
+          "labels": ["Ownership %", "Shareholding %", "Percentage", "%", "Share %"],
+          "docs": ["ubo_ca"],
+          "also": ["onboarding_form"],
+          "compare": "percent"
+        },
+        {
+          "field": "Beneficial Owner flag",
+          "labels": ["Beneficial Owner", "Beneficial Owner flag", "UBO", "BO"],
+          "docs": ["onboarding_form"],
+          "also": ["ubo_ca"],
+          "compare": "text"
+        },
+        {
+          "field": "KYC Documents",
+          "labels": ["KYC Documents", "KYC"],
+          "docs": ["pan", "aadhaar"],
+          "derive": { "pan": "kyc", "aadhaar": "kyc" },
+          "compare": "text"
+        }
+      ]
+    },
+    {
+      "name": "Authorised Signatories",
+      "kind": "people",
+      "people": "signatories",
+      "cols": [
+        { "title": "Account Opening Form", "type": "onboarding_form" },
+        { "title": "GST Registration", "type": "gst" },
+        { "title": "MOA", "type": "moa" },
+        { "title": "AOA", "type": "aoa" },
+        { "title": "CA Shareholding Certificate", "type": "ubo_ca" },
+        { "title": "Board Resolution", "type": "br" },
+        { "title": "PAN Card", "type": "pan" },
+        { "title": "Aadhaar Card", "type": "aadhaar" },
+        { "title": "Debit Card Application", "type": "debit_card_application" }
+      ],
+      "fields": [
+        {
+          "field": "Full Name",
+          "labels": ["Name", "Full Name", "Signatory Name"],
+          "docs": ["onboarding_form", "br", "pan", "aadhaar", "debit_card_application"],
+          "compare": "person-name"
+        },
+        {
+          "field": "Designation",
+          "labels": ["Designation", "Designation/Status"],
+          "docs": ["onboarding_form", "br"],
+          "compare": "text"
+        },
+        {
+          "field": "Operating Instruction",
+          "labels": ["Operating Instruction", "Mode of Operation", "Operation Mode", "Mode of operation"],
+          "docs": ["onboarding_form", "br"],
+          "also": ["debit_card_application"],
+          "compare": "text"
+        },
+        {
+          "field": "Net Banking Role / Limit",
+          "labels": ["Net Banking Role / Limit", "Net Banking", "Role", "Limit", "CIB Role"],
+          "docs": ["br"],
+          "also": ["onboarding_form", "debit_card_application"],
+          "compare": "text"
+        },
+        {
+          "field": "Signatory Relationship",
+          "labels": ["Signatory Relationship", "Relationship", "Signatory"],
+          "docs": ["onboarding_form", "br"],
+          "also": ["debit_card_application"],
+          "compare": "text"
+        },
+        {
+          "field": "Mobile",
+          "labels": ["Mobile", "Mobile Number", "Phone Number", "Phone"],
+          "docs": ["onboarding_form", "aadhaar", "debit_card_application"],
+          "also": ["br"],
+          "compare": "phone"
+        },
+        {
+          "field": "PAN",
+          "labels": ["PAN", "PAN Number"],
+          "docs": ["onboarding_form", "pan"],
+          "also": ["br", "debit_card_application"],
+          "identifier": "pan",
+          "compare": "id"
+        }
+      ]
+    }
+  ]
+}

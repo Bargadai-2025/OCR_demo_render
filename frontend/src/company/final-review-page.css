@@ -1,0 +1,358 @@
+/* Final Review page. Every rule is scoped to .fr-page or .fr-* classes used only by FinalReviewScreen.jsx. */
+
+.fr-page {
+  margin-top: 22px;
+  color: #1b2a22;
+}
+
+.fr-page .cc-tabs {
+  margin-top: 18px;
+  gap: 36px;
+  border-bottom: 2px solid #ccc;
+}
+
+.fr-page .co-tabs button {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111b2b;
+  padding: 8px 0 12px;
+}
+
+.fr-page .co-tabs button.on {
+  border-bottom: 4px solid #24aa4d;
+}
+
+.fr-page .co-dot {
+  width: 21px;
+  min-width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  margin-left: 8px;
+  font-size: 13px;
+  line-height: 21px;
+  color: #fff;
+}
+
+.fr-chips {
+  margin-top: 16px;
+  min-height: 150px;
+  padding: 16px 22px 18px;
+  box-sizing: border-box;
+  border-radius: 6px;
+  background: #f2f2f2;
+}
+
+.fr-issues {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: #14212b;
+  font-size: 15px;
+}
+
+.fr-issues button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #d5dae0;
+  border-radius: 6px;
+  background: #fff;
+  color: #14212b;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.fr-issues button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Issue picker (custom dropdown): undo the 28px prev/next button sizing above. */
+.fr-issues .co-fr-issue-picker {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  margin-left: auto;
+  width: min(420px, 100%);
+  max-width: 420px;
+}
+
+.fr-issues .co-fr-issue-picker button.co-fr-issue-select {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: auto;
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
+  background: #fff;
+  color: #14212b;
+  font: inherit;
+  font-size: 15px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.fr-issues .co-fr-issue-picker .co-fr-issue-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fr-issues .co-fr-issue-picker .co-fr-issue-icon,
+.fr-issues .co-fr-issue-picker .co-fr-issue-icon-spacer {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin-left: auto;
+}
+
+.fr-issues .co-fr-issue-picker .co-fr-issue-menu {
+  position: absolute;
+  z-index: 60;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  display: block;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  max-height: 260px;
+  overflow-y: auto;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+}
+
+.fr-issues .co-fr-issue-picker .co-fr-issue-menu li {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.fr-issues .co-fr-issue-picker .co-fr-issue-menu li button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: auto;
+  min-height: 34px;
+  padding: 7px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #14212b;
+  font: inherit;
+  font-size: 15px;
+  text-align: left;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.fr-issues .co-fr-issue-picker .co-fr-issue-menu li button:hover,
+.fr-issues .co-fr-issue-picker .co-fr-issue-menu li button:focus-visible {
+  background: #f1f4f8;
+}
+
+.fr-issues .co-fr-issue-picker .co-fr-issue-menu li[aria-selected="true"] button {
+  background: #e9f6ec;
+}
+
+.fr-issues .co-fr-issue-picker .co-fr-issue-menu li button > span:first-child {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.fr-issues .co-fr-issue-picker .co-fr-issue-menu li button img {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin-left: auto;
+}
+
+.fr-chips {
+  position: relative;
+  z-index: 5;
+}
+
+.fr-page .co-fr-doctabs {
+  max-height: none;
+  gap: 12px 10px;
+}
+
+.fr-page .co-fr-doctabs button {
+  height: 55px;
+  min-height: 55px;
+  padding: 0 18px;
+  border: 1.3px solid #d5dae0;
+  border-radius: 6px;
+  background: #fff;
+  color: #14212b;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.fr-page .co-fr-doctabs button.on {
+  background: #5a0096;
+  border-color: #5a0096;
+  color: #fff;
+}
+
+.fr-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  margin-top: 22px;
+  align-items: stretch;
+}
+
+.fr-preview,
+.fr-detail {
+  min-height: 640px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.fr-detail {
+  padding: 22px 24px 20px;
+  overflow: auto;
+}
+
+.fr-empty {
+  margin: 0;
+  padding: 28px 24px;
+  color: #5b6a62;
+  font-size: 16px;
+}
+
+.fr-page .co-fr-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #5b6a62;
+}
+
+.fr-page .co-fr-field-title {
+  font-size: 21px;
+  font-weight: 700;
+  color: #1b2a22;
+}
+
+.fr-page .co-fr-extract-hd,
+.fr-page .co-fr-sub {
+  font-size: 15px;
+  font-weight: 700;
+  color: #5a0096;
+  letter-spacing: 0.02em;
+}
+
+.fr-page .co-fr-primary-val {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1b2a22;
+}
+
+.fr-page .co-fr-kv span {
+  color: #5b6a62;
+  font-size: 15px;
+}
+
+.fr-page .co-fr-kv b {
+  color: #1b2a22;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.fr-page .co-fr-xdocs {
+  background: #f4f4f4;
+}
+
+.fr-page .co-fr-cmp b {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1b2a22;
+}
+
+.fr-remark {
+  position: relative;
+  margin-top: 14px;
+}
+
+.fr-page .fr-remark .co-fr-remark {
+  height: 75px;
+  margin-top: 0;
+  padding-right: 108px;
+  border-color: #d9dfdb;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.fr-save {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 22px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 11px;
+  background: #24aa4d;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fr-page .co-review-actions {
+  margin-top: 18px;
+  gap: 10px;
+}
+
+.fr-page .co-review-actions button {
+  height: 34px;
+  min-width: 139px;
+  border-radius: 17px;
+  font-size: 15px;
+}
+
+.fr-page .co-viewer,
+.fr-page .co-viewer-embed,
+.fr-page .co-viewer-split,
+.fr-page .co-viewer-preview {
+  height: 100%;
+  min-height: 640px;
+  background: #fff;
+}
+
+.fr-page .co-viewer-embed .co-viewer-split {
+  grid-template-columns: 1fr;
+}
+
+.fr-page .co-viewer-embed .co-pv,
+.fr-page .co-viewer-embed .co-viewer-preview,
+.fr-page .co-viewer-embed .co-pv-frame,
+.fr-page .co-viewer-embed-zoom .co-pv-frame {
+  max-height: none;
+  height: 100%;
+  min-height: 600px;
+}
+
+/* Page image: no height cap, so the document shows at full height like Document Checklist 2/2. */
+.fr-page .co-viewer-embed-zoom .co-pv-page {
+  transform: none;
+  width: 94%;
+  margin: 8px auto;
+}
+
+.fr-page .co-viewer-embed .co-pv-page img {
+  max-height: none;
+  height: auto;
+}

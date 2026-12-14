@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 257.36 247.15">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #5a0096;
+        stroke-miterlimit: 10;
+        stroke-width: 7.89px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        fill: #5a0096;
+      }
+
+      .cls-2 {
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 12.44px;
+      }
+    </style>
+  </defs>
+  <g>
+    <circle class="cls-3" cx="124.09" cy="131.57" r="73.49"/>
+    <path class="cls-2" d="M98.08,133.83l18.09,18.09,33.92-37.31"/>
+  </g>
+  <circle class="cls-1" cx="124.09" cy="131.57" r="73.49"/>
+</svg>

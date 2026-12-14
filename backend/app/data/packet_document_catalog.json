@@ -1,0 +1,127 @@
+{
+  "business": [
+    {
+      "rule_key": "gst",
+      "label": "GST",
+      "header_patterns": [
+        "gst",
+        "gstin",
+        "goods and service tax",
+        "goodsandservicetax",
+        "registration certificate"
+      ]
+    },
+    {
+      "rule_key": "coi",
+      "label": "COI (Certificate of Incorporation)",
+      "header_patterns": [
+        "certificate of incorporation",
+        "certIFICATE OF INCORPORATION",
+        "incorporation certificate",
+        "ministry of corporate affairs",
+        "e-coi",
+        "ecoi"
+      ]
+    },
+    {
+      "rule_key": "moa",
+      "label": "MOA (Memorandum of Association)",
+      "header_patterns": [
+        "memorandum of association",
+        "e-moa",
+        "emoa",
+        "memorandumofassociation"
+      ]
+    },
+    {
+      "rule_key": "aoa",
+      "label": "AOA (Articles of Association)",
+      "header_patterns": [
+        "articles of association",
+        "article of association",
+        "e-aoa",
+        "e-articles of association",
+        "e articles of association",
+        "e-articles",
+        "eaoa",
+        "articlesofassociation",
+        "e-articlesofassociation"
+      ]
+    },
+    {
+      "rule_key": "ubo_ca",
+      "label": "UBO / CA certificate",
+      "header_patterns": [
+        "ultimate beneficial owner",
+        "beneficial owner",
+        "ubo",
+        "chartered accountant",
+        "ca certificate"
+      ]
+    },
+    {
+      "rule_key": "br",
+      "label": "Board Resolution (BR)",
+      "header_patterns": [
+        "board resolution",
+        "resolution of the board",
+        "certified true copy of resolution"
+      ]
+    },
+    {
+      "rule_key": "debit_card_application",
+      "label": "Debit card application",
+      "header_patterns": [
+        "debit card",
+        "card application",
+        "debit card application"
+      ]
+    },
+    {
+      "rule_key": "cib",
+      "label": "CIB (Corporate Internet Banking)",
+      "header_patterns": [
+        "corporate internet banking",
+        "internet banking",
+        "cib registration"
+      ]
+    }
+  ],
+  "identity": [
+    {
+      "rule_key": "aadhaar",
+      "label": "Aadhaar",
+      "header_patterns": [
+        "aadhaar",
+        "uidai",
+        "unique identification authority"
+      ]
+    },
+    {
+      "rule_key": "pan",
+      "label": "PAN card",
+      "header_patterns": [
+        "permanent account number",
+        "income tax department",
+        "pancard"
+      ]
+    },
+    {
+      "rule_key": "passport",
+      "label": "Passport",
+      "header_patterns": [
+        "passport",
+        "republic of india"
+      ]
+    },
+    {
+      "rule_key": "driving_licence",
+      "label": "Driving licence",
+      "header_patterns": [
+        "driving licence",
+        "driving license",
+        "transport department"
+      ]
+    }
+  ]
+}
