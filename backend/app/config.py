@@ -75,7 +75,7 @@ class Settings:
     verification_stream_heartbeat_seconds = _env_int("VERIFICATION_STREAM_HEARTBEAT_SECONDS", 15)
 
     app_port = _env_int("APP_PORT", 8000)
-    max_upload_bytes = _env_int("MAX_UPLOAD_BYTES", 15 * 1024 * 1024)
+    max_upload_bytes = _env_int("MAX_UPLOAD_BYTES", 100 * 1024 * 1024)
     max_image_side = _env_int("MAX_IMAGE_SIDE", 1600)
     max_pdf_pages = _env_int("MAX_PDF_PAGES", 50)
     max_kyc_documents = _env_int("MAX_KYC_DOCUMENTS", 5)

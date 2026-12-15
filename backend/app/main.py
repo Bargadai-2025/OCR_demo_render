@@ -9,7 +9,7 @@ logging.basicConfig(
 )
 
 import uvicorn
-from fastapi import Depends, FastAPI, HTTPException
+from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -83,7 +83,10 @@ app.include_router(saved_records_router, prefix="/api")
 
 @app.post("/api/verify")
 @app.post("/api/extract")
-async def demo_extraction_disabled():
+async def demo_extraction_disabled(request: Request):
+    # Read the whole upload before answering. Replying early closes the socket while the browser
+    # is still sending the file, which shows up as "connection was lost" instead of this message.
+    await request.body()
     raise HTTPException(
         status_code=422,
         detail=(

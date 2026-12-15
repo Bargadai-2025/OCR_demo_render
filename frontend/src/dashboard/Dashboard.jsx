@@ -347,7 +347,7 @@ export default function Dashboard({ user, onLogout }) {
     }
 
     try {
-      const approved = isAdmin ? null : await findApprovedResult(plan, "", controller.signal)
+      const approved = await findApprovedResult(plan, "", controller.signal)
       let freshPayload = null
       if (approved) {
         await revealApprovedResult(appId, approved, controller.signal)
